@@ -1,0 +1,715 @@
+{
+  "schemaVersion": 1,
+  "engineVersion": "1.4.0",
+  "run": {
+    "runId": "20261206-102914-christmas-race",
+    "genre": "christmas race",
+    "budget": 1000,
+    "searchesMade": 1000,
+    "gameSearchesMade": 10,
+    "status": "complete",
+    "stopReason": "budget",
+    "startedAt": "2026-12-06T10:29:14Z",
+    "finishedAt": "2026-12-06T10:40:21Z",
+    "issue": null,
+    "genreWords": [
+      "christmas",
+      "race"
+    ]
+  },
+  "names": [
+    {
+      "position": 1,
+      "name": "Tower Santa Christmas Race Clicker",
+      "score": 33.835,
+      "words": [
+        "Tower",
+        "Santa",
+        "Christmas",
+        "Race",
+        "Clicker"
+      ],
+      "supportedBy": [
+        "christmas race clicker"
+      ]
+    },
+    {
+      "position": 2,
+      "name": "Would Rather Christmas Race Clicker",
+      "score": 22.897,
+      "words": [
+        "Would",
+        "Rather",
+        "Christmas",
+        "Race",
+        "Clicker"
+      ],
+      "supportedBy": [
+        "christmas race clicker"
+      ]
+    },
+    {
+      "position": 3,
+      "name": "Get Santa Christmas Race Obby",
+      "score": 18.082,
+      "words": [
+        "Get",
+        "Santa",
+        "Christmas",
+        "Race",
+        "Obby"
+      ],
+      "supportedBy": [
+        "christmas games obby"
+      ]
+    },
+    {
+      "position": 4,
+      "name": "Outfit Tower Christmas Race Escape",
+      "score": 16.79,
+      "words": [
+        "Outfit",
+        "Tower",
+        "Christmas",
+        "Race",
+        "Escape"
+      ],
+      "supportedBy": []
+    },
+    {
+      "position": 5,
+      "name": "Would Rather Christmas Race Racing",
+      "score": 13.089,
+      "words": [
+        "Would",
+        "Rather",
+        "Christmas",
+        "Race",
+        "Racing"
+      ],
+      "supportedBy": []
+    },
+    {
+      "position": 6,
+      "name": "Evil Santa Christmas Race RP",
+      "score": 11.987,
+      "words": [
+        "Evil",
+        "Santa",
+        "Christmas",
+        "Race",
+        "RP"
+      ],
+      "supportedBy": [
+        "christmas games rp"
+      ]
+    },
+    {
+      "position": 7,
+      "name": "Present Delivery Christmas Race Clicker",
+      "score": 11.778,
+      "words": [
+        "Present",
+        "Delivery",
+        "Christmas",
+        "Race",
+        "Clicker"
+      ],
+      "supportedBy": [
+        "christmas race clicker"
+      ]
+    },
+    {
+      "position": 8,
+      "name": "Elf Off Christmas Race Obby",
+      "score": 9.799,
+      "words": [
+        "Elf",
+        "Off",
+        "Christmas",
+        "Race",
+        "Obby"
+      ],
+      "supportedBy": [
+        "christmas games obby",
+        "christmas games elf",
+        "christmas games with elves"
+      ]
+    },
+    {
+      "position": 9,
+      "name": "Christmas Race Clicker",
+      "score": 9.285,
+      "words": [
+        "Christmas",
+        "Race",
+        "Clicker"
+      ],
+      "supportedBy": [
+        "christmas race clicker"
+      ]
+    },
+    {
+      "position": 10,
+      "name": "Outfit Tower Christmas Race Tycoon",
+      "score": 8.562,
+      "words": [
+        "Outfit",
+        "Tower",
+        "Christmas",
+        "Race",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "christmas games tycoon"
+      ]
+    },
+    {
+      "position": 11,
+      "name": "Easy Size Christmas Race Escape",
+      "score": 8.248,
+      "words": [
+        "Easy",
+        "Size",
+        "Christmas",
+        "Race",
+        "Escape"
+      ],
+      "supportedBy": []
+    },
+    {
+      "position": 12,
+      "name": "Wheres Santa Christmas Race Racing",
+      "score": 7.854,
+      "words": [
+        "Wheres",
+        "Santa",
+        "Christmas",
+        "Race",
+        "Racing"
+      ],
+      "supportedBy": []
+    },
+    {
+      "position": 13,
+      "name": "Run Christmas Race Obby",
+      "score": 7.021,
+      "words": [
+        "Run",
+        "Christmas",
+        "Race",
+        "Obby"
+      ],
+      "supportedBy": [
+        "christmas games obby"
+      ]
+    },
+    {
+      "position": 14,
+      "name": "North Pole Christmas Race Clicker",
+      "score": 6.936,
+      "words": [
+        "North",
+        "Pole",
+        "Christmas",
+        "Race",
+        "Clicker"
+      ],
+      "supportedBy": [
+        "christmas race clicker"
+      ]
+    },
+    {
+      "position": 15,
+      "name": "Would Rather Christmas Race",
+      "score": 6.488,
+      "words": [
+        "Would",
+        "Rather",
+        "Christmas",
+        "Race"
+      ],
+      "supportedBy": []
+    },
+    {
+      "position": 16,
+      "name": "Sleigh Ride Christmas Race Escape",
+      "score": 6.171,
+      "words": [
+        "Sleigh",
+        "Ride",
+        "Christmas",
+        "Race",
+        "Escape"
+      ],
+      "supportedBy": []
+    },
+    {
+      "position": 17,
+      "name": "Christmas Race Dubai RP",
+      "score": 6.02,
+      "words": [
+        "Christmas",
+        "Race",
+        "Dubai",
+        "RP"
+      ],
+      "supportedBy": [
+        "christmas games rp"
+      ]
+    },
+    {
+      "position": 18,
+      "name": "Santa Rudolph Christmas Race",
+      "score": 5.754,
+      "words": [
+        "Santa",
+        "Rudolph",
+        "Christmas",
+        "Race"
+      ],
+      "supportedBy": []
+    },
+    {
+      "position": 19,
+      "name": "Teamwork Tower Christmas Race",
+      "score": 5.72,
+      "words": [
+        "Teamwork",
+        "Tower",
+        "Christmas",
+        "Race"
+      ],
+      "supportedBy": []
+    },
+    {
+      "position": 20,
+      "name": "Country Christmas Race Clicker",
+      "score": 5.308,
+      "words": [
+        "Country",
+        "Christmas",
+        "Race",
+        "Clicker"
+      ],
+      "supportedBy": [
+        "christmas race clicker"
+      ]
+    },
+    {
+      "position": 21,
+      "name": "Christmas Race Highway Racing",
+      "score": 5.289,
+      "words": [
+        "Christmas",
+        "Race",
+        "Highway",
+        "Racing"
+      ],
+      "supportedBy": []
+    },
+    {
+      "position": 22,
+      "name": "Christmas Race Eggs Obby",
+      "score": 5.199,
+      "words": [
+        "Christmas",
+        "Race",
+        "Eggs",
+        "Obby"
+      ],
+      "supportedBy": [
+        "christmas games obby"
+      ]
+    },
+    {
+      "position": 23,
+      "name": "Off Shelf Christmas Race Escape",
+      "score": 4.508,
+      "words": [
+        "Off",
+        "Shelf",
+        "Christmas",
+        "Race",
+        "Escape"
+      ],
+      "supportedBy": []
+    },
+    {
+      "position": 24,
+      "name": "Rather Christmas Race",
+      "score": 4.453,
+      "words": [
+        "Rather",
+        "Christmas",
+        "Race"
+      ],
+      "supportedBy": []
+    },
+    {
+      "position": 25,
+      "name": "Get Christmas Race RP",
+      "score": 4.25,
+      "words": [
+        "Get",
+        "Christmas",
+        "Race",
+        "RP"
+      ],
+      "supportedBy": [
+        "christmas games rp"
+      ]
+    }
+  ],
+  "namesNote": null,
+  "keywords": [
+    {
+      "text": "christmas race",
+      "score": 3.11
+    },
+    {
+      "text": "christmas",
+      "score": 28.697
+    },
+    {
+      "text": "race",
+      "score": 13.455
+    },
+    {
+      "text": "santa",
+      "score": 11.011
+    },
+    {
+      "text": "tower",
+      "score": 8.21
+    },
+    {
+      "text": "clicker",
+      "score": 7.386
+    },
+    {
+      "text": "rather",
+      "score": 5.714
+    },
+    {
+      "text": "would",
+      "score": 5.714
+    },
+    {
+      "text": "outfit",
+      "score": 4.588
+    },
+    {
+      "text": "obby",
+      "score": 4.48
+    },
+    {
+      "text": "escape",
+      "score": 3.659
+    },
+    {
+      "text": "race clicker",
+      "score": 3.404
+    },
+    {
+      "text": "racing",
+      "score": 3.074
+    },
+    {
+      "text": "get",
+      "score": 3.024
+    },
+    {
+      "text": "rather christmas",
+      "score": 2.857
+    },
+    {
+      "text": "would rather",
+      "score": 2.857
+    },
+    {
+      "text": "evil",
+      "score": 2.486
+    },
+    {
+      "text": "present",
+      "score": 2.456
+    },
+    {
+      "text": "run",
+      "score": 2.369
+    },
+    {
+      "text": "christmas outfit",
+      "score": 2.294
+    },
+    {
+      "text": "outfit tower",
+      "score": 2.294
+    },
+    {
+      "text": "dubai",
+      "score": 2.17
+    },
+    {
+      "text": "country",
+      "score": 1.862
+    },
+    {
+      "text": "elf",
+      "score": 1.773
+    },
+    {
+      "text": "off",
+      "score": 1.761
+    },
+    {
+      "text": "shelf",
+      "score": 1.761
+    },
+    {
+      "text": "highway",
+      "score": 1.678
+    },
+    {
+      "text": "wheres",
+      "score": 1.599
+    },
+    {
+      "text": "speed",
+      "score": 1.578
+    },
+    {
+      "text": "phonk",
+      "score": 1.532
+    }
+  ],
+  "topSearches": [
+    {
+      "rank": 1,
+      "text": "christmas race clicker",
+      "score": 3.798,
+      "appearances": 6,
+      "bestRank": 1
+    },
+    {
+      "rank": 2,
+      "text": "christmas race",
+      "score": 1.772,
+      "appearances": 3,
+      "bestRank": 1
+    }
+  ],
+  "topGames": [
+    {
+      "name": "Dubai RP",
+      "rawName": "Dubai 🏡 RP [WINTER! ❄️]",
+      "playerCount": 21856,
+      "url": "https://www.roblox.com/games/122485613019196/Dubai-RP",
+      "foundBy": "christmas games for girls"
+    },
+    {
+      "name": "Country Race",
+      "rawName": "[UPD] Country Race",
+      "playerCount": 5287,
+      "url": "https://www.roblox.com/games/105376885988590/Country-Race",
+      "foundBy": "christmas race"
+    },
+    {
+      "name": "Elf off the Shelf",
+      "rawName": "Elf off the Shelf",
+      "playerCount": 3325,
+      "url": "https://www.roblox.com/games/122158054238364/Elf-off-the-Shelf",
+      "foundBy": "christmas games"
+    },
+    {
+      "name": "ESCAPE EVIL SANTA!",
+      "rawName": "ESCAPE EVIL SANTA! (OBBY) 🎄",
+      "playerCount": 2281,
+      "url": "https://www.roblox.com/games/84655845944170/ESCAPE-EVIL-SANTA",
+      "foundBy": "christmas games two player"
+    },
+    {
+      "name": "Highway Racing",
+      "rawName": "[CREWS] Highway Racing 🚗",
+      "playerCount": 2274,
+      "url": "https://www.roblox.com/games/134426802645223/Highway-Racing",
+      "foundBy": "christmas race"
+    },
+    {
+      "name": "Would You Rather: Christmas Outfit Towers!",
+      "rawName": "🐾 Would You Rather: Christmas Outfit Towers! ☃️",
+      "playerCount": 2045,
+      "url": "https://www.roblox.com/games/100422494372850/Would-You-Rather-Christmas-Outfit-Towers",
+      "foundBy": "christmas games for girls"
+    },
+    {
+      "name": "Where's Santa",
+      "rawName": "Where's Santa [Story]",
+      "playerCount": 1578,
+      "url": "https://www.roblox.com/games/8388259310/Wheres-Santa",
+      "foundBy": "christmas games story"
+    },
+    {
+      "name": "You Are Santa",
+      "rawName": "You Are Santa 🎅",
+      "playerCount": 1561,
+      "url": "https://www.roblox.com/games/72873916900699/You-Are-Santa",
+      "foundBy": "christmas games story"
+    },
+    {
+      "name": "Speed Clicker",
+      "rawName": "Speed Clicker ⚡",
+      "playerCount": 1434,
+      "url": "https://www.roblox.com/games/140374914197602/Speed-Clicker",
+      "foundBy": "christmas race"
+    },
+    {
+      "name": "Race Clicker",
+      "rawName": "[NOW!] Race Clicker",
+      "playerCount": 1382,
+      "url": "https://www.roblox.com/games/9285238704/Race-Clicker",
+      "foundBy": "christmas race"
+    },
+    {
+      "name": "Phonk Clicker",
+      "rawName": "[XMAS 🎄] Phonk Clicker 🎵",
+      "playerCount": 1159,
+      "url": "https://www.roblox.com/games/123299476541232/Phonk-Clicker",
+      "foundBy": "christmas race clicker"
+    },
+    {
+      "name": "Spelling Race",
+      "rawName": "Spelling Race",
+      "playerCount": 1135,
+      "url": "https://www.roblox.com/games/17664585395/Spelling-Race",
+      "foundBy": "christmas race clicker"
+    },
+    {
+      "name": "Car Race for Eggs!",
+      "rawName": "Car Race for Eggs!",
+      "playerCount": 1017,
+      "url": "https://www.roblox.com/games/109001892703622/Car-Race-for-Eggs",
+      "foundBy": "christmas race"
+    },
+    {
+      "name": "Would You Rather: Christmas Outfit Tower",
+      "rawName": "Would You Rather: Christmas Outfit Tower 🎄",
+      "playerCount": 898,
+      "url": "https://www.roblox.com/games/99296600207055/Would-You-Rather-Christmas-Outfit-Tower",
+      "foundBy": "christmas games story"
+    },
+    {
+      "name": "Would You Rather: Christmas Outfit Tower",
+      "rawName": "Would You Rather: Christmas Outfit Tower 🎄",
+      "playerCount": 814,
+      "url": "https://www.roblox.com/games/75586533780919/Would-You-Rather-Christmas-Outfit-Tower",
+      "foundBy": "christmas games story"
+    },
+    {
+      "name": "Easy Size Obby",
+      "rawName": "Easy Size Obby",
+      "playerCount": 800,
+      "url": "https://www.roblox.com/games/14337656835/Easy-Size-Obby",
+      "foundBy": "christmas games obby"
+    },
+    {
+      "name": "Christmas Obby",
+      "rawName": "🎄 Christmas Obby",
+      "playerCount": 798,
+      "url": "https://www.roblox.com/games/15360006682/Christmas-Obby",
+      "foundBy": "christmas games fun"
+    },
+    {
+      "name": "Race Clicker X",
+      "rawName": "[UPD] Race Clicker X",
+      "playerCount": 753,
+      "url": "https://www.roblox.com/games/140317475318293/Race-Clicker-X",
+      "foundBy": "christmas race"
+    },
+    {
+      "name": "Horse Race",
+      "rawName": "[X20] Horse Race 🐎 [WEEKEND]",
+      "playerCount": 752,
+      "url": "https://www.roblox.com/games/93787311916283/Horse-Race",
+      "foundBy": "christmas race"
+    },
+    {
+      "name": "Kart Racing",
+      "rawName": "[XMAS] Kart Racing 🏎️❆",
+      "playerCount": 616,
+      "url": "https://www.roblox.com/games/80562843988763/Kart-Racing",
+      "foundBy": "christmas race clicker"
+    },
+    {
+      "name": "Sinister Christmas",
+      "rawName": "Sinister Christmas [HORROR]",
+      "playerCount": 606,
+      "url": "https://www.roblox.com/games/136532361093892/Sinister-Christmas",
+      "foundBy": "christmas games story"
+    },
+    {
+      "name": "Christmas Tower",
+      "rawName": "🎄 Christmas Tower",
+      "playerCount": 585,
+      "url": "https://www.roblox.com/games/135736301296289/Christmas-Tower",
+      "foundBy": "christmas games obby"
+    },
+    {
+      "name": "Race Battles",
+      "rawName": "Race Battles",
+      "playerCount": 420,
+      "url": "https://www.roblox.com/games/119720112265064/Race-Battles",
+      "foundBy": "christmas race"
+    },
+    {
+      "name": "Run a Christmas Bakery",
+      "rawName": "[⌛UPD] Run a Christmas Bakery",
+      "playerCount": 399,
+      "url": "https://www.roblox.com/games/117268442297684/Run-a-Christmas-Bakery",
+      "foundBy": "christmas games on roblox"
+    },
+    {
+      "name": "Present Delivery",
+      "rawName": "🎁 Present Delivery [2 Players]",
+      "playerCount": 377,
+      "url": "https://www.roblox.com/games/115024756901397/Present-Delivery",
+      "foundBy": "christmas games two player"
+    },
+    {
+      "name": "Color Your Christmas Scene!",
+      "rawName": "(UPD) Color Your Christmas Scene!",
+      "playerCount": 312,
+      "url": "https://www.roblox.com/games/119802016711610/Color-Your-Christmas-Scene",
+      "foundBy": "christmas games fun"
+    },
+    {
+      "name": "Santa and Rudolph",
+      "rawName": "🎁 Santa and Rudolph [2 PLAYER OBBY]",
+      "playerCount": 234,
+      "url": "https://www.roblox.com/games/137398271065513/Santa-and-Rudolph",
+      "foundBy": "christmas games two player"
+    },
+    {
+      "name": "Christmas Team Escape",
+      "rawName": "Christmas Team Escape (Santa Teamwork Obby)",
+      "playerCount": 221,
+      "url": "https://www.roblox.com/games/15466283097/Christmas-Team-Escape",
+      "foundBy": "christmas games two player"
+    },
+    {
+      "name": "Get Santa's Present",
+      "rawName": "Get Santa's Present 🎁",
+      "playerCount": 215,
+      "url": "https://www.roblox.com/games/90569348405791/Get-Santas-Present",
+      "foundBy": "christmas games story"
+    },
+    {
+      "name": "The Christmas Thief",
+      "rawName": "The Christmas Thief 🤢 (STORY)",
+      "playerCount": 210,
+      "url": "https://www.roblox.com/games/102294081283249/The-Christmas-Thief",
+      "foundBy": "christmas games story"
+    }
+  ]
+}

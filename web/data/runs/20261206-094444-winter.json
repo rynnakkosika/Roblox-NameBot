@@ -1,0 +1,1084 @@
+{
+  "schemaVersion": 1,
+  "engineVersion": "1.4.0",
+  "run": {
+    "runId": "20261206-094444-winter",
+    "genre": "winter",
+    "budget": 1000,
+    "searchesMade": 1000,
+    "gameSearchesMade": 10,
+    "status": "complete",
+    "stopReason": "budget",
+    "startedAt": "2026-12-06T09:44:44Z",
+    "finishedAt": "2026-12-06T09:55:51Z",
+    "issue": null,
+    "genreWords": [
+      "winter"
+    ]
+  },
+  "names": [
+    {
+      "position": 1,
+      "name": "Winter Spotlight",
+      "score": 134.536,
+      "words": [
+        "Winter",
+        "Spotlight"
+      ],
+      "supportedBy": [
+        "winter spotlight",
+        "winter spotlight roblox",
+        "winter spotlight hub"
+      ]
+    },
+    {
+      "position": 2,
+      "name": "Outfit Tower Winter Obby",
+      "score": 130.674,
+      "words": [
+        "Outfit",
+        "Tower",
+        "Winter",
+        "Obby"
+      ],
+      "supportedBy": [
+        "winter obby",
+        "winter outfit tower",
+        "winter outfits"
+      ]
+    },
+    {
+      "position": 3,
+      "name": "Winter Obby",
+      "score": 81.47,
+      "words": [
+        "Winter",
+        "Obby"
+      ],
+      "supportedBy": [
+        "winter obby",
+        "winter wonderland obby",
+        "winter bike obby"
+      ]
+    },
+    {
+      "position": 4,
+      "name": "Winter Russian District",
+      "score": 72.478,
+      "words": [
+        "Winter",
+        "Russian",
+        "District"
+      ],
+      "supportedBy": [
+        "winter russian district",
+        "winter russian"
+      ]
+    },
+    {
+      "position": 5,
+      "name": "Winter Outfit Tower",
+      "score": 70.646,
+      "words": [
+        "Winter",
+        "Outfit",
+        "Tower"
+      ],
+      "supportedBy": [
+        "winter outfit tower",
+        "winter outfits",
+        "winter tower"
+      ]
+    },
+    {
+      "position": 6,
+      "name": "Winter Spotlight Survival",
+      "score": 65.469,
+      "words": [
+        "Winter",
+        "Spotlight",
+        "Survival"
+      ],
+      "supportedBy": [
+        "winter spotlight",
+        "winter survival",
+        "winter spotlight roblox"
+      ]
+    },
+    {
+      "position": 7,
+      "name": "Enter Brainrot Winter Obby",
+      "score": 56.794,
+      "words": [
+        "Enter",
+        "Brainrot",
+        "Winter",
+        "Obby"
+      ],
+      "supportedBy": [
+        "enter brainrot",
+        "winter obby",
+        "intercambia un brainrot"
+      ]
+    },
+    {
+      "position": 8,
+      "name": "Winter Spotlight RP",
+      "score": 51.549,
+      "words": [
+        "Winter",
+        "Spotlight",
+        "RP"
+      ],
+      "supportedBy": [
+        "winter spotlight",
+        "winter rp",
+        "interminable rooms rp"
+      ]
+    },
+    {
+      "position": 9,
+      "name": "Intruder Ragdoll Winter Obby",
+      "score": 44.649,
+      "words": [
+        "Intruder",
+        "Ragdoll",
+        "Winter",
+        "Obby"
+      ],
+      "supportedBy": [
+        "intruder",
+        "winter obby",
+        "interactive ragdoll physics"
+      ]
+    },
+    {
+      "position": 10,
+      "name": "Winter Outfits",
+      "score": 42.288,
+      "words": [
+        "Winter",
+        "Outfits"
+      ],
+      "supportedBy": [
+        "winter outfit tower",
+        "winter outfits",
+        "winter christmas outfits"
+      ]
+    },
+    {
+      "position": 11,
+      "name": "Winter Spotlight Tycoon",
+      "score": 38.204,
+      "words": [
+        "Winter",
+        "Spotlight",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "winter spotlight",
+        "interview tycoon",
+        "winter village tycoon"
+      ]
+    },
+    {
+      "position": 12,
+      "name": "Winter Tower",
+      "score": 37.639,
+      "words": [
+        "Winter",
+        "Tower"
+      ],
+      "supportedBy": [
+        "winter outfit tower",
+        "winter tower",
+        "enter lily lovebraids tower"
+      ]
+    },
+    {
+      "position": 13,
+      "name": "Winter Survival",
+      "score": 36.845,
+      "words": [
+        "Winter",
+        "Survival"
+      ],
+      "supportedBy": [
+        "winter survival",
+        "winter survival game",
+        "water survival game"
+      ]
+    },
+    {
+      "position": 14,
+      "name": "Winter Map Car Driving",
+      "score": 34.879,
+      "words": [
+        "Winter",
+        "Map",
+        "Car",
+        "Driving"
+      ],
+      "supportedBy": [
+        "winter map car driving",
+        "winter car driving",
+        "winter car game"
+      ]
+    },
+    {
+      "position": 15,
+      "name": "Dress Impress Winter Obby",
+      "score": 33.192,
+      "words": [
+        "Dress",
+        "Impress",
+        "Winter",
+        "Obby"
+      ],
+      "supportedBy": [
+        "winter obby",
+        "winter quest dress to impress",
+        "winter wonderland obby"
+      ]
+    },
+    {
+      "position": 16,
+      "name": "Winter Spotlight Story",
+      "score": 29.91,
+      "words": [
+        "Winter",
+        "Spotlight",
+        "Story"
+      ],
+      "supportedBy": [
+        "winter spotlight",
+        "winter story",
+        "intruder story"
+      ]
+    },
+    {
+      "position": 17,
+      "name": "Ragdoll Interrogation Winter RP",
+      "score": 27.547,
+      "words": [
+        "Ragdoll",
+        "Interrogation",
+        "Winter",
+        "RP"
+      ],
+      "supportedBy": [
+        "interrogation",
+        "interactive ragdoll physics",
+        "winter rp"
+      ]
+    },
+    {
+      "position": 18,
+      "name": "Russian District Winter Simulator",
+      "score": 27.244,
+      "words": [
+        "Russian",
+        "District",
+        "Winter",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "winter russian district",
+        "interview simulator",
+        "underwater simulator"
+      ]
+    },
+    {
+      "position": 19,
+      "name": "Rather Christmas Winter Obby",
+      "score": 25.249,
+      "words": [
+        "Rather",
+        "Christmas",
+        "Winter",
+        "Obby"
+      ],
+      "supportedBy": [
+        "winter obby",
+        "winter would you rather",
+        "winter wonderland obby"
+      ]
+    },
+    {
+      "position": 20,
+      "name": "Winter Storm",
+      "score": 24.136,
+      "words": [
+        "Winter",
+        "Storm"
+      ],
+      "supportedBy": [
+        "winter storm",
+        "winter storm games",
+        "enduro storm"
+      ]
+    },
+    {
+      "position": 21,
+      "name": "Winter Outfit Tycoon",
+      "score": 22.407,
+      "words": [
+        "Winter",
+        "Outfit",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "winter outfit tower",
+        "winter outfits",
+        "interview tycoon"
+      ]
+    },
+    {
+      "position": 22,
+      "name": "Winter Spotlight Hub",
+      "score": 22.381,
+      "words": [
+        "Winter",
+        "Spotlight",
+        "Hub"
+      ],
+      "supportedBy": [
+        "winter spotlight",
+        "winter spotlight roblox",
+        "winter spotlight hub"
+      ]
+    },
+    {
+      "position": 23,
+      "name": "Interliminality Winter Survival",
+      "score": 22.253,
+      "words": [
+        "Interliminality",
+        "Winter",
+        "Survival"
+      ],
+      "supportedBy": [
+        "interliminality",
+        "winter survival",
+        "interliminality rooms"
+      ]
+    },
+    {
+      "position": 24,
+      "name": "Winter RP",
+      "score": 20.271,
+      "words": [
+        "Winter",
+        "RP"
+      ],
+      "supportedBy": [
+        "winter rp",
+        "interminable rooms rp",
+        "intruder rp"
+      ]
+    },
+    {
+      "position": 25,
+      "name": "Brainrot Slide Winter Story",
+      "score": 19.724,
+      "words": [
+        "Brainrot",
+        "Slide",
+        "Winter",
+        "Story"
+      ],
+      "supportedBy": [
+        "enter brainrot",
+        "intercambia un brainrot",
+        "enter brainrot head"
+      ]
+    }
+  ],
+  "namesNote": null,
+  "keywords": [
+    {
+      "text": "winter",
+      "score": 339.62
+    },
+    {
+      "text": "winter spotlight",
+      "score": 42.303
+    },
+    {
+      "text": "spotlight",
+      "score": 41.706
+    },
+    {
+      "text": "obby",
+      "score": 34.671
+    },
+    {
+      "text": "tower",
+      "score": 30.563
+    },
+    {
+      "text": "outfit",
+      "score": 28.751
+    },
+    {
+      "text": "winter outfit",
+      "score": 28.385
+    },
+    {
+      "text": "winter obby",
+      "score": 22.634
+    },
+    {
+      "text": "winter russian",
+      "score": 16.699
+    },
+    {
+      "text": "russian district",
+      "score": 16.583
+    },
+    {
+      "text": "outfit tower",
+      "score": 16.07
+    },
+    {
+      "text": "ragdoll",
+      "score": 14.992
+    },
+    {
+      "text": "brainrot",
+      "score": 13.47
+    },
+    {
+      "text": "survival",
+      "score": 12.653
+    },
+    {
+      "text": "winter tower",
+      "score": 12.355
+    },
+    {
+      "text": "russian",
+      "score": 12.059
+    },
+    {
+      "text": "district",
+      "score": 11.943
+    },
+    {
+      "text": "winter survival",
+      "score": 11.896
+    },
+    {
+      "text": "dress impress",
+      "score": 10.644
+    },
+    {
+      "text": "interliminality",
+      "score": 9.843
+    },
+    {
+      "text": "christmas",
+      "score": 9.241
+    },
+    {
+      "text": "car",
+      "score": 9.213
+    },
+    {
+      "text": "enter",
+      "score": 8.924
+    },
+    {
+      "text": "intruder",
+      "score": 8.856
+    },
+    {
+      "text": "interview",
+      "score": 8.212
+    },
+    {
+      "text": "tycoon",
+      "score": 7.84
+    },
+    {
+      "text": "winter car",
+      "score": 7.707
+    },
+    {
+      "text": "interrogation",
+      "score": 7.366
+    },
+    {
+      "text": "car driving",
+      "score": 7.297
+    },
+    {
+      "text": "storm",
+      "score": 7.185
+    }
+  ],
+  "topSearches": [
+    {
+      "rank": 1,
+      "text": "winter spotlight",
+      "score": 71.678,
+      "appearances": 111,
+      "bestRank": 1
+    },
+    {
+      "rank": 2,
+      "text": "winter obby",
+      "score": 38.513,
+      "appearances": 68,
+      "bestRank": 1
+    },
+    {
+      "rank": 3,
+      "text": "winter games",
+      "score": 34.056,
+      "appearances": 63,
+      "bestRank": 1
+    },
+    {
+      "rank": 4,
+      "text": "winter russian district",
+      "score": 31.834,
+      "appearances": 51,
+      "bestRank": 1
+    },
+    {
+      "rank": 5,
+      "text": "winter",
+      "score": 31.519,
+      "appearances": 47,
+      "bestRank": 1
+    },
+    {
+      "rank": 6,
+      "text": "winter outfit tower",
+      "score": 28.843,
+      "appearances": 43,
+      "bestRank": 1
+    },
+    {
+      "rank": 7,
+      "text": "winter outfits",
+      "score": 23.131,
+      "appearances": 45,
+      "bestRank": 1
+    },
+    {
+      "rank": 8,
+      "text": "winter tower",
+      "score": 22.07,
+      "appearances": 40,
+      "bestRank": 1
+    },
+    {
+      "rank": 9,
+      "text": "winter survival",
+      "score": 21.13,
+      "appearances": 45,
+      "bestRank": 1
+    },
+    {
+      "rank": 10,
+      "text": "winter storm",
+      "score": 13.403,
+      "appearances": 38,
+      "bestRank": 1
+    },
+    {
+      "rank": 11,
+      "text": "winter rp",
+      "score": 11.189,
+      "appearances": 27,
+      "bestRank": 1
+    },
+    {
+      "rank": 12,
+      "text": "winter update",
+      "score": 11.136,
+      "appearances": 24,
+      "bestRank": 1
+    },
+    {
+      "rank": 13,
+      "text": "winter quest dress to impress",
+      "score": 10.147,
+      "appearances": 16,
+      "bestRank": 1
+    },
+    {
+      "rank": 14,
+      "text": "winter fishing",
+      "score": 8.778,
+      "appearances": 23,
+      "bestRank": 1
+    },
+    {
+      "rank": 15,
+      "text": "winter drift",
+      "score": 8.689,
+      "appearances": 22,
+      "bestRank": 1
+    },
+    {
+      "rank": 16,
+      "text": "winter map car driving",
+      "score": 8.552,
+      "appearances": 16,
+      "bestRank": 1
+    },
+    {
+      "rank": 17,
+      "text": "winter story",
+      "score": 8.521,
+      "appearances": 16,
+      "bestRank": 2
+    },
+    {
+      "rank": 18,
+      "text": "winter ninja challenge",
+      "score": 8.443,
+      "appearances": 14,
+      "bestRank": 1
+    },
+    {
+      "rank": 19,
+      "text": "winter would you rather",
+      "score": 7.342,
+      "appearances": 15,
+      "bestRank": 1
+    },
+    {
+      "rank": 20,
+      "text": "winter village tycoon",
+      "score": 6.905,
+      "appearances": 25,
+      "bestRank": 1
+    },
+    {
+      "rank": 21,
+      "text": "winter wonderland",
+      "score": 6.642,
+      "appearances": 10,
+      "bestRank": 1
+    },
+    {
+      "rank": 22,
+      "text": "winter wonderland obby",
+      "score": 6.477,
+      "appearances": 12,
+      "bestRank": 1
+    },
+    {
+      "rank": 23,
+      "text": "winter cart ride",
+      "score": 6.274,
+      "appearances": 12,
+      "bestRank": 1
+    },
+    {
+      "rank": 24,
+      "text": "winter slide",
+      "score": 6.042,
+      "appearances": 12,
+      "bestRank": 1
+    },
+    {
+      "rank": 25,
+      "text": "winter bike obby",
+      "score": 5.717,
+      "appearances": 13,
+      "bestRank": 1
+    },
+    {
+      "rank": 26,
+      "text": "winter adopt me",
+      "score": 5.655,
+      "appearances": 10,
+      "bestRank": 1
+    },
+    {
+      "rank": 27,
+      "text": "winter pony land",
+      "score": 5.567,
+      "appearances": 18,
+      "bestRank": 2
+    },
+    {
+      "rank": 28,
+      "text": "winter car driving",
+      "score": 5.422,
+      "appearances": 10,
+      "bestRank": 2
+    },
+    {
+      "rank": 29,
+      "text": "winter obbys",
+      "score": 5.174,
+      "appearances": 12,
+      "bestRank": 1
+    },
+    {
+      "rank": 30,
+      "text": "winter dress to impress",
+      "score": 5.066,
+      "appearances": 13,
+      "bestRank": 1
+    },
+    {
+      "rank": 31,
+      "text": "winter update dress to impress",
+      "score": 4.913,
+      "appearances": 11,
+      "bestRank": 1
+    },
+    {
+      "rank": 32,
+      "text": "winter tycoon",
+      "score": 4.725,
+      "appearances": 8,
+      "bestRank": 1
+    },
+    {
+      "rank": 33,
+      "text": "winter voxel",
+      "score": 4.477,
+      "appearances": 18,
+      "bestRank": 2
+    },
+    {
+      "rank": 34,
+      "text": "winter spot light",
+      "score": 4.353,
+      "appearances": 8,
+      "bestRank": 1
+    },
+    {
+      "rank": 35,
+      "text": "winter car game",
+      "score": 4.105,
+      "appearances": 12,
+      "bestRank": 1
+    },
+    {
+      "rank": 36,
+      "text": "winter updated games",
+      "score": 4.033,
+      "appearances": 14,
+      "bestRank": 2
+    },
+    {
+      "rank": 37,
+      "text": "winter christmas outfits",
+      "score": 3.95,
+      "appearances": 6,
+      "bestRank": 1
+    },
+    {
+      "rank": 38,
+      "text": "winter event",
+      "score": 3.718,
+      "appearances": 6,
+      "bestRank": 1
+    },
+    {
+      "rank": 39,
+      "text": "winter brookhaven",
+      "score": 3.656,
+      "appearances": 10,
+      "bestRank": 1
+    },
+    {
+      "rank": 40,
+      "text": "winter spotlight roblox",
+      "score": 3.625,
+      "appearances": 9,
+      "bestRank": 1
+    },
+    {
+      "rank": 41,
+      "text": "winter forgotten worlds",
+      "score": 3.563,
+      "appearances": 7,
+      "bestRank": 1
+    },
+    {
+      "rank": 42,
+      "text": "winter spotlight hub",
+      "score": 3.439,
+      "appearances": 8,
+      "bestRank": 1
+    },
+    {
+      "rank": 43,
+      "text": "winter war",
+      "score": 3.021,
+      "appearances": 7,
+      "bestRank": 1
+    },
+    {
+      "rank": 44,
+      "text": "winter eden orphan home",
+      "score": 3.005,
+      "appearances": 6,
+      "bestRank": 1
+    },
+    {
+      "rank": 45,
+      "text": "winter olympic",
+      "score": 2.789,
+      "appearances": 4,
+      "bestRank": 1
+    },
+    {
+      "rank": 46,
+      "text": "winter spotlight games",
+      "score": 2.742,
+      "appearances": 8,
+      "bestRank": 1
+    },
+    {
+      "rank": 47,
+      "text": "winter towers",
+      "score": 2.641,
+      "appearances": 8,
+      "bestRank": 1
+    },
+    {
+      "rank": 48,
+      "text": "winter autopilot simulator",
+      "score": 2.556,
+      "appearances": 4,
+      "bestRank": 1
+    },
+    {
+      "rank": 49,
+      "text": "winter outfit",
+      "score": 2.556,
+      "appearances": 4,
+      "bestRank": 1
+    },
+    {
+      "rank": 50,
+      "text": "winter super hero tycoon",
+      "score": 2.556,
+      "appearances": 7,
+      "bestRank": 5
+    }
+  ],
+  "topGames": [
+    {
+      "name": "Brookhaven RP",
+      "rawName": "Brookhaven 🏡RP",
+      "playerCount": 427137,
+      "url": "https://www.roblox.com/games/4924922222/Brookhaven-RP",
+      "foundBy": "interview"
+    },
+    {
+      "name": "Hyper Realistic Ragdoll",
+      "rawName": "Hyper Realistic Ragdoll",
+      "playerCount": 108736,
+      "url": "https://www.roblox.com/games/101277003916102/Hyper-Realistic-Ragdoll",
+      "foundBy": "interactive ragdoll physics"
+    },
+    {
+      "name": "Steal a Brainrot",
+      "rawName": "Steal a Brainrot",
+      "playerCount": 87651,
+      "url": "https://www.roblox.com/games/109983668079237/Steal-a-Brainrot",
+      "foundBy": "enter brainrot"
+    },
+    {
+      "name": "Realistic Ragdoll Traps",
+      "rawName": "Realistic Ragdoll Traps",
+      "playerCount": 42984,
+      "url": "https://www.roblox.com/games/91173480534811/Realistic-Ragdoll-Traps",
+      "foundBy": "interactive ragdoll physics"
+    },
+    {
+      "name": "Horror Stories",
+      "rawName": "Horror Stories [The Hob]",
+      "playerCount": 37230,
+      "url": "https://www.roblox.com/games/122110802796804/Horror-Stories",
+      "foundBy": "intruder"
+    },
+    {
+      "name": "BARRY'S PRISON RUN!",
+      "rawName": "🚨BARRY'S PRISON RUN! (OBBY)",
+      "playerCount": 18370,
+      "url": "https://www.roblox.com/games/8712817601/BARRYS-PRISON-RUN",
+      "foundBy": "winter obby"
+    },
+    {
+      "name": "Animal Hospital",
+      "rawName": "Animal Hospital (Anomaly) 🧪",
+      "playerCount": 16325,
+      "url": "https://www.roblox.com/games/78515283254292/Animal-Hospital",
+      "foundBy": "intruder"
+    },
+    {
+      "name": "Dummy Lab",
+      "rawName": "[WINTER] Dummy Lab❄️",
+      "playerCount": 16227,
+      "url": "https://www.roblox.com/games/73517220164735/Dummy-Lab",
+      "foundBy": "interactive ragdoll physics"
+    },
+    {
+      "name": "Skiing",
+      "rawName": "[UPD 12][VIRE] Skiing",
+      "playerCount": 10697,
+      "url": "https://www.roblox.com/games/129949708602192/Skiing",
+      "foundBy": "winter"
+    },
+    {
+      "name": "Unseen Liminality",
+      "rawName": "[UPD] Unseen Liminality",
+      "playerCount": 7536,
+      "url": "https://www.roblox.com/games/82797688803922/Unseen-Liminality",
+      "foundBy": "interliminality"
+    },
+    {
+      "name": "Troll Ragdoll Tower",
+      "rawName": "[💥] Troll Ragdoll Tower",
+      "playerCount": 6950,
+      "url": "https://www.roblox.com/games/86374876468143/Troll-Ragdoll-Tower",
+      "foundBy": "interactive ragdoll physics"
+    },
+    {
+      "name": "Shovel the Snow",
+      "rawName": "❄️ Shovel the Snow",
+      "playerCount": 5130,
+      "url": "https://www.roblox.com/games/74196052197018/Shovel-the-Snow",
+      "foundBy": "winter"
+    },
+    {
+      "name": "Explore the World",
+      "rawName": "[🎄NORTH POLE] Explore the World ✈️",
+      "playerCount": 3651,
+      "url": "https://www.roblox.com/games/85432230293457/Explore-the-World",
+      "foundBy": "winter russian district"
+    },
+    {
+      "name": "Highschool Experience RP",
+      "rawName": "Highschool Experience RP",
+      "playerCount": 3028,
+      "url": "https://www.roblox.com/games/112333343527957/Highschool-Experience-RP",
+      "foundBy": "interview"
+    },
+    {
+      "name": "Criminal Life",
+      "rawName": "[X2] Criminal Life 🔪",
+      "playerCount": 2987,
+      "url": "https://www.roblox.com/games/116897693409327/Criminal-Life",
+      "foundBy": "interrogation"
+    },
+    {
+      "name": "Clone Engine",
+      "rawName": "🎄Clone Engine",
+      "playerCount": 2832,
+      "url": "https://www.roblox.com/games/17882166032/Clone-Engine",
+      "foundBy": "enter brainrot"
+    },
+    {
+      "name": "Insane Elevator!",
+      "rawName": "Insane Elevator!",
+      "playerCount": 2796,
+      "url": "https://www.roblox.com/games/4104106043/Insane-Elevator",
+      "foundBy": "interliminality"
+    },
+    {
+      "name": "Break In",
+      "rawName": "Break In (Story)",
+      "playerCount": 2434,
+      "url": "https://www.roblox.com/games/3851622790/Break-In",
+      "foundBy": "intruder"
+    },
+    {
+      "name": "Ruby Says!",
+      "rawName": "Ruby Says! [HORROR]",
+      "playerCount": 2189,
+      "url": "https://www.roblox.com/games/72746078378649/Ruby-Says",
+      "foundBy": "interliminality"
+    },
+    {
+      "name": "Scare Your Neighbor",
+      "rawName": "Scare Your Neighbor",
+      "playerCount": 2170,
+      "url": "https://www.roblox.com/games/124710677460732/Scare-Your-Neighbor",
+      "foundBy": "intruder"
+    },
+    {
+      "name": "Shovel All The Snow!",
+      "rawName": "[❄️] Shovel All The Snow! ",
+      "playerCount": 1646,
+      "url": "https://www.roblox.com/games/93820571798393/Shovel-All-The-Snow",
+      "foundBy": "winter"
+    },
+    {
+      "name": "The Presentation Experience",
+      "rawName": "[2X POINTS] The Presentation Experience",
+      "playerCount": 1581,
+      "url": "https://www.roblox.com/games/7772810845/The-Presentation-Experience",
+      "foundBy": "interview"
+    },
+    {
+      "name": "Secure the Airport",
+      "rawName": "Secure the Airport",
+      "playerCount": 1344,
+      "url": "https://www.roblox.com/games/102054284786904/Secure-the-Airport",
+      "foundBy": "interrogation"
+    },
+    {
+      "name": "STAY INSIDE!",
+      "rawName": "STAY INSIDE! [FURNISH YOUR APARTMENT]",
+      "playerCount": 1224,
+      "url": "https://www.roblox.com/games/94495283121683/STAY-INSIDE",
+      "foundBy": "winter russian district"
+    },
+    {
+      "name": "Cake Escape",
+      "rawName": "[Chapter 3] Cake Escape🎂 [Horror]",
+      "playerCount": 1216,
+      "url": "https://www.roblox.com/games/96849943259973/Cake-Escape",
+      "foundBy": "intruder"
+    },
+    {
+      "name": "Survive 7 Days In Arctic",
+      "rawName": "Survive 7 Days In Arctic [Alpha]",
+      "playerCount": 930,
+      "url": "https://www.roblox.com/games/138432670504218/Survive-7-Days-In-Arctic",
+      "foundBy": "winter"
+    },
+    {
+      "name": "Would You Rather: Christmas Outfit Tower",
+      "rawName": "Would You Rather: Christmas Outfit Tower 🎄",
+      "playerCount": 900,
+      "url": "https://www.roblox.com/games/99296600207055/Would-You-Rather-Christmas-Outfit-Tower",
+      "foundBy": "winter obby"
+    },
+    {
+      "name": "Christmas Obby",
+      "rawName": "🎄 Christmas Obby",
+      "playerCount": 806,
+      "url": "https://www.roblox.com/games/15360006682/Christmas-Obby",
+      "foundBy": "winter obby"
+    },
+    {
+      "name": "Build a Snow House",
+      "rawName": "[🎄] Build a Snow House ",
+      "playerCount": 800,
+      "url": "https://www.roblox.com/games/84436053733901/Build-a-Snow-House",
+      "foundBy": "winter"
+    },
+    {
+      "name": "Easy Size Obby",
+      "rawName": "Easy Size Obby",
+      "playerCount": 762,
+      "url": "https://www.roblox.com/games/14337656835/Easy-Size-Obby",
+      "foundBy": "enter brainrot"
+    }
+  ]
+}

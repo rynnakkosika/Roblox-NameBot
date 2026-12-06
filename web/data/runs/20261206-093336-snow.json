@@ -1,0 +1,1087 @@
+{
+  "schemaVersion": 1,
+  "engineVersion": "1.4.0",
+  "run": {
+    "runId": "20261206-093336-snow",
+    "genre": "snow",
+    "budget": 1000,
+    "searchesMade": 1000,
+    "gameSearchesMade": 10,
+    "status": "complete",
+    "stopReason": "budget",
+    "startedAt": "2026-12-06T09:33:36Z",
+    "finishedAt": "2026-12-06T09:44:43Z",
+    "issue": null,
+    "genreWords": [
+      "snow"
+    ]
+  },
+  "names": [
+    {
+      "position": 1,
+      "name": "Snow RPG",
+      "score": 261.194,
+      "words": [
+        "Snow",
+        "RPG"
+      ],
+      "supportedBy": [
+        "snow rpg",
+        "snowy rpg",
+        "snow rpg zzz"
+      ]
+    },
+    {
+      "position": 2,
+      "name": "Snow Plow Simulator",
+      "score": 201.725,
+      "words": [
+        "Snow",
+        "Plow",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "snow simulator",
+        "snow plow simulator",
+        "snowman simulator"
+      ]
+    },
+    {
+      "position": 3,
+      "name": "Snow Simulator",
+      "score": 142.234,
+      "words": [
+        "Snow",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "snow simulator",
+        "snow plow simulator",
+        "snowman simulator"
+      ]
+    },
+    {
+      "position": 4,
+      "name": "Sing Song Snow RPG",
+      "score": 122.522,
+      "words": [
+        "Sing",
+        "Song",
+        "Snow",
+        "RPG"
+      ],
+      "supportedBy": [
+        "snow rpg",
+        "sing",
+        "song"
+      ]
+    },
+    {
+      "position": 5,
+      "name": "Snow Shoveling Simulator",
+      "score": 106.994,
+      "words": [
+        "Snow",
+        "Shoveling",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "snow simulator",
+        "snow plow simulator",
+        "snowman simulator"
+      ]
+    },
+    {
+      "position": 6,
+      "name": "Car Crash Snow RPG",
+      "score": 94.539,
+      "words": [
+        "Car",
+        "Crash",
+        "Snow",
+        "RPG"
+      ],
+      "supportedBy": [
+        "snow rpg",
+        "snowy rpg",
+        "snow car crash"
+      ]
+    },
+    {
+      "position": 7,
+      "name": "Shovel Battle Snow RPG",
+      "score": 74.366,
+      "words": [
+        "Shovel",
+        "Battle",
+        "Snow",
+        "RPG"
+      ],
+      "supportedBy": [
+        "snow rpg",
+        "snowy rpg",
+        "sonic battle grounds"
+      ]
+    },
+    {
+      "position": 8,
+      "name": "Board Hell Snow Simulator",
+      "score": 69.515,
+      "words": [
+        "Board",
+        "Hell",
+        "Snow",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "snow simulator",
+        "snow plow simulator",
+        "snowman simulator"
+      ]
+    },
+    {
+      "position": 9,
+      "name": "Resort Snow RPG",
+      "score": 58.01,
+      "words": [
+        "Resort",
+        "Snow",
+        "RPG"
+      ],
+      "supportedBy": [
+        "snow rpg",
+        "snowy rpg",
+        "snow resort"
+      ]
+    },
+    {
+      "position": 10,
+      "name": "Snow Scooter Simulator",
+      "score": 55.584,
+      "words": [
+        "Snow",
+        "Scooter",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "snow simulator",
+        "snow plow simulator",
+        "snowman simulator"
+      ]
+    },
+    {
+      "position": 11,
+      "name": "Steal Egg Snow RPG",
+      "score": 46.293,
+      "words": [
+        "Steal",
+        "Egg",
+        "Snow",
+        "RPG"
+      ],
+      "supportedBy": [
+        "snow rpg",
+        "snowy rpg",
+        "swing for egg"
+      ]
+    },
+    {
+      "position": 12,
+      "name": "Tower Brainrot Snow Simulator",
+      "score": 43.73,
+      "words": [
+        "Tower",
+        "Brainrot",
+        "Snow",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "snow simulator",
+        "snow plow simulator",
+        "snowman simulator"
+      ]
+    },
+    {
+      "position": 13,
+      "name": "Snow Plow Obby",
+      "score": 41.435,
+      "words": [
+        "Snow",
+        "Plow",
+        "Obby"
+      ],
+      "supportedBy": [
+        "snow plow simulator",
+        "snowboard obby",
+        "snow plow"
+      ]
+    },
+    {
+      "position": 14,
+      "name": "Ball Race Snow RPG",
+      "score": 36.89,
+      "words": [
+        "Ball",
+        "Race",
+        "Snow",
+        "RPG"
+      ],
+      "supportedBy": [
+        "snow rpg",
+        "snowy rpg",
+        "snow ball"
+      ]
+    },
+    {
+      "position": 15,
+      "name": "Day Snow Simulator",
+      "score": 34.66,
+      "words": [
+        "Day",
+        "Snow",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "snow simulator",
+        "snow plow simulator",
+        "snowman simulator"
+      ]
+    },
+    {
+      "position": 16,
+      "name": "Forest Snow RPG",
+      "score": 29.216,
+      "words": [
+        "Forest",
+        "Snow",
+        "RPG"
+      ],
+      "supportedBy": [
+        "snow rpg",
+        "snow 99 nights in the forest",
+        "snowy rpg"
+      ]
+    },
+    {
+      "position": 17,
+      "name": "Snow Plow Runner",
+      "score": 27.985,
+      "words": [
+        "Snow",
+        "Plow",
+        "Runner"
+      ],
+      "supportedBy": [
+        "snow plow simulator",
+        "snow runner",
+        "snow plow"
+      ]
+    },
+    {
+      "position": 18,
+      "name": "Skiing Snow Simulator",
+      "score": 27.651,
+      "words": [
+        "Skiing",
+        "Snow",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "snow simulator",
+        "snow plow simulator",
+        "snowman simulator"
+      ]
+    },
+    {
+      "position": 19,
+      "name": "Snow Shoveling Obby",
+      "score": 23.658,
+      "words": [
+        "Snow",
+        "Shoveling",
+        "Obby"
+      ],
+      "supportedBy": [
+        "snowboard obby",
+        "snow shoveling simulator",
+        "snowboard obby world 1"
+      ]
+    },
+    {
+      "position": 20,
+      "name": "Man Snow RPG",
+      "score": 23.167,
+      "words": [
+        "Man",
+        "Snow",
+        "RPG"
+      ],
+      "supportedBy": [
+        "snow rpg",
+        "snowy rpg",
+        "snow man simulator"
+      ]
+    },
+    {
+      "position": 21,
+      "name": "Snow Resort",
+      "score": 22.826,
+      "words": [
+        "Snow",
+        "Resort"
+      ],
+      "supportedBy": [
+        "snow resort",
+        "snow resort tycoon",
+        "snow resorts"
+      ]
+    },
+    {
+      "position": 22,
+      "name": "White Snow Simulator",
+      "score": 21.927,
+      "words": [
+        "White",
+        "Snow",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "snow simulator",
+        "snow plow simulator",
+        "snowman simulator"
+      ]
+    },
+    {
+      "position": 23,
+      "name": "Snow Plow Sandbox",
+      "score": 21.518,
+      "words": [
+        "Snow",
+        "Plow",
+        "Sandbox"
+      ],
+      "supportedBy": [
+        "snow plow simulator",
+        "snow sandbox",
+        "snow plow"
+      ]
+    },
+    {
+      "position": 24,
+      "name": "Snow Car Crash",
+      "score": 21.501,
+      "words": [
+        "Snow",
+        "Car",
+        "Crash"
+      ],
+      "supportedBy": [
+        "snow car crash",
+        "snow car game",
+        "snow car"
+      ]
+    },
+    {
+      "position": 25,
+      "name": "Plowing Snow RPG",
+      "score": 18.514,
+      "words": [
+        "Plowing",
+        "Snow",
+        "RPG"
+      ],
+      "supportedBy": [
+        "snow rpg",
+        "snowy rpg",
+        "snow plowing simulator"
+      ]
+    }
+  ],
+  "namesNote": null,
+  "keywords": [
+    {
+      "text": "snow",
+      "score": 326.359
+    },
+    {
+      "text": "simulator",
+      "score": 74.074
+    },
+    {
+      "text": "rpg",
+      "score": 66.591
+    },
+    {
+      "text": "snow rpg",
+      "score": 64.988
+    },
+    {
+      "text": "snow simulator",
+      "score": 27.79
+    },
+    {
+      "text": "snow plow",
+      "score": 27.256
+    },
+    {
+      "text": "plow simulator",
+      "score": 23.309
+    },
+    {
+      "text": "plow",
+      "score": 21.675
+    },
+    {
+      "text": "snow shoveling",
+      "score": 16.371
+    },
+    {
+      "text": "shoveling simulator",
+      "score": 14.977
+    },
+    {
+      "text": "snow 99",
+      "score": 13.633
+    },
+    {
+      "text": "nights forest",
+      "score": 13.246
+    },
+    {
+      "text": "sing",
+      "score": 12.344
+    },
+    {
+      "text": "shoveling",
+      "score": 12.29
+    },
+    {
+      "text": "obby",
+      "score": 10.993
+    },
+    {
+      "text": "snow car",
+      "score": 9.537
+    },
+    {
+      "text": "resort",
+      "score": 9.245
+    },
+    {
+      "text": "snow resort",
+      "score": 8.716
+    },
+    {
+      "text": "song",
+      "score": 8.392
+    },
+    {
+      "text": "snow man",
+      "score": 7.642
+    },
+    {
+      "text": "nights",
+      "score": 7.617
+    },
+    {
+      "text": "car",
+      "score": 7.455
+    },
+    {
+      "text": "day",
+      "score": 7.21
+    },
+    {
+      "text": "board",
+      "score": 7.023
+    },
+    {
+      "text": "forest",
+      "score": 6.933
+    },
+    {
+      "text": "snow scooter",
+      "score": 6.88
+    },
+    {
+      "text": "skiing",
+      "score": 6.842
+    },
+    {
+      "text": "car crash",
+      "score": 6.749
+    },
+    {
+      "text": "snow white",
+      "score": 6.621
+    },
+    {
+      "text": "battle",
+      "score": 6.536
+    }
+  ],
+  "topSearches": [
+    {
+      "rank": 1,
+      "text": "snow rpg",
+      "score": 128.813,
+      "appearances": 272,
+      "bestRank": 1
+    },
+    {
+      "rank": 2,
+      "text": "snow simulator",
+      "score": 52.786,
+      "appearances": 100,
+      "bestRank": 1
+    },
+    {
+      "rank": 3,
+      "text": "snow plow simulator",
+      "score": 43.656,
+      "appearances": 75,
+      "bestRank": 1
+    },
+    {
+      "rank": 4,
+      "text": "snow shoveling simulator",
+      "score": 28.103,
+      "appearances": 50,
+      "bestRank": 1
+    },
+    {
+      "rank": 5,
+      "text": "snow 99 nights in the forest",
+      "score": 26.491,
+      "appearances": 82,
+      "bestRank": 1
+    },
+    {
+      "rank": 6,
+      "text": "snow",
+      "score": 25.787,
+      "appearances": 35,
+      "bestRank": 1
+    },
+    {
+      "rank": 7,
+      "text": "snow resort",
+      "score": 14.93,
+      "appearances": 21,
+      "bestRank": 1
+    },
+    {
+      "rank": 8,
+      "text": "snow car crash",
+      "score": 13.491,
+      "appearances": 35,
+      "bestRank": 2
+    },
+    {
+      "rank": 9,
+      "text": "snow scooter simulator",
+      "score": 13.063,
+      "appearances": 20,
+      "bestRank": 1
+    },
+    {
+      "rank": 10,
+      "text": "snow runner",
+      "score": 11.212,
+      "appearances": 22,
+      "bestRank": 1
+    },
+    {
+      "rank": 11,
+      "text": "snow white",
+      "score": 9.121,
+      "appearances": 12,
+      "bestRank": 1
+    },
+    {
+      "rank": 12,
+      "text": "snow leopard",
+      "score": 8.966,
+      "appearances": 15,
+      "bestRank": 1
+    },
+    {
+      "rank": 13,
+      "text": "snow board",
+      "score": 8.501,
+      "appearances": 13,
+      "bestRank": 1
+    },
+    {
+      "rank": 14,
+      "text": "snow sandbox",
+      "score": 8.226,
+      "appearances": 12,
+      "bestRank": 1
+    },
+    {
+      "rank": 15,
+      "text": "snow man simulator",
+      "score": 8.131,
+      "appearances": 26,
+      "bestRank": 2
+    },
+    {
+      "rank": 16,
+      "text": "snow day",
+      "score": 8.036,
+      "appearances": 11,
+      "bestRank": 1
+    },
+    {
+      "rank": 17,
+      "text": "snow left",
+      "score": 7.571,
+      "appearances": 11,
+      "bestRank": 1
+    },
+    {
+      "rank": 18,
+      "text": "snow skiing",
+      "score": 6.971,
+      "appearances": 21,
+      "bestRank": 4
+    },
+    {
+      "rank": 19,
+      "text": "snow ball",
+      "score": 6.642,
+      "appearances": 12,
+      "bestRank": 1
+    },
+    {
+      "rank": 20,
+      "text": "snow plow",
+      "score": 6.257,
+      "appearances": 18,
+      "bestRank": 1
+    },
+    {
+      "rank": 21,
+      "text": "snow games",
+      "score": 5.867,
+      "appearances": 10,
+      "bestRank": 1
+    },
+    {
+      "rank": 22,
+      "text": "snow rider",
+      "score": 5.725,
+      "appearances": 10,
+      "bestRank": 1
+    },
+    {
+      "rank": 23,
+      "text": "snow keyboard escape",
+      "score": 5.705,
+      "appearances": 8,
+      "bestRank": 1
+    },
+    {
+      "rank": 24,
+      "text": "snow plowing simulator",
+      "score": 5.542,
+      "appearances": 19,
+      "bestRank": 3
+    },
+    {
+      "rank": 25,
+      "text": "snow candy",
+      "score": 5.093,
+      "appearances": 8,
+      "bestRank": 1
+    },
+    {
+      "rank": 26,
+      "text": "snow tower",
+      "score": 4.86,
+      "appearances": 7,
+      "bestRank": 1
+    },
+    {
+      "rank": 27,
+      "text": "snow rider 3d",
+      "score": 4.668,
+      "appearances": 10,
+      "bestRank": 1
+    },
+    {
+      "rank": 28,
+      "text": "snow race",
+      "score": 4.648,
+      "appearances": 9,
+      "bestRank": 1
+    },
+    {
+      "rank": 29,
+      "text": "snow mountain",
+      "score": 4.608,
+      "appearances": 9,
+      "bestRank": 1
+    },
+    {
+      "rank": 30,
+      "text": "snow trip",
+      "score": 4.318,
+      "appearances": 6,
+      "bestRank": 1
+    },
+    {
+      "rank": 31,
+      "text": "snow plowing",
+      "score": 4.105,
+      "appearances": 12,
+      "bestRank": 1
+    },
+    {
+      "rank": 32,
+      "text": "snow boarding",
+      "score": 4.087,
+      "appearances": 12,
+      "bestRank": 1
+    },
+    {
+      "rank": 33,
+      "text": "snow slide",
+      "score": 3.776,
+      "appearances": 6,
+      "bestRank": 1
+    },
+    {
+      "rank": 34,
+      "text": "snow mobile",
+      "score": 3.396,
+      "appearances": 7,
+      "bestRank": 1
+    },
+    {
+      "rank": 35,
+      "text": "snow survival",
+      "score": 3.234,
+      "appearances": 6,
+      "bestRank": 1
+    },
+    {
+      "rank": 36,
+      "text": "snow cleaning",
+      "score": 3.234,
+      "appearances": 5,
+      "bestRank": 1
+    },
+    {
+      "rank": 37,
+      "text": "snow man trend",
+      "score": 3.222,
+      "appearances": 14,
+      "bestRank": 3
+    },
+    {
+      "rank": 38,
+      "text": "snow drift",
+      "score": 3.154,
+      "appearances": 5,
+      "bestRank": 1
+    },
+    {
+      "rank": 39,
+      "text": "snow obby",
+      "score": 3.079,
+      "appearances": 5,
+      "bestRank": 1
+    },
+    {
+      "rank": 40,
+      "text": "snow man",
+      "score": 2.924,
+      "appearances": 4,
+      "bestRank": 1
+    },
+    {
+      "rank": 41,
+      "text": "snow simulator cold",
+      "score": 2.794,
+      "appearances": 10,
+      "bestRank": 1
+    },
+    {
+      "rank": 42,
+      "text": "snow game",
+      "score": 2.556,
+      "appearances": 4,
+      "bestRank": 1
+    },
+    {
+      "rank": 43,
+      "text": "snow fight",
+      "score": 2.479,
+      "appearances": 4,
+      "bestRank": 1
+    },
+    {
+      "rank": 44,
+      "text": "snow white wallhop tower",
+      "score": 2.416,
+      "appearances": 4,
+      "bestRank": 1
+    },
+    {
+      "rank": 45,
+      "text": "snow shovel battle",
+      "score": 2.401,
+      "appearances": 6,
+      "bestRank": 1
+    },
+    {
+      "rank": 46,
+      "text": "snow tycoon",
+      "score": 2.401,
+      "appearances": 4,
+      "bestRank": 1
+    },
+    {
+      "rank": 47,
+      "text": "snow ball simulator",
+      "score": 2.384,
+      "appearances": 8,
+      "bestRank": 2
+    },
+    {
+      "rank": 48,
+      "text": "snow car game",
+      "score": 2.349,
+      "appearances": 9,
+      "bestRank": 4
+    },
+    {
+      "rank": 49,
+      "text": "snow climbing",
+      "score": 2.324,
+      "appearances": 4,
+      "bestRank": 2
+    },
+    {
+      "rank": 50,
+      "text": "snow sled",
+      "score": 2.296,
+      "appearances": 5,
+      "bestRank": 2
+    }
+  ],
+  "topGames": [
+    {
+      "name": "Steal An Egg",
+      "rawName": "Steal An Egg",
+      "playerCount": 1012633,
+      "url": "https://www.roblox.com/games/107778070777162/Steal-An-Egg",
+      "foundBy": "snowman simulator"
+    },
+    {
+      "name": "Brookhaven RP",
+      "rawName": "Brookhaven 🏡RP",
+      "playerCount": 422497,
+      "url": "https://www.roblox.com/games/4924922222/Brookhaven-RP",
+      "foundBy": "song"
+    },
+    {
+      "name": "Build Outdoor Houses!",
+      "rawName": "🌳 Build Outdoor Houses!",
+      "playerCount": 26881,
+      "url": "https://www.roblox.com/games/132267442422228/Build-Outdoor-Houses",
+      "foundBy": "snow simulator"
+    },
+    {
+      "name": "Skiing",
+      "rawName": "[UPD 12][VIRE] Skiing",
+      "playerCount": 10414,
+      "url": "https://www.roblox.com/games/129949708602192/Skiing",
+      "foundBy": "snow"
+    },
+    {
+      "name": "BMX LIFE",
+      "rawName": "[❄️SEASON 1 ] BMX LIFE",
+      "playerCount": 6437,
+      "url": "https://www.roblox.com/games/74239662143166/BMX-LIFE",
+      "foundBy": "snowboard"
+    },
+    {
+      "name": "Board Of Hell",
+      "rawName": "[UPD] Board Of Hell",
+      "playerCount": 6334,
+      "url": "https://www.roblox.com/games/85624479560888/Board-Of-Hell",
+      "foundBy": "snowboard obby"
+    },
+    {
+      "name": "Kit PVP FFA",
+      "rawName": "[⚔️] Kit PVP FFA ",
+      "playerCount": 6185,
+      "url": "https://www.roblox.com/games/75260404327641/Kit-PVP-FFA",
+      "foundBy": "snow rpg"
+    },
+    {
+      "name": "Sling Sled",
+      "rawName": "Sling Sled",
+      "playerCount": 5214,
+      "url": "https://www.roblox.com/games/99526908283224/Sling-Sled",
+      "foundBy": "snowman simulator"
+    },
+    {
+      "name": "Shovel the Snow",
+      "rawName": "❄️ Shovel the Snow",
+      "playerCount": 5009,
+      "url": "https://www.roblox.com/games/74196052197018/Shovel-the-Snow",
+      "foundBy": "snow"
+    },
+    {
+      "name": "Eat THE Ice Cream",
+      "rawName": "[❄️] Eat THE Ice Cream ",
+      "playerCount": 4734,
+      "url": "https://www.roblox.com/games/122457853396363/Eat-THE-Ice-Cream",
+      "foundBy": "snow simulator"
+    },
+    {
+      "name": "running monkeys",
+      "rawName": "[🐵] running monkeys",
+      "playerCount": 4703,
+      "url": "https://www.roblox.com/games/126402251376886/running-monkeys",
+      "foundBy": "sing"
+    },
+    {
+      "name": "American Plains Mudding",
+      "rawName": "[🌟UNDERGLOW🌟] American Plains Mudding",
+      "playerCount": 4167,
+      "url": "https://www.roblox.com/games/7171174521/American-Plains-Mudding",
+      "foundBy": "snow plow simulator"
+    },
+    {
+      "name": "Mimic Battle",
+      "rawName": "[FIX❗] Mimic Battle 🤣",
+      "playerCount": 4090,
+      "url": "https://www.roblox.com/games/107361936242892/Mimic-Battle",
+      "foundBy": "sing"
+    },
+    {
+      "name": "Explore the World",
+      "rawName": "[🎄NORTH POLE] Explore the World ✈️",
+      "playerCount": 3595,
+      "url": "https://www.roblox.com/games/85432230293457/Explore-the-World",
+      "foundBy": "snow rpg"
+    },
+    {
+      "name": "Bloodlines",
+      "rawName": "Bloodlines",
+      "playerCount": 3233,
+      "url": "https://www.roblox.com/games/5571328985/Bloodlines",
+      "foundBy": "snow rpg"
+    },
+    {
+      "name": "Ninja Challenge",
+      "rawName": "[X5 WINS!!!] 💪Ninja Challenge [BETA]",
+      "playerCount": 3206,
+      "url": "https://www.roblox.com/games/18803315158/Ninja-Challenge",
+      "foundBy": "snowboard obby"
+    },
+    {
+      "name": "I WANNA RUN AWAY!",
+      "rawName": "I WANNA RUN AWAY! ",
+      "playerCount": 2548,
+      "url": "https://www.roblox.com/games/92056615686999/I-WANNA-RUN-AWAY",
+      "foundBy": "song"
+    },
+    {
+      "name": "Sailor Piece",
+      "rawName": "[NOW! ] Sailor Piece",
+      "playerCount": 2546,
+      "url": "https://www.roblox.com/games/77747658251236/Sailor-Piece",
+      "foundBy": "snow rpg"
+    },
+    {
+      "name": "Deepwoken",
+      "rawName": "Deepwoken",
+      "playerCount": 2460,
+      "url": "https://www.roblox.com/games/4111023553/Deepwoken",
+      "foundBy": "snow rpg"
+    },
+    {
+      "name": "Expedition Antarctica",
+      "rawName": "🚩Expedition Antarctica",
+      "playerCount": 2400,
+      "url": "https://www.roblox.com/games/2693023319/Expedition-Antarctica",
+      "foundBy": "snow"
+    },
+    {
+      "name": "Sing It! Karaoke Battles",
+      "rawName": "[🎃HALLOWEEN] Sing It! Karaoke Battles [VC🎤]",
+      "playerCount": 2313,
+      "url": "https://www.roblox.com/games/15550215902/Sing-It-Karaoke-Battles",
+      "foundBy": "sing"
+    },
+    {
+      "name": "Piano Rhythm Tiles",
+      "rawName": "Piano Rhythm Tiles",
+      "playerCount": 1910,
+      "url": "https://www.roblox.com/games/101999883467300/Piano-Rhythm-Tiles",
+      "foundBy": "song"
+    },
+    {
+      "name": "Shovel All The Snow!",
+      "rawName": "[❄️] Shovel All The Snow! ",
+      "playerCount": 1614,
+      "url": "https://www.roblox.com/games/93820571798393/Shovel-All-The-Snow",
+      "foundBy": "snow"
+    },
+    {
+      "name": "Be a Cleaning Robot!",
+      "rawName": "Be a Cleaning Robot!",
+      "playerCount": 1597,
+      "url": "https://www.roblox.com/games/117945363758077/Be-a-Cleaning-Robot",
+      "foundBy": "snowman simulator"
+    },
+    {
+      "name": "Speed Clicker",
+      "rawName": "Speed Clicker ⚡",
+      "playerCount": 1350,
+      "url": "https://www.roblox.com/games/140374914197602/Speed-Clicker",
+      "foundBy": "snowman simulator"
+    },
+    {
+      "name": "Clear Earth From Snow",
+      "rawName": "Clear Earth From Snow ❄️",
+      "playerCount": 1275,
+      "url": "https://www.roblox.com/games/136997904120437/Clear-Earth-From-Snow",
+      "foundBy": "snow"
+    },
+    {
+      "name": "1 Backflip Phonk Escape",
+      "rawName": "+1 Backflip Phonk Escape",
+      "playerCount": 982,
+      "url": "https://www.roblox.com/games/130081301541616/1-Backflip-Phonk-Escape",
+      "foundBy": "song"
+    },
+    {
+      "name": "Survive 7 Days In Arctic",
+      "rawName": "Survive 7 Days In Arctic [Alpha]",
+      "playerCount": 918,
+      "url": "https://www.roblox.com/games/138432670504218/Survive-7-Days-In-Arctic",
+      "foundBy": "snow"
+    },
+    {
+      "name": "Emotes Testing",
+      "rawName": "🔙[COME BACK AND BACK] Emotes Testing ✨",
+      "playerCount": 916,
+      "url": "https://www.roblox.com/games/127078880769763/Emotes-Testing",
+      "foundBy": "sing"
+    },
+    {
+      "name": "Jump To Steal Phonks",
+      "rawName": "Jump To Steal Phonks",
+      "playerCount": 859,
+      "url": "https://www.roblox.com/games/99595206014058/Jump-To-Steal-Phonks",
+      "foundBy": "song"
+    }
+  ]
+}

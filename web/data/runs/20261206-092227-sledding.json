@@ -1,0 +1,863 @@
+{
+  "schemaVersion": 1,
+  "engineVersion": "1.4.0",
+  "run": {
+    "runId": "20261206-092227-sledding",
+    "genre": "sledding",
+    "budget": 1000,
+    "searchesMade": 1000,
+    "gameSearchesMade": 10,
+    "status": "complete",
+    "stopReason": "budget",
+    "startedAt": "2026-12-06T09:22:27Z",
+    "finishedAt": "2026-12-06T09:33:35Z",
+    "issue": null,
+    "genreWords": [
+      "sledding"
+    ]
+  },
+  "names": [
+    {
+      "position": 1,
+      "name": "Down Tower Sledding Simulator",
+      "score": 40.889,
+      "words": [
+        "Down",
+        "Tower",
+        "Sledding",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "sledding simulator",
+        "sliding down a hill",
+        "sliding down a house"
+      ]
+    },
+    {
+      "position": 2,
+      "name": "Slide House Sledding Obby",
+      "score": 35.16,
+      "words": [
+        "Slide",
+        "House",
+        "Sledding",
+        "Obby"
+      ],
+      "supportedBy": [
+        "sliding down a house",
+        "sliding obby",
+        "sliding house"
+      ]
+    },
+    {
+      "position": 3,
+      "name": "Sledding Simulator",
+      "score": 29.671,
+      "words": [
+        "Sledding",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "sledding simulator",
+        "sliding simulator",
+        "sled simulator"
+      ]
+    },
+    {
+      "position": 4,
+      "name": "Slide Downhill Sledding Obby",
+      "score": 22.091,
+      "words": [
+        "Slide",
+        "Downhill",
+        "Sledding",
+        "Obby"
+      ],
+      "supportedBy": [
+        "sliding obby",
+        "sledding obby",
+        "sliding down a slide"
+      ]
+    },
+    {
+      "position": 5,
+      "name": "Brainrots Base Sledding Simulator",
+      "score": 20.366,
+      "words": [
+        "Brainrots",
+        "Base",
+        "Sledding",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "sledding simulator",
+        "sliding for brainrots",
+        "sliding simulator"
+      ]
+    },
+    {
+      "position": 6,
+      "name": "Tower Race Sledding Obby",
+      "score": 16.171,
+      "words": [
+        "Tower",
+        "Race",
+        "Sledding",
+        "Obby"
+      ],
+      "supportedBy": [
+        "sliding tower",
+        "sliding obby",
+        "sledding obby"
+      ]
+    },
+    {
+      "position": 7,
+      "name": "Steal Brainrots Sledding Simulator",
+      "score": 13.034,
+      "words": [
+        "Steal",
+        "Brainrots",
+        "Sledding",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "sledding simulator",
+        "sliding for brainrots",
+        "sliding simulator"
+      ]
+    },
+    {
+      "position": 8,
+      "name": "Down River Sledding Obby",
+      "score": 10.776,
+      "words": [
+        "Down",
+        "River",
+        "Sledding",
+        "Obby"
+      ],
+      "supportedBy": [
+        "sliding down a hill",
+        "sliding down a house",
+        "sliding obby"
+      ]
+    },
+    {
+      "position": 9,
+      "name": "Build Outdoor Sledding Simulator",
+      "score": 10.252,
+      "words": [
+        "Build",
+        "Outdoor",
+        "Sledding",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "sledding simulator",
+        "sliding simulator",
+        "sled simulator"
+      ]
+    },
+    {
+      "position": 10,
+      "name": "Slide House Sledding Escape",
+      "score": 10.056,
+      "words": [
+        "Slide",
+        "House",
+        "Sledding",
+        "Escape"
+      ],
+      "supportedBy": [
+        "sliding down a house",
+        "sliding house",
+        "sliding down a slide"
+      ]
+    },
+    {
+      "position": 11,
+      "name": "Math Tower Sledding",
+      "score": 9.062,
+      "words": [
+        "Math",
+        "Tower",
+        "Sledding"
+      ],
+      "supportedBy": [
+        "sliding tower",
+        "salting tower",
+        "sliding troll tower"
+      ]
+    },
+    {
+      "position": 12,
+      "name": "Downhill Skiing Sledding Obby",
+      "score": 8.504,
+      "words": [
+        "Downhill",
+        "Skiing",
+        "Sledding",
+        "Obby"
+      ],
+      "supportedBy": [
+        "sliding obby",
+        "sledding obby",
+        "sledding 2 player obby"
+      ]
+    },
+    {
+      "position": 13,
+      "name": "Rideout Gang Sledding Simulator",
+      "score": 8.076,
+      "words": [
+        "Rideout",
+        "Gang",
+        "Sledding",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "sledding simulator",
+        "sliding simulator",
+        "sled simulator"
+      ]
+    },
+    {
+      "position": 14,
+      "name": "Tube Slide Sledding",
+      "score": 7.232,
+      "words": [
+        "Tube",
+        "Slide",
+        "Sledding"
+      ],
+      "supportedBy": [
+        "sliding down a slide",
+        "slide in a cart",
+        "slide simulator"
+      ]
+    },
+    {
+      "position": 15,
+      "name": "Glide Tower Sledding",
+      "score": 7.066,
+      "words": [
+        "Glide",
+        "Tower",
+        "Sledding"
+      ],
+      "supportedBy": [
+        "sliding tower",
+        "salting tower",
+        "sliding troll tower"
+      ]
+    },
+    {
+      "position": 16,
+      "name": "Sail Down Sledding",
+      "score": 6.853,
+      "words": [
+        "Sail",
+        "Down",
+        "Sledding"
+      ],
+      "supportedBy": [
+        "sliding down a hill",
+        "sliding down a house",
+        "sliding down the hill"
+      ]
+    },
+    {
+      "position": 17,
+      "name": "Easy Size Sledding Obby",
+      "score": 6.613,
+      "words": [
+        "Easy",
+        "Size",
+        "Sledding",
+        "Obby"
+      ],
+      "supportedBy": [
+        "sliding obby",
+        "sledding obby",
+        "sledding 2 player obby"
+      ]
+    },
+    {
+      "position": 18,
+      "name": "Flood House Sledding",
+      "score": 6.518,
+      "words": [
+        "Flood",
+        "House",
+        "Sledding"
+      ],
+      "supportedBy": [
+        "sliding down a house",
+        "sliding house",
+        "sliding tumbling houses"
+      ]
+    },
+    {
+      "position": 19,
+      "name": "Earth Snow Sledding Simulator",
+      "score": 6.407,
+      "words": [
+        "Earth",
+        "Snow",
+        "Sledding",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "sledding simulator",
+        "sliding simulator",
+        "sled simulator"
+      ]
+    },
+    {
+      "position": 20,
+      "name": "Brainrots Sledding",
+      "score": 6.269,
+      "words": [
+        "Brainrots",
+        "Sledding"
+      ],
+      "supportedBy": [
+        "sliding for brainrots",
+        "sliding for brainrot"
+      ]
+    },
+    {
+      "position": 21,
+      "name": "Bed Downhill Sledding",
+      "score": 5.669,
+      "words": [
+        "Bed",
+        "Downhill",
+        "Sledding"
+      ],
+      "supportedBy": []
+    },
+    {
+      "position": 22,
+      "name": "Highest Slide Sledding",
+      "score": 5.668,
+      "words": [
+        "Highest",
+        "Slide",
+        "Sledding"
+      ],
+      "supportedBy": [
+        "sliding down a slide",
+        "slide in a cart",
+        "slide simulator"
+      ]
+    },
+    {
+      "position": 23,
+      "name": "Down Mountainside Sledding",
+      "score": 5.457,
+      "words": [
+        "Down",
+        "Mountainside",
+        "Sledding"
+      ],
+      "supportedBy": [
+        "sliding down a hill",
+        "sliding down a house",
+        "sliding down the hill"
+      ]
+    },
+    {
+      "position": 24,
+      "name": "Sledding Race",
+      "score": 5.318,
+      "words": [
+        "Sledding",
+        "Race"
+      ],
+      "supportedBy": [
+        "sledding race"
+      ]
+    },
+    {
+      "position": 25,
+      "name": "Relaxing Nature Sledding Obby",
+      "score": 5.151,
+      "words": [
+        "Relaxing",
+        "Nature",
+        "Sledding",
+        "Obby"
+      ],
+      "supportedBy": [
+        "sliding obby",
+        "sledding obby",
+        "sledding 2 player obby"
+      ]
+    }
+  ],
+  "namesNote": null,
+  "keywords": [
+    {
+      "text": "sledding",
+      "score": 56.1
+    },
+    {
+      "text": "tower",
+      "score": 11.954
+    },
+    {
+      "text": "slide",
+      "score": 11.744
+    },
+    {
+      "text": "simulator",
+      "score": 10.527
+    },
+    {
+      "text": "obby",
+      "score": 9.833
+    },
+    {
+      "text": "brainrots",
+      "score": 9.795
+    },
+    {
+      "text": "down",
+      "score": 8.703
+    },
+    {
+      "text": "sledding simulator",
+      "score": 8.519
+    },
+    {
+      "text": "house",
+      "score": 7.624
+    },
+    {
+      "text": "downhill",
+      "score": 6.71
+    },
+    {
+      "text": "race",
+      "score": 3.589
+    },
+    {
+      "text": "skiing",
+      "score": 3.321
+    },
+    {
+      "text": "easy",
+      "score": 2.781
+    },
+    {
+      "text": "snow",
+      "score": 2.459
+    },
+    {
+      "text": "build",
+      "score": 2.213
+    },
+    {
+      "text": "outdoor",
+      "score": 2.213
+    },
+    {
+      "text": "miles",
+      "score": 2.085
+    },
+    {
+      "text": "flood",
+      "score": 2.049
+    },
+    {
+      "text": "gang",
+      "score": 2.042
+    },
+    {
+      "text": "rideout",
+      "score": 2.042
+    },
+    {
+      "text": "keyboard",
+      "score": 2.005
+    },
+    {
+      "text": "off",
+      "score": 1.95
+    },
+    {
+      "text": "highest",
+      "score": 1.939
+    },
+    {
+      "text": "tube",
+      "score": 1.905
+    },
+    {
+      "text": "sling",
+      "score": 1.872
+    },
+    {
+      "text": "nature",
+      "score": 1.8
+    },
+    {
+      "text": "relaxing",
+      "score": 1.8
+    },
+    {
+      "text": "math",
+      "score": 1.764
+    },
+    {
+      "text": "bed",
+      "score": 1.719
+    },
+    {
+      "text": "drive",
+      "score": 1.719
+    }
+  ],
+  "topSearches": [
+    {
+      "rank": 1,
+      "text": "sledding simulator",
+      "score": 17.038,
+      "appearances": 31,
+      "bestRank": 1
+    },
+    {
+      "rank": 2,
+      "text": "sledding games",
+      "score": 16.71,
+      "appearances": 32,
+      "bestRank": 1
+    },
+    {
+      "rank": 3,
+      "text": "sledding game",
+      "score": 14.572,
+      "appearances": 24,
+      "bestRank": 1
+    },
+    {
+      "rank": 4,
+      "text": "sledding",
+      "score": 8.624,
+      "appearances": 12,
+      "bestRank": 1
+    },
+    {
+      "rank": 5,
+      "text": "sledding obby",
+      "score": 3.406,
+      "appearances": 5,
+      "bestRank": 1
+    },
+    {
+      "rank": 6,
+      "text": "sledding fun with friends",
+      "score": 3.159,
+      "appearances": 6,
+      "bestRank": 1
+    },
+    {
+      "rank": 7,
+      "text": "sledding race",
+      "score": 2.446,
+      "appearances": 7,
+      "bestRank": 1
+    },
+    {
+      "rank": 8,
+      "text": "sledding off a mountain games",
+      "score": 1.562,
+      "appearances": 3,
+      "bestRank": 1
+    },
+    {
+      "rank": 9,
+      "text": "sledding 2 player obby",
+      "score": 1.441,
+      "appearances": 3,
+      "bestRank": 1
+    },
+    {
+      "rank": 10,
+      "text": "sledding two player obby",
+      "score": 1.162,
+      "appearances": 2,
+      "bestRank": 3
+    },
+    {
+      "rank": 11,
+      "text": "100 sledding de jugador",
+      "score": 0.697,
+      "appearances": 1,
+      "bestRank": 2
+    },
+    {
+      "rank": 12,
+      "text": "sledding 100 players",
+      "score": 0.697,
+      "appearances": 1,
+      "bestRank": 2
+    },
+    {
+      "rank": 13,
+      "text": "sledding days",
+      "score": 0.697,
+      "appearances": 1,
+      "bestRank": 2
+    },
+    {
+      "rank": 14,
+      "text": "sledding hard",
+      "score": 0.697,
+      "appearances": 1,
+      "bestRank": 2
+    },
+    {
+      "rank": 15,
+      "text": "sledding sim",
+      "score": 0.697,
+      "appearances": 1,
+      "bestRank": 2
+    },
+    {
+      "rank": 16,
+      "text": "sledding 2 player",
+      "score": 0.542,
+      "appearances": 1,
+      "bestRank": 4
+    },
+    {
+      "rank": 17,
+      "text": "sledding game noob and pro",
+      "score": 0.418,
+      "appearances": 1,
+      "bestRank": 2
+    },
+    {
+      "rank": 18,
+      "text": "sledding sled",
+      "score": 0.31,
+      "appearances": 1,
+      "bestRank": 7
+    }
+  ],
+  "topGames": [
+    {
+      "name": "Build Outdoor Houses!",
+      "rawName": "🌳 Build Outdoor Houses!",
+      "playerCount": 26607,
+      "url": "https://www.roblox.com/games/132267442422228/Build-Outdoor-Houses",
+      "foundBy": "sliding down a house"
+    },
+    {
+      "name": "Flood a House",
+      "rawName": "[🐶PETS] Flood a House",
+      "playerCount": 12516,
+      "url": "https://www.roblox.com/games/137903283126131/Flood-a-House",
+      "foundBy": "sliding down a house"
+    },
+    {
+      "name": "Rideout Gang",
+      "rawName": "Rideout Gang [TESTING]",
+      "playerCount": 12138,
+      "url": "https://www.roblox.com/games/119615142294173/Rideout-Gang",
+      "foundBy": "sliding for brainrots"
+    },
+    {
+      "name": "Skiing",
+      "rawName": "[UPD 12][VIRE] Skiing",
+      "playerCount": 10375,
+      "url": "https://www.roblox.com/games/129949708602192/Skiing",
+      "foundBy": "sliding down the hill"
+    },
+    {
+      "name": "1 Keyboard Tube Slide",
+      "rawName": "[W5🌴] +1 Keyboard Tube Slide",
+      "playerCount": 6454,
+      "url": "https://www.roblox.com/games/116918445997939/1-Keyboard-Tube-Slide",
+      "foundBy": "sliding down a hill"
+    },
+    {
+      "name": "Sling Sled",
+      "rawName": "Sling Sled",
+      "playerCount": 5172,
+      "url": "https://www.roblox.com/games/99526908283224/Sling-Sled",
+      "foundBy": "sledding"
+    },
+    {
+      "name": "Relaxing Nature Obby",
+      "rawName": "Relaxing Nature Obby",
+      "playerCount": 3974,
+      "url": "https://www.roblox.com/games/73535452172577/Relaxing-Nature-Obby",
+      "foundBy": "sliding obby"
+    },
+    {
+      "name": "Math Tower Race",
+      "rawName": "Math Tower Race",
+      "playerCount": 3369,
+      "url": "https://www.roblox.com/games/17571821642/Math-Tower-Race",
+      "foundBy": "sliding tower"
+    },
+    {
+      "name": "Drive a Bed Downhill!",
+      "rawName": "Drive a Bed Downhill!",
+      "playerCount": 2735,
+      "url": "https://www.roblox.com/games/81321308940826/Drive-a-Bed-Downhill",
+      "foundBy": "sliding down the hill"
+    },
+    {
+      "name": "Sail Down A River",
+      "rawName": "[🎁] Sail Down A River",
+      "playerCount": 1614,
+      "url": "https://www.roblox.com/games/95319535505764/Sail-Down-A-River",
+      "foundBy": "sliding down a hill"
+    },
+    {
+      "name": "Steal The Brainrot Base",
+      "rawName": "Steal The Brainrot Base🧠",
+      "playerCount": 1450,
+      "url": "https://www.roblox.com/games/103050497819513/Steal-The-Brainrot-Base",
+      "foundBy": "sliding for brainrots"
+    },
+    {
+      "name": "Bobsled Ride Down a Mountainside",
+      "rawName": "Bobsled Ride Down a Mountainside",
+      "playerCount": 1345,
+      "url": "https://www.roblox.com/games/72317248326994/Bobsled-Ride-Down-a-Mountainside",
+      "foundBy": "sledding"
+    },
+    {
+      "name": "Clear Earth From Snow",
+      "rawName": "Clear Earth From Snow ❄️",
+      "playerCount": 1231,
+      "url": "https://www.roblox.com/games/136997904120437/Clear-Earth-From-Snow",
+      "foundBy": "sledding simulator"
+    },
+    {
+      "name": "Glide Tower",
+      "rawName": "Glide Tower",
+      "playerCount": 903,
+      "url": "https://www.roblox.com/games/71143154217953/Glide-Tower",
+      "foundBy": "sliding tower"
+    },
+    {
+      "name": "Easy Size Obby",
+      "rawName": "Easy Size Obby",
+      "playerCount": 755,
+      "url": "https://www.roblox.com/games/14337656835/Easy-Size-Obby",
+      "foundBy": "sliding obby"
+    },
+    {
+      "name": "Fall Off A Building",
+      "rawName": "Fall Off A Building",
+      "playerCount": 722,
+      "url": "https://www.roblox.com/games/8416249767/Fall-Off-A-Building",
+      "foundBy": "sliding down a house"
+    },
+    {
+      "name": "SLED SURFERS",
+      "rawName": "SLED SURFERS [🐶PETS]",
+      "playerCount": 709,
+      "url": "https://www.roblox.com/games/74630098184329/SLED-SURFERS",
+      "foundBy": "sledding simulator"
+    },
+    {
+      "name": "Run For Brainrots!",
+      "rawName": "Run For Brainrots!",
+      "playerCount": 691,
+      "url": "https://www.roblox.com/games/94702395375549/Run-For-Brainrots",
+      "foundBy": "sliding for brainrots"
+    },
+    {
+      "name": "Would You Rather: Diva Tower",
+      "rawName": "[👑] Would You Rather: Diva Tower 💄",
+      "playerCount": 639,
+      "url": "https://www.roblox.com/games/70587876731444/Would-You-Rather-Diva-Tower",
+      "foundBy": "sliding tower"
+    },
+    {
+      "name": "Collapsing Tower",
+      "rawName": "Collapsing Tower",
+      "playerCount": 583,
+      "url": "https://www.roblox.com/games/12933818947/Collapsing-Tower",
+      "foundBy": "sliding tower"
+    },
+    {
+      "name": "Huge Marble Slide",
+      "rawName": "Huge Marble Slide",
+      "playerCount": 573,
+      "url": "https://www.roblox.com/games/108409544069389/Huge-Marble-Slide",
+      "foundBy": "sliding tower"
+    },
+    {
+      "name": "Roller for Brainrots!",
+      "rawName": "Roller for Brainrots!",
+      "playerCount": 565,
+      "url": "https://www.roblox.com/games/110334393584385/Roller-for-Brainrots",
+      "foundBy": "sliding for brainrots"
+    },
+    {
+      "name": "1 Jetpack for Brainrots",
+      "rawName": "+1 Jetpack for Brainrots",
+      "playerCount": 523,
+      "url": "https://www.roblox.com/games/80234914611737/1-Jetpack-for-Brainrots",
+      "foundBy": "sliding for brainrots"
+    },
+    {
+      "name": "Spiral Conveyor Tower",
+      "rawName": "Spiral Conveyor Tower",
+      "playerCount": 483,
+      "url": "https://www.roblox.com/games/115546062808020/Spiral-Conveyor-Tower",
+      "foundBy": "sliding tower"
+    },
+    {
+      "name": "Easy Auto Wall Hop Tower",
+      "rawName": "Easy Auto Wall Hop Tower",
+      "playerCount": 481,
+      "url": "https://www.roblox.com/games/94229259371229/Easy-Auto-Wall-Hop-Tower",
+      "foundBy": "sliding tower"
+    },
+    {
+      "name": "1 Jelly Slide",
+      "rawName": "[🍓] +1 Jelly Slide ",
+      "playerCount": 468,
+      "url": "https://www.roblox.com/games/114898569032312/1-Jelly-Slide",
+      "foundBy": "sliding house"
+    },
+    {
+      "name": "The Highest Ever Waterslide Obby",
+      "rawName": "The Highest Ever Waterslide Obby",
+      "playerCount": 443,
+      "url": "https://www.roblox.com/games/18564534135/The-Highest-Ever-Waterslide-Obby",
+      "foundBy": "sliding down a hill"
+    },
+    {
+      "name": "DOWNHILL SKIING",
+      "rawName": "DOWNHILL SKIING",
+      "playerCount": 363,
+      "url": "https://www.roblox.com/games/127863998467633/DOWNHILL-SKIING",
+      "foundBy": "sledding"
+    },
+    {
+      "name": "Destroy a House",
+      "rawName": "Destroy a House",
+      "playerCount": 359,
+      "url": "https://www.roblox.com/games/72633359750768/Destroy-a-House",
+      "foundBy": "sliding down a house"
+    },
+    {
+      "name": "Drill Blocks for Brainrots",
+      "rawName": "Drill Blocks for Brainrots",
+      "playerCount": 352,
+      "url": "https://www.roblox.com/games/78177131121429/Drill-Blocks-for-Brainrots",
+      "foundBy": "sliding for brainrots"
+    }
+  ]
+}

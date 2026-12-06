@@ -1,0 +1,1082 @@
+{
+  "schemaVersion": 1,
+  "engineVersion": "1.4.0",
+  "run": {
+    "runId": "20261206-101807-ski",
+    "genre": "ski",
+    "budget": 1000,
+    "searchesMade": 1000,
+    "gameSearchesMade": 10,
+    "status": "complete",
+    "stopReason": "budget",
+    "startedAt": "2026-12-06T10:18:07Z",
+    "finishedAt": "2026-12-06T10:29:14Z",
+    "issue": null,
+    "genreWords": [
+      "ski"
+    ]
+  },
+  "names": [
+    {
+      "position": 1,
+      "name": "Ski Toilet Tower Defense",
+      "score": 103.238,
+      "words": [
+        "Ski",
+        "Toilet",
+        "Tower",
+        "Defense"
+      ],
+      "supportedBy": [
+        "skibidi toilet",
+        "skibi defense",
+        "skibidi toilet tower defense"
+      ]
+    },
+    {
+      "position": 2,
+      "name": "Toilet Tower Ski Simulator",
+      "score": 55.296,
+      "words": [
+        "Toilet",
+        "Tower",
+        "Ski",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "skibidi toilet",
+        "skibidi toilet tower defense",
+        "skibidi tower defense"
+      ]
+    },
+    {
+      "position": 3,
+      "name": "Rocks Egg Ski Defense",
+      "score": 44.845,
+      "words": [
+        "Rocks",
+        "Egg",
+        "Ski",
+        "Defense"
+      ],
+      "supportedBy": [
+        "skibi defense",
+        "skip rocks for eggs",
+        "skibidi toilet tower defense"
+      ]
+    },
+    {
+      "position": 4,
+      "name": "Ski Resort Tycoon",
+      "score": 41.317,
+      "words": [
+        "Ski",
+        "Resort",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "skibidi toilet tycoon",
+        "ski resort",
+        "ski resort tycoon"
+      ]
+    },
+    {
+      "position": 5,
+      "name": "Ski Simulator",
+      "score": 40.919,
+      "words": [
+        "Ski",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "ski simulator",
+        "skibidi race simulator",
+        "skiing simulator"
+      ]
+    },
+    {
+      "position": 6,
+      "name": "Ski Toilet Roleplay",
+      "score": 35.847,
+      "words": [
+        "Ski",
+        "Toilet",
+        "Roleplay"
+      ],
+      "supportedBy": [
+        "skibidi toilet",
+        "skibidi toilet tower defense",
+        "skibidi toilet tycoon"
+      ]
+    },
+    {
+      "position": 7,
+      "name": "Ski Together",
+      "score": 33.63,
+      "words": [
+        "Ski",
+        "Together"
+      ],
+      "supportedBy": [
+        "ski together",
+        "skiing together",
+        "sky together"
+      ]
+    },
+    {
+      "position": 8,
+      "name": "Ski Fahren",
+      "score": 33.218,
+      "words": [
+        "Ski",
+        "Fahren"
+      ],
+      "supportedBy": [
+        "ski fahren",
+        "ski fahren knochen brechen",
+        "zug fahren"
+      ]
+    },
+    {
+      "position": 9,
+      "name": "Ski Jump Defense",
+      "score": 30.082,
+      "words": [
+        "Ski",
+        "Jump",
+        "Defense"
+      ],
+      "supportedBy": [
+        "skibi defense",
+        "skibidi toilet tower defense",
+        "skibidi tower defense"
+      ]
+    },
+    {
+      "position": 10,
+      "name": "Ski Resort",
+      "score": 27.001,
+      "words": [
+        "Ski",
+        "Resort"
+      ],
+      "supportedBy": [
+        "ski resort",
+        "ski resort tycoon",
+        "skiing resort"
+      ]
+    },
+    {
+      "position": 11,
+      "name": "Keyboard Tower Ski Obby",
+      "score": 25.526,
+      "words": [
+        "Keyboard",
+        "Tower",
+        "Ski",
+        "Obby"
+      ],
+      "supportedBy": [
+        "skibidi toilet tower defense",
+        "skibidi tower defense",
+        "skibidi masters tower defense"
+      ]
+    },
+    {
+      "position": 12,
+      "name": "Toilet Morphs Ski Escape",
+      "score": 24.613,
+      "words": [
+        "Toilet",
+        "Morphs",
+        "Ski",
+        "Escape"
+      ],
+      "supportedBy": [
+        "skibidi toilet",
+        "skibidi toilet tower defense",
+        "skibidi toilet tycoon"
+      ]
+    },
+    {
+      "position": 13,
+      "name": "Steal Egg Ski Roleplay",
+      "score": 24.192,
+      "words": [
+        "Steal",
+        "Egg",
+        "Ski",
+        "Roleplay"
+      ],
+      "supportedBy": [
+        "skip rocks for eggs",
+        "skip an egg",
+        "sky eggs"
+      ]
+    },
+    {
+      "position": 14,
+      "name": "Ski Jumping Defense",
+      "score": 22.892,
+      "words": [
+        "Ski",
+        "Jumping",
+        "Defense"
+      ],
+      "supportedBy": [
+        "skibi defense",
+        "skibidi toilet tower defense",
+        "skibidi tower defense"
+      ]
+    },
+    {
+      "position": 15,
+      "name": "Fried Rice Ski Simulator",
+      "score": 22.792,
+      "words": [
+        "Fried",
+        "Rice",
+        "Ski",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "ski simulator",
+        "skibidi race simulator",
+        "ski fried rice"
+      ]
+    },
+    {
+      "position": 16,
+      "name": "Ski Jump",
+      "score": 17.956,
+      "words": [
+        "Ski",
+        "Jump"
+      ],
+      "supportedBy": [
+        "ski jump",
+        "sky jump",
+        "ski jumps"
+      ]
+    },
+    {
+      "position": 17,
+      "name": "Ski Together Roleplay",
+      "score": 17.72,
+      "words": [
+        "Ski",
+        "Together",
+        "Roleplay"
+      ],
+      "supportedBy": [
+        "ski together",
+        "skiing together",
+        "ski toilet rp roleplay 60"
+      ]
+    },
+    {
+      "position": 18,
+      "name": "Into Space Ski Simulator",
+      "score": 17.563,
+      "words": [
+        "Into",
+        "Space",
+        "Ski",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "ski simulator",
+        "skibidi race simulator",
+        "skiing simulator"
+      ]
+    },
+    {
+      "position": 19,
+      "name": "Ski Race Defense",
+      "score": 17.549,
+      "words": [
+        "Ski",
+        "Race",
+        "Defense"
+      ],
+      "supportedBy": [
+        "skibi defense",
+        "skibidi toilet tower defense",
+        "skibidi tower defense"
+      ]
+    },
+    {
+      "position": 20,
+      "name": "Ski Fahren Escape",
+      "score": 16.83,
+      "words": [
+        "Ski",
+        "Fahren",
+        "Escape"
+      ],
+      "supportedBy": [
+        "ski fahren",
+        "skibidi escape",
+        "sky escape"
+      ]
+    },
+    {
+      "position": 21,
+      "name": "Verse Tower Ski Tycoon",
+      "score": 16.665,
+      "words": [
+        "Verse",
+        "Tower",
+        "Ski",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "skibidi toilet tower defense",
+        "skibidi tower defense",
+        "skibidi verse"
+      ]
+    },
+    {
+      "position": 22,
+      "name": "Ski Toilet",
+      "score": 16.431,
+      "words": [
+        "Ski",
+        "Toilet"
+      ],
+      "supportedBy": [
+        "skibidi toilet",
+        "skibidi toilet tower defense",
+        "skibidi toilet tycoon"
+      ]
+    },
+    {
+      "position": 23,
+      "name": "Ski Obby",
+      "score": 15.408,
+      "words": [
+        "Ski",
+        "Obby"
+      ],
+      "supportedBy": [
+        "skateboard obby",
+        "ski obby",
+        "skill obby"
+      ]
+    },
+    {
+      "position": 24,
+      "name": "Ski Jumping",
+      "score": 15.391,
+      "words": [
+        "Ski",
+        "Jumping"
+      ],
+      "supportedBy": [
+        "ski jumping",
+        "ski jumping mania",
+        "ski jumping simulator"
+      ]
+    },
+    {
+      "position": 25,
+      "name": "Ski Oasis",
+      "score": 14.428,
+      "words": [
+        "Ski",
+        "Oasis"
+      ],
+      "supportedBy": [
+        "ski oasis",
+        "ski oasis terrain park"
+      ]
+    }
+  ],
+  "namesNote": null,
+  "keywords": [
+    {
+      "text": "ski",
+      "score": 166.241
+    },
+    {
+      "text": "toilet",
+      "score": 32.756
+    },
+    {
+      "text": "defense",
+      "score": 23.795
+    },
+    {
+      "text": "tower",
+      "score": 23.285
+    },
+    {
+      "text": "simulator",
+      "score": 15.138
+    },
+    {
+      "text": "egg",
+      "score": 13.42
+    },
+    {
+      "text": "ski resort",
+      "score": 13.19
+    },
+    {
+      "text": "tower defense",
+      "score": 13.04
+    },
+    {
+      "text": "roleplay",
+      "score": 12.777
+    },
+    {
+      "text": "resort",
+      "score": 12.383
+    },
+    {
+      "text": "ski simulator",
+      "score": 11.377
+    },
+    {
+      "text": "together",
+      "score": 10.57
+    },
+    {
+      "text": "ski fahren",
+      "score": 9.758
+    },
+    {
+      "text": "ski together",
+      "score": 9.747
+    },
+    {
+      "text": "fahren",
+      "score": 9.613
+    },
+    {
+      "text": "jump",
+      "score": 8.062
+    },
+    {
+      "text": "escape",
+      "score": 7.87
+    },
+    {
+      "text": "tycoon",
+      "score": 7.752
+    },
+    {
+      "text": "obby",
+      "score": 7.305
+    },
+    {
+      "text": "ski jump",
+      "score": 6.496
+    },
+    {
+      "text": "ski jumping",
+      "score": 6.27
+    },
+    {
+      "text": "ski toilet",
+      "score": 6.042
+    },
+    {
+      "text": "jumping",
+      "score": 5.883
+    },
+    {
+      "text": "rocks",
+      "score": 5.559
+    },
+    {
+      "text": "ski race",
+      "score": 4.954
+    },
+    {
+      "text": "race",
+      "score": 4.675
+    },
+    {
+      "text": "ski oasis",
+      "score": 4.383
+    },
+    {
+      "text": "resort tycoon",
+      "score": 4.284
+    },
+    {
+      "text": "oasis",
+      "score": 4.201
+    },
+    {
+      "text": "steal",
+      "score": 4.076
+    }
+  ],
+  "topSearches": [
+    {
+      "rank": 1,
+      "text": "ski",
+      "score": 25.532,
+      "appearances": 35,
+      "bestRank": 1
+    },
+    {
+      "rank": 2,
+      "text": "ski simulator",
+      "score": 22.753,
+      "appearances": 37,
+      "bestRank": 1
+    },
+    {
+      "rank": 3,
+      "text": "ski fahren",
+      "score": 18.726,
+      "appearances": 28,
+      "bestRank": 1
+    },
+    {
+      "rank": 4,
+      "text": "ski together",
+      "score": 18.186,
+      "appearances": 31,
+      "bestRank": 1
+    },
+    {
+      "rank": 5,
+      "text": "ski games",
+      "score": 17.114,
+      "appearances": 26,
+      "bestRank": 1
+    },
+    {
+      "rank": 6,
+      "text": "ski resort",
+      "score": 14.773,
+      "appearances": 20,
+      "bestRank": 1
+    },
+    {
+      "rank": 7,
+      "text": "ski alpha",
+      "score": 14.483,
+      "appearances": 20,
+      "bestRank": 1
+    },
+    {
+      "rank": 8,
+      "text": "ski jump",
+      "score": 11.135,
+      "appearances": 17,
+      "bestRank": 1
+    },
+    {
+      "rank": 9,
+      "text": "ski jumping",
+      "score": 10.22,
+      "appearances": 16,
+      "bestRank": 1
+    },
+    {
+      "rank": 10,
+      "text": "ski resort tycoon",
+      "score": 8.569,
+      "appearances": 14,
+      "bestRank": 1
+    },
+    {
+      "rank": 11,
+      "text": "ski oasis",
+      "score": 8.036,
+      "appearances": 11,
+      "bestRank": 1
+    },
+    {
+      "rank": 12,
+      "text": "ski fried rice",
+      "score": 7.874,
+      "appearances": 11,
+      "bestRank": 1
+    },
+    {
+      "rank": 13,
+      "text": "ski tycoon",
+      "score": 7.339,
+      "appearances": 10,
+      "bestRank": 1
+    },
+    {
+      "rank": 14,
+      "text": "ski obby",
+      "score": 6.642,
+      "appearances": 9,
+      "bestRank": 1
+    },
+    {
+      "rank": 15,
+      "text": "ski race",
+      "score": 5.925,
+      "appearances": 9,
+      "bestRank": 1
+    },
+    {
+      "rank": 16,
+      "text": "ski game",
+      "score": 5.422,
+      "appearances": 11,
+      "bestRank": 1
+    },
+    {
+      "rank": 17,
+      "text": "ski down a mountain",
+      "score": 4.804,
+      "appearances": 8,
+      "bestRank": 1
+    },
+    {
+      "rank": 18,
+      "text": "ski for brainrots",
+      "score": 4.793,
+      "appearances": 14,
+      "bestRank": 1
+    },
+    {
+      "rank": 19,
+      "text": "ski toilet",
+      "score": 4.338,
+      "appearances": 7,
+      "bestRank": 1
+    },
+    {
+      "rank": 20,
+      "text": "ski toilet defense tower",
+      "score": 3.486,
+      "appearances": 6,
+      "bestRank": 1
+    },
+    {
+      "rank": 21,
+      "text": "ski and snowboard",
+      "score": 3.381,
+      "appearances": 7,
+      "bestRank": 1
+    },
+    {
+      "rank": 22,
+      "text": "ski doo",
+      "score": 3.096,
+      "appearances": 6,
+      "bestRank": 1
+    },
+    {
+      "rank": 23,
+      "text": "ski race simulator",
+      "score": 2.899,
+      "appearances": 8,
+      "bestRank": 3
+    },
+    {
+      "rank": 24,
+      "text": "ski for animals",
+      "score": 2.829,
+      "appearances": 11,
+      "bestRank": 4
+    },
+    {
+      "rank": 25,
+      "text": "ski lift",
+      "score": 2.324,
+      "appearances": 3,
+      "bestRank": 1
+    },
+    {
+      "rank": 26,
+      "text": "ski for eggs",
+      "score": 1.782,
+      "appearances": 7,
+      "bestRank": 2
+    },
+    {
+      "rank": 27,
+      "text": "ski jumping mania",
+      "score": 1.777,
+      "appearances": 3,
+      "bestRank": 2
+    },
+    {
+      "rank": 28,
+      "text": "ski toilet rp roleplay 60",
+      "score": 1.549,
+      "appearances": 3,
+      "bestRank": 2
+    },
+    {
+      "rank": 29,
+      "text": "ski and slide",
+      "score": 1.394,
+      "appearances": 3,
+      "bestRank": 3
+    },
+    {
+      "rank": 30,
+      "text": "ski world",
+      "score": 1.317,
+      "appearances": 2,
+      "bestRank": 1
+    },
+    {
+      "rank": 31,
+      "text": "ski farm",
+      "score": 1.239,
+      "appearances": 2,
+      "bestRank": 2
+    },
+    {
+      "rank": 32,
+      "text": "ski rush",
+      "score": 1.239,
+      "appearances": 2,
+      "bestRank": 1
+    },
+    {
+      "rank": 33,
+      "text": "ski tower",
+      "score": 1.239,
+      "appearances": 2,
+      "bestRank": 1
+    },
+    {
+      "rank": 34,
+      "text": "ski valley",
+      "score": 1.239,
+      "appearances": 2,
+      "bestRank": 1
+    },
+    {
+      "rank": 35,
+      "text": "ski for pets",
+      "score": 1.212,
+      "appearances": 6,
+      "bestRank": 5
+    },
+    {
+      "rank": 36,
+      "text": "ski toilet morph",
+      "score": 1.084,
+      "appearances": 2,
+      "bestRank": 2
+    },
+    {
+      "rank": 37,
+      "text": "ski race clicker",
+      "score": 1.084,
+      "appearances": 3,
+      "bestRank": 4
+    },
+    {
+      "rank": 38,
+      "text": "ski evolution",
+      "score": 1.007,
+      "appearances": 2,
+      "bestRank": 4
+    },
+    {
+      "rank": 39,
+      "text": "ski resort simulator",
+      "score": 0.99,
+      "appearances": 3,
+      "bestRank": 5
+    },
+    {
+      "rank": 40,
+      "text": "ski billy toilet",
+      "score": 0.93,
+      "appearances": 2,
+      "bestRank": 2
+    },
+    {
+      "rank": 41,
+      "text": "ski jumps",
+      "score": 0.902,
+      "appearances": 2,
+      "bestRank": 4
+    },
+    {
+      "rank": 42,
+      "text": "ski and plunge",
+      "score": 0.852,
+      "appearances": 2,
+      "bestRank": 4
+    },
+    {
+      "rank": 43,
+      "text": "ski fahren knochen brechen",
+      "score": 0.79,
+      "appearances": 2,
+      "bestRank": 3
+    },
+    {
+      "rank": 44,
+      "text": "ski morph",
+      "score": 0.775,
+      "appearances": 1,
+      "bestRank": 1
+    },
+    {
+      "rank": 45,
+      "text": "ski toilet defense siege",
+      "score": 0.775,
+      "appearances": 1,
+      "bestRank": 1
+    },
+    {
+      "rank": 46,
+      "text": "ski untuk telur",
+      "score": 0.775,
+      "appearances": 1,
+      "bestRank": 1
+    },
+    {
+      "rank": 47,
+      "text": "ski oasis terrain park",
+      "score": 0.73,
+      "appearances": 2,
+      "bestRank": 4
+    },
+    {
+      "rank": 48,
+      "text": "ski clic",
+      "score": 0.697,
+      "appearances": 1,
+      "bestRank": 2
+    },
+    {
+      "rank": 49,
+      "text": "ski morphs",
+      "score": 0.697,
+      "appearances": 1,
+      "bestRank": 2
+    },
+    {
+      "rank": 50,
+      "text": "ski camera man factory tycoon",
+      "score": 0.62,
+      "appearances": 1,
+      "bestRank": 3
+    }
+  ],
+  "topGames": [
+    {
+      "name": "Steal An Egg",
+      "rawName": "Steal An Egg",
+      "playerCount": 1046792,
+      "url": "https://www.roblox.com/games/107778070777162/Steal-An-Egg",
+      "foundBy": "skip rocks for eggs"
+    },
+    {
+      "name": "Toilet Tower Defense",
+      "rawName": "[🎄XMAS] Toilet Tower Defense",
+      "playerCount": 100423,
+      "url": "https://www.roblox.com/games/13775256536/Toilet-Tower-Defense",
+      "foundBy": "skibidi toilet"
+    },
+    {
+      "name": "Throw An Egg Into Space",
+      "rawName": "Throw An Egg Into Space",
+      "playerCount": 52022,
+      "url": "https://www.roblox.com/games/128516664027669/Throw-An-Egg-Into-Space",
+      "foundBy": "skip rocks for eggs"
+    },
+    {
+      "name": "Horror Stories",
+      "rawName": "Horror Stories [The Hob]",
+      "playerCount": 36796,
+      "url": "https://www.roblox.com/games/122110802796804/Horror-Stories",
+      "foundBy": "skinwalker"
+    },
+    {
+      "name": "1 Speed Keyboard Escape Candy & Chocolate",
+      "rawName": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate",
+      "playerCount": 22903,
+      "url": "https://www.roblox.com/games/95082159892680/1-Speed-Keyboard-Escape-Candy-Chocolate",
+      "foundBy": "skip rocks for eggs"
+    },
+    {
+      "name": "Cameraman Tower Defense",
+      "rawName": "[🏆UPD+💰X2] Cameraman Tower Defense",
+      "playerCount": 21237,
+      "url": "https://www.roblox.com/games/132929771812494/Cameraman-Tower-Defense",
+      "foundBy": "skibi defense"
+    },
+    {
+      "name": "BARRY'S PRISON RUN!",
+      "rawName": "🚨BARRY'S PRISON RUN! (OBBY)",
+      "playerCount": 18491,
+      "url": "https://www.roblox.com/games/8712817601/BARRYS-PRISON-RUN",
+      "foundBy": "skip rocks"
+    },
+    {
+      "name": "Skiing",
+      "rawName": "[UPD 12][VIRE] Skiing",
+      "playerCount": 10865,
+      "url": "https://www.roblox.com/games/129949708602192/Skiing",
+      "foundBy": "ski"
+    },
+    {
+      "name": "DON'T TRUST YOUR FRIENDS",
+      "rawName": "DON'T TRUST YOUR FRIENDS [SKINWALKER]",
+      "playerCount": 10495,
+      "url": "https://www.roblox.com/games/123104944483519/DONT-TRUST-YOUR-FRIENDS",
+      "foundBy": "skinwalker"
+    },
+    {
+      "name": "Toilet World Roleplay 2",
+      "rawName": "Toilet World Roleplay 2",
+      "playerCount": 7289,
+      "url": "https://www.roblox.com/games/135717153770519/Toilet-World-Roleplay-2",
+      "foundBy": "skibidi toilet"
+    },
+    {
+      "name": "BMX LIFE",
+      "rawName": "[❄️SEASON 1 ] BMX LIFE",
+      "playerCount": 6706,
+      "url": "https://www.roblox.com/games/74239662143166/BMX-LIFE",
+      "foundBy": "skiing"
+    },
+    {
+      "name": "Toilet Masters Tower Defense",
+      "rawName": "[📺NEW] Toilet Masters Tower Defense",
+      "playerCount": 6113,
+      "url": "https://www.roblox.com/games/78656041389908/Toilet-Masters-Tower-Defense",
+      "foundBy": "skibi defense"
+    },
+    {
+      "name": "Skibi Defense: OVERHAUL",
+      "rawName": "Skibi Defense: OVERHAUL",
+      "playerCount": 5721,
+      "url": "https://www.roblox.com/games/14279693118/Skibi-Defense-OVERHAUL",
+      "foundBy": "skibi defense"
+    },
+    {
+      "name": "Apocalyptic Titans Roleplay",
+      "rawName": "(UPDATE) Apocalyptic Titans Roleplay",
+      "playerCount": 4022,
+      "url": "https://www.roblox.com/games/102917792916356/Apocalyptic-Titans-Roleplay",
+      "foundBy": "skibidi toilet"
+    },
+    {
+      "name": "Escape Waves For Lucky Blocks",
+      "rawName": "Escape Waves For Lucky Blocks",
+      "playerCount": 3270,
+      "url": "https://www.roblox.com/games/119579217517090/Escape-Waves-For-Lucky-Blocks",
+      "foundBy": "skip rocks for eggs"
+    },
+    {
+      "name": "Scare Your Neighbor",
+      "rawName": "Scare Your Neighbor",
+      "playerCount": 2252,
+      "url": "https://www.roblox.com/games/124710677460732/Scare-Your-Neighbor",
+      "foundBy": "skinwalker"
+    },
+    {
+      "name": "Ultra Toilet Roleplay 2",
+      "rawName": "Ultra Toilet Roleplay 2",
+      "playerCount": 1776,
+      "url": "https://www.roblox.com/games/15270182488/Ultra-Toilet-Roleplay-2",
+      "foundBy": "skibidi toilet"
+    },
+    {
+      "name": "Speed Clicker",
+      "rawName": "Speed Clicker ⚡",
+      "playerCount": 1403,
+      "url": "https://www.roblox.com/games/140374914197602/Speed-Clicker",
+      "foundBy": "skip rocks for eggs"
+    },
+    {
+      "name": "Skibidi Astro Tower Defense",
+      "rawName": "[WORLD BOSS🔥] Skibidi Astro Tower Defense",
+      "playerCount": 1392,
+      "url": "https://www.roblox.com/games/134030636172931/Skibidi-Astro-Tower-Defense",
+      "foundBy": "skibi defense"
+    },
+    {
+      "name": "Skip Rocks For Eggs",
+      "rawName": "Skip Rocks For Eggs",
+      "playerCount": 1272,
+      "url": "https://www.roblox.com/games/106647446401127/Skip-Rocks-For-Eggs",
+      "foundBy": "skip rocks for eggs"
+    },
+    {
+      "name": "Jump Clicker",
+      "rawName": "Jump Clicker 🚀",
+      "playerCount": 1263,
+      "url": "https://www.roblox.com/games/140317247681516/Jump-Clicker",
+      "foundBy": "skip rocks"
+    },
+    {
+      "name": "Clear Earth From Snow",
+      "rawName": "Clear Earth From Snow ❄️",
+      "playerCount": 1248,
+      "url": "https://www.roblox.com/games/136997904120437/Clear-Earth-From-Snow",
+      "foundBy": "ski"
+    },
+    {
+      "name": "Skibidi Tower Defense",
+      "rawName": "[UPD] Skibidi Tower Defense",
+      "playerCount": 1153,
+      "url": "https://www.roblox.com/games/15444929588/Skibidi-Tower-Defense",
+      "foundBy": "skibi defense"
+    },
+    {
+      "name": "Bathtub Universe",
+      "rawName": "[UPDATE!] Bathtub Universe",
+      "playerCount": 944,
+      "url": "https://www.roblox.com/games/140199277601307/Bathtub-Universe",
+      "foundBy": "skibidi toilet"
+    },
+    {
+      "name": "1 Stone Skipping",
+      "rawName": "+1 Stone Skipping",
+      "playerCount": 868,
+      "url": "https://www.roblox.com/games/111543903102439/1-Stone-Skipping",
+      "foundBy": "skip rocks for eggs"
+    },
+    {
+      "name": "Toilet Universe Roleplay",
+      "rawName": "[WOD SOON] Toilet Universe Roleplay",
+      "playerCount": 841,
+      "url": "https://www.roblox.com/games/17322799547/Toilet-Universe-Roleplay",
+      "foundBy": "skibidi toilet"
+    },
+    {
+      "name": "Skibidi Toilet Morphs",
+      "rawName": "[😱NEW] Skibidi Toilet Morphs",
+      "playerCount": 595,
+      "url": "https://www.roblox.com/games/14948124022/Skibidi-Toilet-Morphs",
+      "foundBy": "skibidi toilet"
+    },
+    {
+      "name": "1 Wall Hop Obby Escape",
+      "rawName": "+1 Wall Hop Obby Escape",
+      "playerCount": 568,
+      "url": "https://www.roblox.com/games/140462309938712/1-Wall-Hop-Obby-Escape",
+      "foundBy": "skip rocks"
+    },
+    {
+      "name": "Egg Heist Roleplay",
+      "rawName": "Egg Heist Roleplay",
+      "playerCount": 500,
+      "url": "https://www.roblox.com/games/119966684696451/Egg-Heist-Roleplay",
+      "foundBy": "skip rocks for eggs"
+    },
+    {
+      "name": "1 Keyboard Tower Escape",
+      "rawName": "[🏆X99👟X111] +1 Keyboard Tower Escape",
+      "playerCount": 434,
+      "url": "https://www.roblox.com/games/110254673767537/1-Keyboard-Tower-Escape",
+      "foundBy": "skip rocks"
+    }
+  ]
+}

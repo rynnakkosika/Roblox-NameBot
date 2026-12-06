@@ -1,0 +1,1084 @@
+{
+  "schemaVersion": 1,
+  "engineVersion": "1.4.0",
+  "run": {
+    "runId": "20261206-084907-christmas",
+    "genre": "christmas",
+    "budget": 1000,
+    "searchesMade": 1000,
+    "gameSearchesMade": 10,
+    "status": "complete",
+    "stopReason": "budget",
+    "startedAt": "2026-12-06T08:49:07Z",
+    "finishedAt": "2026-12-06T09:00:13Z",
+    "issue": null,
+    "genreWords": [
+      "christmas"
+    ]
+  },
+  "names": [
+    {
+      "position": 1,
+      "name": "Tree Tower Christmas Obby",
+      "score": 615.882,
+      "words": [
+        "Tree",
+        "Tower",
+        "Christmas",
+        "Obby"
+      ],
+      "supportedBy": [
+        "christmas tower",
+        "christmas obby",
+        "christmas tree"
+      ]
+    },
+    {
+      "position": 2,
+      "name": "Christmas Tycoon",
+      "score": 590.969,
+      "words": [
+        "Christmas",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "christmas tycoon",
+        "christmas tycoon 2 player",
+        "christmas 2 player tycoon"
+      ]
+    },
+    {
+      "position": 3,
+      "name": "Christmas Obby",
+      "score": 442.297,
+      "words": [
+        "Christmas",
+        "Obby"
+      ],
+      "supportedBy": [
+        "christmas obby",
+        "christmas 2 player obby",
+        "christmas obby asmr"
+      ]
+    },
+    {
+      "position": 4,
+      "name": "Christmas Tower",
+      "score": 367.546,
+      "words": [
+        "Christmas",
+        "Tower"
+      ],
+      "supportedBy": [
+        "christmas tower",
+        "christmas troll tower",
+        "christmas outfit tower"
+      ]
+    },
+    {
+      "position": 5,
+      "name": "Matching Outfits Christmas Tycoon",
+      "score": 320.277,
+      "words": [
+        "Matching",
+        "Outfits",
+        "Christmas",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "christmas tycoon",
+        "christmas outfits",
+        "christmas tycoon 2 player"
+      ]
+    },
+    {
+      "position": 6,
+      "name": "Christmas Story",
+      "score": 247.765,
+      "words": [
+        "Christmas",
+        "Story"
+      ],
+      "supportedBy": [
+        "christmas story",
+        "christmas games story",
+        "christmas story game"
+      ]
+    },
+    {
+      "position": 7,
+      "name": "Christmas Tree",
+      "score": 240.786,
+      "words": [
+        "Christmas",
+        "Tree"
+      ],
+      "supportedBy": [
+        "christmas tree",
+        "christmas tree farm",
+        "christmas tree games"
+      ]
+    },
+    {
+      "position": 8,
+      "name": "Would Rather Christmas Obby",
+      "score": 239.83,
+      "words": [
+        "Would",
+        "Rather",
+        "Christmas",
+        "Obby"
+      ],
+      "supportedBy": [
+        "christmas obby",
+        "christmas 2 player obby",
+        "christmas obby asmr"
+      ]
+    },
+    {
+      "position": 9,
+      "name": "Night Forest Christmas Tycoon",
+      "score": 232.186,
+      "words": [
+        "Night",
+        "Forest",
+        "Christmas",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "christmas tycoon",
+        "christmas 99 nights",
+        "christmas tycoon 2 player"
+      ]
+    },
+    {
+      "position": 10,
+      "name": "Prison Run Christmas Obby",
+      "score": 190.368,
+      "words": [
+        "Prison",
+        "Run",
+        "Christmas",
+        "Obby"
+      ],
+      "supportedBy": [
+        "christmas obby",
+        "christmas 2 player obby",
+        "christmas obby asmr"
+      ]
+    },
+    {
+      "position": 11,
+      "name": "Christmas Tower Escape",
+      "score": 187.418,
+      "words": [
+        "Christmas",
+        "Tower",
+        "Escape"
+      ],
+      "supportedBy": [
+        "christmas tower",
+        "christmas team escape",
+        "christmas troll tower"
+      ]
+    },
+    {
+      "position": 12,
+      "name": "UGC Christmas Tycoon",
+      "score": 185.112,
+      "words": [
+        "UGC",
+        "Christmas",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "christmas tycoon",
+        "christmas tycoon 2 player",
+        "christmas ugc"
+      ]
+    },
+    {
+      "position": 13,
+      "name": "Asmr Christmas Obby",
+      "score": 150.591,
+      "words": [
+        "Asmr",
+        "Christmas",
+        "Obby"
+      ],
+      "supportedBy": [
+        "christmas obby",
+        "christmas 2 player obby",
+        "christmas obby asmr"
+      ]
+    },
+    {
+      "position": 14,
+      "name": "Bakery Christmas Tycoon",
+      "score": 146.734,
+      "words": [
+        "Bakery",
+        "Christmas",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "christmas tycoon",
+        "christmas bakery simulator",
+        "christmas tycoon 2 player"
+      ]
+    },
+    {
+      "position": 15,
+      "name": "Christmas Tower Story",
+      "score": 143.888,
+      "words": [
+        "Christmas",
+        "Tower",
+        "Story"
+      ],
+      "supportedBy": [
+        "christmas tower",
+        "christmas story",
+        "christmas troll tower"
+      ]
+    },
+    {
+      "position": 16,
+      "name": "Dress Impress Christmas Obby",
+      "score": 119.954,
+      "words": [
+        "Dress",
+        "Impress",
+        "Christmas",
+        "Obby"
+      ],
+      "supportedBy": [
+        "christmas obby",
+        "christmas 2 player obby",
+        "christmas obby asmr"
+      ]
+    },
+    {
+      "position": 17,
+      "name": "Team Christmas Tycoon",
+      "score": 116.828,
+      "words": [
+        "Team",
+        "Christmas",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "christmas tycoon",
+        "christmas team escape",
+        "christmas tycoon 2 player"
+      ]
+    },
+    {
+      "position": 18,
+      "name": "Christmas Tree Simulator",
+      "score": 115.009,
+      "words": [
+        "Christmas",
+        "Tree",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "christmas tree",
+        "christmas bakery simulator",
+        "christmas cookie simulator"
+      ]
+    },
+    {
+      "position": 19,
+      "name": "Avatar Outfits Christmas Story",
+      "score": 105.554,
+      "words": [
+        "Avatar",
+        "Outfits",
+        "Christmas",
+        "Story"
+      ],
+      "supportedBy": [
+        "christmas story",
+        "christmas outfits",
+        "christmas outfit tower"
+      ]
+    },
+    {
+      "position": 20,
+      "name": "Christmas Tower RP",
+      "score": 105.105,
+      "words": [
+        "Christmas",
+        "Tower",
+        "RP"
+      ],
+      "supportedBy": [
+        "christmas tower",
+        "christmas troll tower",
+        "christmas outfit tower"
+      ]
+    },
+    {
+      "position": 21,
+      "name": "Santa Christmas Obby",
+      "score": 95.499,
+      "words": [
+        "Santa",
+        "Christmas",
+        "Obby"
+      ],
+      "supportedBy": [
+        "christmas obby",
+        "christmas 2 player obby",
+        "christmas obby asmr"
+      ]
+    },
+    {
+      "position": 22,
+      "name": "Horror Christmas Tycoon",
+      "score": 92.863,
+      "words": [
+        "Horror",
+        "Christmas",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "christmas tycoon",
+        "christmas tycoon 2 player",
+        "christmas horror"
+      ]
+    },
+    {
+      "position": 23,
+      "name": "Christmas Team Escape",
+      "score": 84.837,
+      "words": [
+        "Christmas",
+        "Team",
+        "Escape"
+      ],
+      "supportedBy": [
+        "christmas team escape",
+        "christmas escape room",
+        "christmas escape"
+      ]
+    },
+    {
+      "position": 24,
+      "name": "Christmas Tower Troll",
+      "score": 83.979,
+      "words": [
+        "Christmas",
+        "Tower",
+        "Troll"
+      ],
+      "supportedBy": [
+        "christmas tower",
+        "christmas troll tower",
+        "christmas outfit tower"
+      ]
+    },
+    {
+      "position": 25,
+      "name": "Christmas Outfits",
+      "score": 82.027,
+      "words": [
+        "Christmas",
+        "Outfits"
+      ],
+      "supportedBy": [
+        "christmas outfits",
+        "christmas outfit tower",
+        "christmas matching outfits"
+      ]
+    }
+  ],
+  "namesNote": null,
+  "keywords": [
+    {
+      "text": "christmas",
+      "score": 1354.634
+    },
+    {
+      "text": "obby",
+      "score": 180.303
+    },
+    {
+      "text": "tower",
+      "score": 172.567
+    },
+    {
+      "text": "tycoon",
+      "score": 170.096
+    },
+    {
+      "text": "christmas tycoon",
+      "score": 168.373
+    },
+    {
+      "text": "christmas obby",
+      "score": 156.061
+    },
+    {
+      "text": "christmas tower",
+      "score": 138.376
+    },
+    {
+      "text": "christmas tree",
+      "score": 96.063
+    },
+    {
+      "text": "tree",
+      "score": 94.354
+    },
+    {
+      "text": "christmas story",
+      "score": 73.103
+    },
+    {
+      "text": "story",
+      "score": 73.022
+    },
+    {
+      "text": "christmas 2",
+      "score": 67.164
+    },
+    {
+      "text": "player obby",
+      "score": 60.104
+    },
+    {
+      "text": "player",
+      "score": 59.693
+    },
+    {
+      "text": "outfits",
+      "score": 53.229
+    },
+    {
+      "text": "christmas outfit",
+      "score": 49.515
+    },
+    {
+      "text": "escape",
+      "score": 34.057
+    },
+    {
+      "text": "christmas 99",
+      "score": 31.227
+    },
+    {
+      "text": "christmas bakery",
+      "score": 25.183
+    },
+    {
+      "text": "simulator",
+      "score": 24.877
+    },
+    {
+      "text": "bakery simulator",
+      "score": 23.383
+    },
+    {
+      "text": "tycoon 2",
+      "score": 23.076
+    },
+    {
+      "text": "ugc",
+      "score": 22.215
+    },
+    {
+      "text": "christmas team",
+      "score": 21.911
+    },
+    {
+      "text": "team escape",
+      "score": 21.795
+    },
+    {
+      "text": "asmr",
+      "score": 19.169
+    },
+    {
+      "text": "bakery",
+      "score": 18.906
+    },
+    {
+      "text": "night",
+      "score": 17.979
+    },
+    {
+      "text": "christmas escape",
+      "score": 17.84
+    },
+    {
+      "text": "obby asmr",
+      "score": 17.772
+    }
+  ],
+  "topSearches": [
+    {
+      "rank": 1,
+      "text": "christmas tycoon",
+      "score": 251.638,
+      "appearances": 406,
+      "bestRank": 1
+    },
+    {
+      "rank": 2,
+      "text": "christmas tower",
+      "score": 217.677,
+      "appearances": 456,
+      "bestRank": 1
+    },
+    {
+      "rank": 3,
+      "text": "christmas obby",
+      "score": 204.387,
+      "appearances": 388,
+      "bestRank": 1
+    },
+    {
+      "rank": 4,
+      "text": "christmas games",
+      "score": 176.788,
+      "appearances": 288,
+      "bestRank": 1
+    },
+    {
+      "rank": 5,
+      "text": "christmas tree",
+      "score": 158.597,
+      "appearances": 334,
+      "bestRank": 1
+    },
+    {
+      "rank": 6,
+      "text": "christmas 2 player obby",
+      "score": 115.817,
+      "appearances": 374,
+      "bestRank": 1
+    },
+    {
+      "rank": 7,
+      "text": "christmas story",
+      "score": 101.68,
+      "appearances": 199,
+      "bestRank": 1
+    },
+    {
+      "rank": 8,
+      "text": "christmas",
+      "score": 55.299,
+      "appearances": 81,
+      "bestRank": 1
+    },
+    {
+      "rank": 9,
+      "text": "christmas outfits",
+      "score": 50.181,
+      "appearances": 169,
+      "bestRank": 1
+    },
+    {
+      "rank": 10,
+      "text": "christmas bakery simulator",
+      "score": 46.192,
+      "appearances": 107,
+      "bestRank": 1
+    },
+    {
+      "rank": 11,
+      "text": "christmas team escape",
+      "score": 42.421,
+      "appearances": 111,
+      "bestRank": 1
+    },
+    {
+      "rank": 12,
+      "text": "christmas 99 nights",
+      "score": 40.664,
+      "appearances": 92,
+      "bestRank": 1
+    },
+    {
+      "rank": 13,
+      "text": "christmas tycoon 2 player",
+      "score": 39.053,
+      "appearances": 111,
+      "bestRank": 1
+    },
+    {
+      "rank": 14,
+      "text": "christmas obby asmr",
+      "score": 35.543,
+      "appearances": 168,
+      "bestRank": 1
+    },
+    {
+      "rank": 15,
+      "text": "christmas troll tower",
+      "score": 28.896,
+      "appearances": 96,
+      "bestRank": 1
+    },
+    {
+      "rank": 16,
+      "text": "christmas town",
+      "score": 25.275,
+      "appearances": 126,
+      "bestRank": 1
+    },
+    {
+      "rank": 17,
+      "text": "christmas caroling",
+      "score": 25.04,
+      "appearances": 97,
+      "bestRank": 1
+    },
+    {
+      "rank": 18,
+      "text": "christmas horror",
+      "score": 24.88,
+      "appearances": 45,
+      "bestRank": 1
+    },
+    {
+      "rank": 19,
+      "text": "christmas escape room",
+      "score": 21.041,
+      "appearances": 49,
+      "bestRank": 1
+    },
+    {
+      "rank": 20,
+      "text": "christmas obby 2 player",
+      "score": 19.664,
+      "appearances": 49,
+      "bestRank": 1
+    },
+    {
+      "rank": 21,
+      "text": "christmas brookhaven",
+      "score": 18.057,
+      "appearances": 58,
+      "bestRank": 1
+    },
+    {
+      "rank": 22,
+      "text": "christmas outfit tower",
+      "score": 17.437,
+      "appearances": 85,
+      "bestRank": 1
+    },
+    {
+      "rank": 23,
+      "text": "christmas event",
+      "score": 16.535,
+      "appearances": 45,
+      "bestRank": 1
+    },
+    {
+      "rank": 24,
+      "text": "christmas market",
+      "score": 15.933,
+      "appearances": 35,
+      "bestRank": 1
+    },
+    {
+      "rank": 25,
+      "text": "christmas dress to impress",
+      "score": 15.739,
+      "appearances": 47,
+      "bestRank": 1
+    },
+    {
+      "rank": 26,
+      "text": "christmas ugc",
+      "score": 15.395,
+      "appearances": 49,
+      "bestRank": 1
+    },
+    {
+      "rank": 27,
+      "text": "christmas games story",
+      "score": 14.891,
+      "appearances": 40,
+      "bestRank": 1
+    },
+    {
+      "rank": 28,
+      "text": "christmas experience",
+      "score": 14.095,
+      "appearances": 28,
+      "bestRank": 1
+    },
+    {
+      "rank": 29,
+      "text": "christmas cookie simulator",
+      "score": 14.014,
+      "appearances": 34,
+      "bestRank": 1
+    },
+    {
+      "rank": 30,
+      "text": "christmas 2 player tycoon",
+      "score": 12.328,
+      "appearances": 29,
+      "bestRank": 1
+    },
+    {
+      "rank": 31,
+      "text": "christmas scary",
+      "score": 11.444,
+      "appearances": 38,
+      "bestRank": 1
+    },
+    {
+      "rank": 32,
+      "text": "christmas towers",
+      "score": 11.423,
+      "appearances": 39,
+      "bestRank": 1
+    },
+    {
+      "rank": 33,
+      "text": "christmas games on roblox",
+      "score": 11.031,
+      "appearances": 34,
+      "bestRank": 1
+    },
+    {
+      "rank": 34,
+      "text": "christmas story game",
+      "score": 10.426,
+      "appearances": 27,
+      "bestRank": 1
+    },
+    {
+      "rank": 35,
+      "text": "christmas obby tower",
+      "score": 10.325,
+      "appearances": 31,
+      "bestRank": 1
+    },
+    {
+      "rank": 36,
+      "text": "christmas tower asmr",
+      "score": 10.152,
+      "appearances": 34,
+      "bestRank": 1
+    },
+    {
+      "rank": 37,
+      "text": "christmas nightmare",
+      "score": 9.598,
+      "appearances": 16,
+      "bestRank": 1
+    },
+    {
+      "rank": 38,
+      "text": "christmas games two player",
+      "score": 9.52,
+      "appearances": 23,
+      "bestRank": 1
+    },
+    {
+      "rank": 39,
+      "text": "christmas obby hard",
+      "score": 9.353,
+      "appearances": 32,
+      "bestRank": 1
+    },
+    {
+      "rank": 40,
+      "text": "christmas shop",
+      "score": 9.301,
+      "appearances": 26,
+      "bestRank": 1
+    },
+    {
+      "rank": 41,
+      "text": "christmas 99 in the forest",
+      "score": 8.985,
+      "appearances": 21,
+      "bestRank": 2
+    },
+    {
+      "rank": 42,
+      "text": "christmas tycoons",
+      "score": 8.985,
+      "appearances": 23,
+      "bestRank": 2
+    },
+    {
+      "rank": 43,
+      "text": "christmas keyboard",
+      "score": 8.966,
+      "appearances": 37,
+      "bestRank": 1
+    },
+    {
+      "rank": 44,
+      "text": "christmas matching outfits",
+      "score": 8.776,
+      "appearances": 22,
+      "bestRank": 1
+    },
+    {
+      "rank": 45,
+      "text": "christmas lights",
+      "score": 8.496,
+      "appearances": 22,
+      "bestRank": 1
+    },
+    {
+      "rank": 46,
+      "text": "christmas prison run",
+      "score": 7.972,
+      "appearances": 35,
+      "bestRank": 1
+    },
+    {
+      "rank": 47,
+      "text": "christmas rp",
+      "score": 7.823,
+      "appearances": 24,
+      "bestRank": 1
+    },
+    {
+      "rank": 48,
+      "text": "christmas ugc tower",
+      "score": 7.796,
+      "appearances": 16,
+      "bestRank": 2
+    },
+    {
+      "rank": 49,
+      "text": "christmas afk for free ugc",
+      "score": 7.746,
+      "appearances": 18,
+      "bestRank": 1
+    },
+    {
+      "rank": 50,
+      "text": "christmas rps",
+      "score": 7.669,
+      "appearances": 19,
+      "bestRank": 1
+    }
+  ],
+  "topGames": [
+    {
+      "name": "BARRY'S PRISON RUN!",
+      "rawName": "🚨BARRY'S PRISON RUN! (OBBY)",
+      "playerCount": 17700,
+      "url": "https://www.roblox.com/games/8712817601/BARRYS-PRISON-RUN",
+      "foundBy": "christmas team escape"
+    },
+    {
+      "name": "Eat THE Ice Cream",
+      "rawName": "[❄️] Eat THE Ice Cream ",
+      "playerCount": 4839,
+      "url": "https://www.roblox.com/games/122457853396363/Eat-THE-Ice-Cream",
+      "foundBy": "christmas bakery simulator"
+    },
+    {
+      "name": "Tree Mansion Tycoon",
+      "rawName": "🌳 Tree Mansion Tycoon",
+      "playerCount": 3112,
+      "url": "https://www.roblox.com/games/85872530241262/Tree-Mansion-Tycoon",
+      "foundBy": "christmas tree"
+    },
+    {
+      "name": "Elf off the Shelf",
+      "rawName": "Elf off the Shelf",
+      "playerCount": 2979,
+      "url": "https://www.roblox.com/games/122158054238364/Elf-off-the-Shelf",
+      "foundBy": "christmas"
+    },
+    {
+      "name": "ESCAPE EVIL SANTA!",
+      "rawName": "ESCAPE EVIL SANTA! (OBBY) 🎄",
+      "playerCount": 2235,
+      "url": "https://www.roblox.com/games/84655845944170/ESCAPE-EVIL-SANTA",
+      "foundBy": "christmas"
+    },
+    {
+      "name": "Would You Rather: Christmas Outfit Towers!",
+      "rawName": "🐾 Would You Rather: Christmas Outfit Towers! ☃️",
+      "playerCount": 1961,
+      "url": "https://www.roblox.com/games/100422494372850/Would-You-Rather-Christmas-Outfit-Towers",
+      "foundBy": "christmas"
+    },
+    {
+      "name": "Would You Rather: Celebrity Tower",
+      "rawName": "Would You Rather: Celebrity Tower",
+      "playerCount": 1812,
+      "url": "https://www.roblox.com/games/71099982892966/Would-You-Rather-Celebrity-Tower",
+      "foundBy": "christmas tower"
+    },
+    {
+      "name": "Where's Santa",
+      "rawName": "Where's Santa [Story]",
+      "playerCount": 1547,
+      "url": "https://www.roblox.com/games/8388259310/Wheres-Santa",
+      "foundBy": "christmas"
+    },
+    {
+      "name": "You Are Santa",
+      "rawName": "You Are Santa 🎅",
+      "playerCount": 1453,
+      "url": "https://www.roblox.com/games/72873916900699/You-Are-Santa",
+      "foundBy": "christmas story"
+    },
+    {
+      "name": "Sort Santa's List",
+      "rawName": "Sort Santa's List",
+      "playerCount": 1426,
+      "url": "https://www.roblox.com/games/135620689603166/Sort-Santas-List",
+      "foundBy": "christmas"
+    },
+    {
+      "name": "Run a Christmas Tree Lot",
+      "rawName": "Run a Christmas Tree Lot",
+      "playerCount": 1369,
+      "url": "https://www.roblox.com/games/112146301142141/Run-a-Christmas-Tree-Lot",
+      "foundBy": "christmas tree"
+    },
+    {
+      "name": "Would You Rather: Christmas Outfit Tower",
+      "rawName": "Would You Rather: Christmas Outfit Tower 🎄",
+      "playerCount": 923,
+      "url": "https://www.roblox.com/games/99296600207055/Would-You-Rather-Christmas-Outfit-Tower",
+      "foundBy": "christmas"
+    },
+    {
+      "name": "Escape Kitty's House!",
+      "rawName": " Escape Kitty's House! [OBBY]",
+      "playerCount": 851,
+      "url": "https://www.roblox.com/games/85494335089965/Escape-Kittys-House",
+      "foundBy": "christmas team escape"
+    },
+    {
+      "name": "Christmas Obby",
+      "rawName": "🎄 Christmas Obby",
+      "playerCount": 824,
+      "url": "https://www.roblox.com/games/15360006682/Christmas-Obby",
+      "foundBy": "christmas obby"
+    },
+    {
+      "name": "Would You Rather: Christmas Outfit Tower",
+      "rawName": "Would You Rather: Christmas Outfit Tower 🎄",
+      "playerCount": 817,
+      "url": "https://www.roblox.com/games/75586533780919/Would-You-Rather-Christmas-Outfit-Tower",
+      "foundBy": "christmas"
+    },
+    {
+      "name": "Easy Size Obby",
+      "rawName": "Easy Size Obby",
+      "playerCount": 771,
+      "url": "https://www.roblox.com/games/14337656835/Easy-Size-Obby",
+      "foundBy": "christmas obby"
+    },
+    {
+      "name": "Christmas Mansion Tycoon",
+      "rawName": "Christmas Mansion Tycoon 🎄",
+      "playerCount": 663,
+      "url": "https://www.roblox.com/games/112926247106345/Christmas-Mansion-Tycoon",
+      "foundBy": "christmas tycoon"
+    },
+    {
+      "name": "Christmas Tower",
+      "rawName": "🎄 Christmas Tower",
+      "playerCount": 621,
+      "url": "https://www.roblox.com/games/135736301296289/Christmas-Tower",
+      "foundBy": "christmas tower"
+    },
+    {
+      "name": "Ghost & Alive",
+      "rawName": "Ghost & Alive 👻 [2 Player Obby]",
+      "playerCount": 596,
+      "url": "https://www.roblox.com/games/132187523452797/Ghost-Alive",
+      "foundBy": "christmas 2 player obby"
+    },
+    {
+      "name": "Sinister Christmas",
+      "rawName": "Sinister Christmas [HORROR]",
+      "playerCount": 591,
+      "url": "https://www.roblox.com/games/136532361093892/Sinister-Christmas",
+      "foundBy": "christmas story"
+    },
+    {
+      "name": "CRAZY CHEFS!",
+      "rawName": "CRAZY CHEFS! 👨‍🍳",
+      "playerCount": 535,
+      "url": "https://www.roblox.com/games/18102078939/CRAZY-CHEFS",
+      "foundBy": "christmas bakery simulator"
+    },
+    {
+      "name": "Would You Rather: Christmas Contest Tower",
+      "rawName": "🎄Would You Rather: Christmas Contest Tower🎄",
+      "playerCount": 510,
+      "url": "https://www.roblox.com/games/114818112626629/Would-You-Rather-Christmas-Contest-Tower",
+      "foundBy": "christmas tower"
+    },
+    {
+      "name": "Make Viral Candy!",
+      "rawName": "Make Viral Candy! 🍬",
+      "playerCount": 433,
+      "url": "https://www.roblox.com/games/92696280499166/Make-Viral-Candy",
+      "foundBy": "christmas bakery simulator"
+    },
+    {
+      "name": "Obby Together",
+      "rawName": "Obby Together (2 Players)",
+      "playerCount": 433,
+      "url": "https://www.roblox.com/games/115005590982874/Obby-Together",
+      "foundBy": "christmas team escape"
+    },
+    {
+      "name": "Run a Christmas Bakery",
+      "rawName": "[⌛UPD] Run a Christmas Bakery",
+      "playerCount": 383,
+      "url": "https://www.roblox.com/games/117268442297684/Run-a-Christmas-Bakery",
+      "foundBy": "christmas bakery simulator"
+    },
+    {
+      "name": "My Christmas Market",
+      "rawName": "My Christmas Market 🎁🎄",
+      "playerCount": 368,
+      "url": "https://www.roblox.com/games/112449863413011/My-Christmas-Market",
+      "foundBy": "christmas tree"
+    },
+    {
+      "name": "2 Player Christmas Tycoon",
+      "rawName": "2 Player Christmas Tycoon 🎄",
+      "playerCount": 320,
+      "url": "https://www.roblox.com/games/122577774529741/2-Player-Christmas-Tycoon",
+      "foundBy": "christmas tycoon"
+    },
+    {
+      "name": "Present Delivery",
+      "rawName": "🎁 Present Delivery [2 Players]",
+      "playerCount": 306,
+      "url": "https://www.roblox.com/games/115024756901397/Present-Delivery",
+      "foundBy": "christmas 2 player obby"
+    },
+    {
+      "name": "Color Your Christmas Scene!",
+      "rawName": "(UPD) Color Your Christmas Scene!",
+      "playerCount": 290,
+      "url": "https://www.roblox.com/games/119802016711610/Color-Your-Christmas-Scene",
+      "foundBy": "christmas"
+    },
+    {
+      "name": "Sleigh Ride to the North Pole!",
+      "rawName": "Sleigh Ride to the North Pole!",
+      "playerCount": 249,
+      "url": "https://www.roblox.com/games/15319296009/Sleigh-Ride-to-the-North-Pole",
+      "foundBy": "christmas tree"
+    }
+  ]
+}

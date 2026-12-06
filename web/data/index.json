@@ -2,6 +2,96 @@
   "schemaVersion": 1,
   "runs": [
     {
+      "runId": "20261206-102914-christmas-race",
+      "genre": "christmas race",
+      "budget": 1000,
+      "searchesMade": 1000,
+      "status": "complete",
+      "finishedAt": "2026-12-06T10:40:21Z",
+      "topName": "Tower Santa Christmas Race Clicker"
+    },
+    {
+      "runId": "20261206-101807-ski",
+      "genre": "ski",
+      "budget": 1000,
+      "searchesMade": 1000,
+      "status": "complete",
+      "finishedAt": "2026-12-06T10:29:14Z",
+      "topName": "Ski Toilet Tower Defense"
+    },
+    {
+      "runId": "20261206-100700-downhill",
+      "genre": "downhill",
+      "budget": 1000,
+      "searchesMade": 1000,
+      "status": "complete",
+      "finishedAt": "2026-12-06T10:18:06Z",
+      "topName": "Downhill Biking"
+    },
+    {
+      "runId": "20261206-095551-racing",
+      "genre": "racing",
+      "budget": 1000,
+      "searchesMade": 1000,
+      "status": "complete",
+      "finishedAt": "2026-12-06T10:06:59Z",
+      "topName": "Car Bike Racing"
+    },
+    {
+      "runId": "20261206-094444-winter",
+      "genre": "winter",
+      "budget": 1000,
+      "searchesMade": 1000,
+      "status": "complete",
+      "finishedAt": "2026-12-06T09:55:51Z",
+      "topName": "Winter Spotlight"
+    },
+    {
+      "runId": "20261206-093336-snow",
+      "genre": "snow",
+      "budget": 1000,
+      "searchesMade": 1000,
+      "status": "complete",
+      "finishedAt": "2026-12-06T09:44:43Z",
+      "topName": "Snow RPG"
+    },
+    {
+      "runId": "20261206-092227-sledding",
+      "genre": "sledding",
+      "budget": 1000,
+      "searchesMade": 1000,
+      "status": "complete",
+      "finishedAt": "2026-12-06T09:33:35Z",
+      "topName": "Down Tower Sledding Simulator"
+    },
+    {
+      "runId": "20261206-091121-sled",
+      "genre": "sled",
+      "budget": 1000,
+      "searchesMade": 1000,
+      "status": "complete",
+      "finishedAt": "2026-12-06T09:22:27Z",
+      "topName": "Sled Obby"
+    },
+    {
+      "runId": "20261206-090014-santa",
+      "genre": "santa",
+      "budget": 1000,
+      "searchesMade": 1000,
+      "status": "complete",
+      "finishedAt": "2026-12-06T09:11:20Z",
+      "topName": "Santa Security"
+    },
+    {
+      "runId": "20261206-084907-christmas",
+      "genre": "christmas",
+      "budget": 1000,
+      "searchesMade": 1000,
+      "status": "complete",
+      "finishedAt": "2026-12-06T09:00:13Z",
+      "topName": "Tree Tower Christmas Obby"
+    },
+    {
       "runId": "20261117-151142-animal-tycoon",
       "genre": "animal tycoon",
       "budget": 1000,

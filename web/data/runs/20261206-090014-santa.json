@@ -1,0 +1,1084 @@
+{
+  "schemaVersion": 1,
+  "engineVersion": "1.4.0",
+  "run": {
+    "runId": "20261206-090014-santa",
+    "genre": "santa",
+    "budget": 1000,
+    "searchesMade": 1000,
+    "gameSearchesMade": 10,
+    "status": "complete",
+    "stopReason": "budget",
+    "startedAt": "2026-12-06T09:00:14Z",
+    "finishedAt": "2026-12-06T09:11:20Z",
+    "issue": null,
+    "genreWords": [
+      "santa"
+    ]
+  },
+  "names": [
+    {
+      "position": 1,
+      "name": "Santa Security",
+      "score": 178.497,
+      "words": [
+        "Santa",
+        "Security"
+      ],
+      "supportedBy": [
+        "santa security",
+        "santa security horror",
+        "santa security rp"
+      ]
+    },
+    {
+      "position": 2,
+      "name": "Santa Story",
+      "score": 151.06,
+      "words": [
+        "Santa",
+        "Story"
+      ],
+      "supportedBy": [
+        "santa story",
+        "santa stories",
+        "santas story"
+      ]
+    },
+    {
+      "position": 3,
+      "name": "Claus Sleigh Santa Story",
+      "score": 120.054,
+      "words": [
+        "Claus",
+        "Sleigh",
+        "Santa",
+        "Story"
+      ],
+      "supportedBy": [
+        "santa story",
+        "santa claus",
+        "santa sleigh"
+      ]
+    },
+    {
+      "position": 4,
+      "name": "Santa Fe RP",
+      "score": 117.917,
+      "words": [
+        "Santa",
+        "Fe",
+        "RP"
+      ],
+      "supportedBy": [
+        "santa fe rp",
+        "santa fé rp",
+        "santa fe"
+      ]
+    },
+    {
+      "position": 5,
+      "name": "Little Helper Santa Roleplay",
+      "score": 108.445,
+      "words": [
+        "Little",
+        "Helper",
+        "Santa",
+        "Roleplay"
+      ],
+      "supportedBy": [
+        "santa fé roleplay",
+        "santas little helper",
+        "santa s little helper"
+      ]
+    },
+    {
+      "position": 6,
+      "name": "Santa Claus",
+      "score": 89.901,
+      "words": [
+        "Santa",
+        "Claus"
+      ],
+      "supportedBy": [
+        "santa claus",
+        "santa claus games",
+        "santa claus is coming to town"
+      ]
+    },
+    {
+      "position": 7,
+      "name": "Santa Security Simulator",
+      "score": 86.923,
+      "words": [
+        "Santa",
+        "Security",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "santa security",
+        "santa simulator",
+        "santa security horror"
+      ]
+    },
+    {
+      "position": 8,
+      "name": "Prison Run Santa Story",
+      "score": 75.192,
+      "words": [
+        "Prison",
+        "Run",
+        "Santa",
+        "Story"
+      ],
+      "supportedBy": [
+        "santa story",
+        "santa prison run",
+        "santa mode prison run"
+      ]
+    },
+    {
+      "position": 9,
+      "name": "Santa Workshop Roleplay",
+      "score": 67.67,
+      "words": [
+        "Santa",
+        "Workshop",
+        "Roleplay"
+      ],
+      "supportedBy": [
+        "santa fé roleplay",
+        "santa s workshop",
+        "santas workshop"
+      ]
+    },
+    {
+      "position": 10,
+      "name": "Santa Security Tycoon",
+      "score": 67.179,
+      "words": [
+        "Santa",
+        "Security",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "santa security",
+        "santa tycoon",
+        "santa stole my tycoon"
+      ]
+    },
+    {
+      "position": 11,
+      "name": "Santa Sleigh",
+      "score": 64.665,
+      "words": [
+        "Santa",
+        "Sleigh"
+      ],
+      "supportedBy": [
+        "santa sleigh",
+        "santa sleigh 2 player",
+        "santas sleigh"
+      ]
+    },
+    {
+      "position": 12,
+      "name": "Santa Claus Obby",
+      "score": 58.415,
+      "words": [
+        "Santa",
+        "Claus",
+        "Obby"
+      ],
+      "supportedBy": [
+        "santa claus",
+        "santa obby",
+        "santa claus games"
+      ]
+    },
+    {
+      "position": 13,
+      "name": "Santa Simulator",
+      "score": 57.419,
+      "words": [
+        "Santa",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "santa simulator",
+        "santa simulator 2",
+        "santa line simulator"
+      ]
+    },
+    {
+      "position": 14,
+      "name": "Slap Tower Santa RP",
+      "score": 55.746,
+      "words": [
+        "Slap",
+        "Tower",
+        "Santa",
+        "RP"
+      ],
+      "supportedBy": [
+        "santa fe rp",
+        "santa fé rp",
+        "santa tower"
+      ]
+    },
+    {
+      "position": 15,
+      "name": "Santa Little Helper",
+      "score": 51.994,
+      "words": [
+        "Santa",
+        "Little",
+        "Helper"
+      ],
+      "supportedBy": [
+        "santas little helper",
+        "santa s little helper",
+        "santa little helper"
+      ]
+    },
+    {
+      "position": 16,
+      "name": "Brainrot Factory Santa Story",
+      "score": 51.456,
+      "words": [
+        "Brainrot",
+        "Factory",
+        "Santa",
+        "Story"
+      ],
+      "supportedBy": [
+        "santa story",
+        "santas brainrot factory",
+        "santa s brainrot factory"
+      ]
+    },
+    {
+      "position": 17,
+      "name": "Santa Security Horror",
+      "score": 46.953,
+      "words": [
+        "Santa",
+        "Security",
+        "Horror"
+      ],
+      "supportedBy": [
+        "santa security",
+        "santa horror",
+        "santa security horror"
+      ]
+    },
+    {
+      "position": 18,
+      "name": "Santa Rudolph Roleplay",
+      "score": 45.201,
+      "words": [
+        "Santa",
+        "Rudolph",
+        "Roleplay"
+      ],
+      "supportedBy": [
+        "santa fé roleplay",
+        "santa and rudolph 2 player",
+        "san diego border roleplay"
+      ]
+    },
+    {
+      "position": 19,
+      "name": "Santa Workshop RP",
+      "score": 41.601,
+      "words": [
+        "Santa",
+        "Workshop",
+        "RP"
+      ],
+      "supportedBy": [
+        "santa fe rp",
+        "santa s workshop",
+        "santas workshop"
+      ]
+    },
+    {
+      "position": 20,
+      "name": "Santa Claus Coming Town",
+      "score": 40.735,
+      "words": [
+        "Santa",
+        "Claus",
+        "Coming",
+        "Town"
+      ],
+      "supportedBy": [
+        "santa claus",
+        "santa claus games",
+        "santa claus is coming to town"
+      ]
+    },
+    {
+      "position": 21,
+      "name": "Santa Prison Run",
+      "score": 40.271,
+      "words": [
+        "Santa",
+        "Prison",
+        "Run"
+      ],
+      "supportedBy": [
+        "santa prison run",
+        "santa mode prison run",
+        "santa prison"
+      ]
+    },
+    {
+      "position": 22,
+      "name": "Santa Clause Escape",
+      "score": 40.029,
+      "words": [
+        "Santa",
+        "Clause",
+        "Escape"
+      ],
+      "supportedBy": [
+        "santa clause",
+        "santa escape",
+        "santa clause escape"
+      ]
+    },
+    {
+      "position": 23,
+      "name": "Santa Tycoon",
+      "score": 39.94,
+      "words": [
+        "Santa",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "santa tycoon",
+        "santa stole my tycoon",
+        "santas workshop tycoon"
+      ]
+    },
+    {
+      "position": 24,
+      "name": "Gift Line Santa Story",
+      "score": 39.661,
+      "words": [
+        "Gift",
+        "Line",
+        "Santa",
+        "Story"
+      ],
+      "supportedBy": [
+        "santa story",
+        "santas gift line",
+        "santa gift line"
+      ]
+    },
+    {
+      "position": 25,
+      "name": "Santa Sleigh Ride",
+      "score": 37.143,
+      "words": [
+        "Santa",
+        "Sleigh",
+        "Ride"
+      ],
+      "supportedBy": [
+        "santa sleigh",
+        "santa ride",
+        "santa sleigh 2 player"
+      ]
+    }
+  ],
+  "namesNote": null,
+  "keywords": [
+    {
+      "text": "santa",
+      "score": 573.749
+    },
+    {
+      "text": "santa security",
+      "score": 53.56
+    },
+    {
+      "text": "security",
+      "score": 53.004
+    },
+    {
+      "text": "santa claus",
+      "score": 52.045
+    },
+    {
+      "text": "claus",
+      "score": 42.5
+    },
+    {
+      "text": "santa story",
+      "score": 39.994
+    },
+    {
+      "text": "story",
+      "score": 39.777
+    },
+    {
+      "text": "player",
+      "score": 37.516
+    },
+    {
+      "text": "santa 2",
+      "score": 33.309
+    },
+    {
+      "text": "roleplay",
+      "score": 32.369
+    },
+    {
+      "text": "little helper",
+      "score": 30.827
+    },
+    {
+      "text": "sleigh",
+      "score": 27.869
+    },
+    {
+      "text": "santa sleigh",
+      "score": 27.823
+    },
+    {
+      "text": "workshop",
+      "score": 26.011
+    },
+    {
+      "text": "santas little",
+      "score": 25.519
+    },
+    {
+      "text": "helper",
+      "score": 23.806
+    },
+    {
+      "text": "santa s",
+      "score": 21.535
+    },
+    {
+      "text": "santa fe",
+      "score": 21.425
+    },
+    {
+      "text": "santa rudolph",
+      "score": 20.69
+    },
+    {
+      "text": "little",
+      "score": 20.633
+    },
+    {
+      "text": "santas workshop",
+      "score": 20.045
+    },
+    {
+      "text": "simulator",
+      "score": 19.246
+    },
+    {
+      "text": "rudolph 2",
+      "score": 19.071
+    },
+    {
+      "text": "santa simulator",
+      "score": 18.922
+    },
+    {
+      "text": "fe rp",
+      "score": 18.83
+    },
+    {
+      "text": "prison run",
+      "score": 17.518
+    },
+    {
+      "text": "prison",
+      "score": 17.399
+    },
+    {
+      "text": "tycoon",
+      "score": 16.788
+    },
+    {
+      "text": "tower",
+      "score": 15.187
+    },
+    {
+      "text": "obby",
+      "score": 14.509
+    }
+  ],
+  "topSearches": [
+    {
+      "rank": 1,
+      "text": "santa security",
+      "score": 98.712,
+      "appearances": 153,
+      "bestRank": 1
+    },
+    {
+      "rank": 2,
+      "text": "santa fé roleplay",
+      "score": 84.508,
+      "appearances": 171,
+      "bestRank": 1
+    },
+    {
+      "rank": 3,
+      "text": "santa story",
+      "score": 71.397,
+      "appearances": 132,
+      "bestRank": 1
+    },
+    {
+      "rank": 4,
+      "text": "santa 2 player",
+      "score": 62.986,
+      "appearances": 124,
+      "bestRank": 1
+    },
+    {
+      "rank": 5,
+      "text": "santa claus",
+      "score": 43.853,
+      "appearances": 69,
+      "bestRank": 1
+    },
+    {
+      "rank": 6,
+      "text": "santa sleigh",
+      "score": 39.051,
+      "appearances": 99,
+      "bestRank": 1
+    },
+    {
+      "rank": 7,
+      "text": "santa and rudolph 2 player",
+      "score": 38.143,
+      "appearances": 72,
+      "bestRank": 1
+    },
+    {
+      "rank": 8,
+      "text": "santa fe rp",
+      "score": 37.661,
+      "appearances": 96,
+      "bestRank": 1
+    },
+    {
+      "rank": 9,
+      "text": "santas little helper",
+      "score": 36.784,
+      "appearances": 56,
+      "bestRank": 1
+    },
+    {
+      "rank": 10,
+      "text": "santa simulator",
+      "score": 33.443,
+      "appearances": 98,
+      "bestRank": 1
+    },
+    {
+      "rank": 11,
+      "text": "santa",
+      "score": 29.635,
+      "appearances": 44,
+      "bestRank": 1
+    },
+    {
+      "rank": 12,
+      "text": "santa s workshop",
+      "score": 23.038,
+      "appearances": 48,
+      "bestRank": 1
+    },
+    {
+      "rank": 13,
+      "text": "santa games",
+      "score": 20.43,
+      "appearances": 39,
+      "bestRank": 1
+    },
+    {
+      "rank": 14,
+      "text": "santa tycoon",
+      "score": 19.655,
+      "appearances": 36,
+      "bestRank": 1
+    },
+    {
+      "rank": 15,
+      "text": "santa obby",
+      "score": 18.803,
+      "appearances": 30,
+      "bestRank": 1
+    },
+    {
+      "rank": 16,
+      "text": "santa prison run",
+      "score": 18.208,
+      "appearances": 34,
+      "bestRank": 1
+    },
+    {
+      "rank": 17,
+      "text": "santas workshop",
+      "score": 18.082,
+      "appearances": 40,
+      "bestRank": 1
+    },
+    {
+      "rank": 18,
+      "text": "santa fé rp",
+      "score": 17.924,
+      "appearances": 46,
+      "bestRank": 1
+    },
+    {
+      "rank": 19,
+      "text": "santa tower",
+      "score": 17.244,
+      "appearances": 43,
+      "bestRank": 1
+    },
+    {
+      "rank": 20,
+      "text": "santa slap",
+      "score": 15.6,
+      "appearances": 31,
+      "bestRank": 1
+    },
+    {
+      "rank": 21,
+      "text": "santa clause",
+      "score": 13.598,
+      "appearances": 31,
+      "bestRank": 1
+    },
+    {
+      "rank": 22,
+      "text": "santa y los robux",
+      "score": 12.785,
+      "appearances": 34,
+      "bestRank": 1
+    },
+    {
+      "rank": 23,
+      "text": "santa misa",
+      "score": 12.606,
+      "appearances": 21,
+      "bestRank": 1
+    },
+    {
+      "rank": 24,
+      "text": "santa ride",
+      "score": 11.522,
+      "appearances": 19,
+      "bestRank": 1
+    },
+    {
+      "rank": 25,
+      "text": "santa workshop",
+      "score": 11.057,
+      "appearances": 16,
+      "bestRank": 1
+    },
+    {
+      "rank": 26,
+      "text": "santa sell a million trees",
+      "score": 10.847,
+      "appearances": 37,
+      "bestRank": 1
+    },
+    {
+      "rank": 27,
+      "text": "santas brainrot factory",
+      "score": 10.457,
+      "appearances": 16,
+      "bestRank": 1
+    },
+    {
+      "rank": 28,
+      "text": "santa mode prison run",
+      "score": 10.219,
+      "appearances": 28,
+      "bestRank": 1
+    },
+    {
+      "rank": 29,
+      "text": "santa claus games",
+      "score": 10.095,
+      "appearances": 29,
+      "bestRank": 1
+    },
+    {
+      "rank": 30,
+      "text": "santa claus is coming to town",
+      "score": 10.026,
+      "appearances": 27,
+      "bestRank": 1
+    },
+    {
+      "rank": 31,
+      "text": "santas gift line",
+      "score": 9.682,
+      "appearances": 21,
+      "bestRank": 1
+    },
+    {
+      "rank": 32,
+      "text": "santa stole my tycoon",
+      "score": 9.528,
+      "appearances": 35,
+      "bestRank": 2
+    },
+    {
+      "rank": 33,
+      "text": "santa s little helper",
+      "score": 9.263,
+      "appearances": 23,
+      "bestRank": 1
+    },
+    {
+      "rank": 34,
+      "text": "santa little helper",
+      "score": 8.629,
+      "appearances": 12,
+      "bestRank": 1
+    },
+    {
+      "rank": 35,
+      "text": "santa escape",
+      "score": 8.578,
+      "appearances": 20,
+      "bestRank": 1
+    },
+    {
+      "rank": 36,
+      "text": "santa claus 2 player",
+      "score": 8.387,
+      "appearances": 28,
+      "bestRank": 1
+    },
+    {
+      "rank": 37,
+      "text": "santa s brainrot factory",
+      "score": 7.359,
+      "appearances": 16,
+      "bestRank": 2
+    },
+    {
+      "rank": 38,
+      "text": "santa game",
+      "score": 7.204,
+      "appearances": 21,
+      "bestRank": 2
+    },
+    {
+      "rank": 39,
+      "text": "santa prison",
+      "score": 7.126,
+      "appearances": 16,
+      "bestRank": 2
+    },
+    {
+      "rank": 40,
+      "text": "santa horror",
+      "score": 7.107,
+      "appearances": 10,
+      "bestRank": 1
+    },
+    {
+      "rank": 41,
+      "text": "santa sleigh 2 player",
+      "score": 6.245,
+      "appearances": 16,
+      "bestRank": 1
+    },
+    {
+      "rank": 42,
+      "text": "santa fly delivery",
+      "score": 6.197,
+      "appearances": 13,
+      "bestRank": 1
+    },
+    {
+      "rank": 43,
+      "text": "santa clause escape",
+      "score": 6.024,
+      "appearances": 17,
+      "bestRank": 2
+    },
+    {
+      "rank": 44,
+      "text": "santa tracker",
+      "score": 5.633,
+      "appearances": 13,
+      "bestRank": 1
+    },
+    {
+      "rank": 45,
+      "text": "santa helper",
+      "score": 5.455,
+      "appearances": 9,
+      "bestRank": 1
+    },
+    {
+      "rank": 46,
+      "text": "santas workshop tycoon",
+      "score": 5.449,
+      "appearances": 19,
+      "bestRank": 2
+    },
+    {
+      "rank": 47,
+      "text": "santa and reindeer 2 player",
+      "score": 5.357,
+      "appearances": 11,
+      "bestRank": 1
+    },
+    {
+      "rank": 48,
+      "text": "santa factory",
+      "score": 5.267,
+      "appearances": 10,
+      "bestRank": 1
+    },
+    {
+      "rank": 49,
+      "text": "santas sleigh",
+      "score": 5.012,
+      "appearances": 14,
+      "bestRank": 2
+    },
+    {
+      "rank": 50,
+      "text": "santa claus game",
+      "score": 4.888,
+      "appearances": 25,
+      "bestRank": 1
+    }
+  ],
+  "topGames": [
+    {
+      "name": "Brookhaven RP",
+      "rawName": "Brookhaven 🏡RP",
+      "playerCount": 412362,
+      "url": "https://www.roblox.com/games/4924922222/Brookhaven-RP",
+      "foundBy": "santa fé roleplay"
+    },
+    {
+      "name": "San Diego Roleplay",
+      "rawName": "[🏠MANSIONS] San Diego Roleplay",
+      "playerCount": 10999,
+      "url": "https://www.roblox.com/games/136020512003847/San-Diego-Roleplay",
+      "foundBy": "santa fé roleplay"
+    },
+    {
+      "name": "Climb Scary Santa Tower",
+      "rawName": "Climb Scary Santa Tower",
+      "playerCount": 5397,
+      "url": "https://www.roblox.com/games/120181630261523/Climb-Scary-Santa-Tower",
+      "foundBy": "santa"
+    },
+    {
+      "name": "Don’t Miss Your Flight!",
+      "rawName": "Don’t Miss Your Flight! ✈️",
+      "playerCount": 4381,
+      "url": "https://www.roblox.com/games/117097415191933/Don-t-Miss-Your-Flight",
+      "foundBy": "santa security"
+    },
+    {
+      "name": "Elf off the Shelf",
+      "rawName": "Elf off the Shelf",
+      "playerCount": 3209,
+      "url": "https://www.roblox.com/games/122158054238364/Elf-off-the-Shelf",
+      "foundBy": "santas little helper"
+    },
+    {
+      "name": "Highschool Experience RP",
+      "rawName": "Highschool Experience RP",
+      "playerCount": 3119,
+      "url": "https://www.roblox.com/games/112333343527957/Highschool-Experience-RP",
+      "foundBy": "santa fé roleplay"
+    },
+    {
+      "name": "ESCAPE EVIL SANTA!",
+      "rawName": "ESCAPE EVIL SANTA! (OBBY) 🎄",
+      "playerCount": 2289,
+      "url": "https://www.roblox.com/games/84655845944170/ESCAPE-EVIL-SANTA",
+      "foundBy": "santa"
+    },
+    {
+      "name": "SANTA MODE PRISON RUN!",
+      "rawName": "🎅 SANTA MODE PRISON RUN! (Obby)",
+      "playerCount": 1738,
+      "url": "https://www.roblox.com/games/111499141730913/SANTA-MODE-PRISON-RUN",
+      "foundBy": "santa"
+    },
+    {
+      "name": "Where's Santa",
+      "rawName": "Where's Santa [Story]",
+      "playerCount": 1540,
+      "url": "https://www.roblox.com/games/8388259310/Wheres-Santa",
+      "foundBy": "santa"
+    },
+    {
+      "name": "You Are Santa",
+      "rawName": "You Are Santa 🎅",
+      "playerCount": 1536,
+      "url": "https://www.roblox.com/games/72873916900699/You-Are-Santa",
+      "foundBy": "santa"
+    },
+    {
+      "name": "Secure the Airport",
+      "rawName": "Secure the Airport",
+      "playerCount": 1302,
+      "url": "https://www.roblox.com/games/102054284786904/Secure-the-Airport",
+      "foundBy": "santa security"
+    },
+    {
+      "name": "Would You Rather: Christmas Outfit Tower",
+      "rawName": "Would You Rather: Christmas Outfit Tower 🎄",
+      "playerCount": 895,
+      "url": "https://www.roblox.com/games/99296600207055/Would-You-Rather-Christmas-Outfit-Tower",
+      "foundBy": "santa claus"
+    },
+    {
+      "name": "Ghost & Alive",
+      "rawName": "Ghost & Alive 👻 [2 Player Obby]",
+      "playerCount": 613,
+      "url": "https://www.roblox.com/games/132187523452797/Ghost-Alive",
+      "foundBy": "santa and rudolph 2 player"
+    },
+    {
+      "name": "Keep the Door Locked",
+      "rawName": "Keep the Door Locked🔒[UPDATE]",
+      "playerCount": 503,
+      "url": "https://www.roblox.com/games/124338404742585/Keep-the-Door-Locked",
+      "foundBy": "santa security"
+    },
+    {
+      "name": "ADOPT TWINS Seaboard City RP",
+      "rawName": "🎀ADOPT TWINS🎀Seaboard City RP🌴",
+      "playerCount": 476,
+      "url": "https://www.roblox.com/games/5407396567/ADOPT-TWINS-Seaboard-City-RP",
+      "foundBy": "santa fe rp"
+    },
+    {
+      "name": "Obby Together",
+      "rawName": "Obby Together (2 Players)",
+      "playerCount": 462,
+      "url": "https://www.roblox.com/games/115005590982874/Obby-Together",
+      "foundBy": "santa 2 player"
+    },
+    {
+      "name": "Miami Crime RP BETA",
+      "rawName": "🌴 Miami Crime RP BETA",
+      "playerCount": 436,
+      "url": "https://www.roblox.com/games/122947932880352/Miami-Crime-RP-BETA",
+      "foundBy": "santa fe rp"
+    },
+    {
+      "name": "Santa's Little Helper",
+      "rawName": "[COSTUMES] Santa's Little Helper",
+      "playerCount": 396,
+      "url": "https://www.roblox.com/games/92537801103736/Santas-Little-Helper",
+      "foundBy": "santa sleigh"
+    },
+    {
+      "name": "RP Synergy",
+      "rawName": "[🎄] RP Synergy",
+      "playerCount": 370,
+      "url": "https://www.roblox.com/games/125299131646017/Sintonia-RP",
+      "foundBy": "santa fé roleplay"
+    },
+    {
+      "name": "Present Delivery",
+      "rawName": "🎁 Present Delivery [2 Players]",
+      "playerCount": 352,
+      "url": "https://www.roblox.com/games/115024756901397/Present-Delivery",
+      "foundBy": "santa 2 player"
+    },
+    {
+      "name": "SAE RP World",
+      "rawName": "SAE RP World",
+      "playerCount": 272,
+      "url": "https://www.roblox.com/games/70790608070182/SAE-RP-World",
+      "foundBy": "santa fé roleplay"
+    },
+    {
+      "name": "Sleigh Ride to the North Pole!",
+      "rawName": "Sleigh Ride to the North Pole!",
+      "playerCount": 239,
+      "url": "https://www.roblox.com/games/15319296009/Sleigh-Ride-to-the-North-Pole",
+      "foundBy": "santa story"
+    },
+    {
+      "name": "Christmas Team Escape",
+      "rawName": "Christmas Team Escape (Santa Teamwork Obby)",
+      "playerCount": 211,
+      "url": "https://www.roblox.com/games/15466283097/Christmas-Team-Escape",
+      "foundBy": "santa 2 player"
+    },
+    {
+      "name": "Santa and Rudolph",
+      "rawName": "🎁 Santa and Rudolph [2 PLAYER OBBY]",
+      "playerCount": 195,
+      "url": "https://www.roblox.com/games/137398271065513/Santa-and-Rudolph",
+      "foundBy": "santa 2 player"
+    },
+    {
+      "name": "The Christmas Thief",
+      "rawName": "The Christmas Thief 🤢 (STORY)",
+      "playerCount": 194,
+      "url": "https://www.roblox.com/games/102294081283249/The-Christmas-Thief",
+      "foundBy": "santa story"
+    },
+    {
+      "name": "Get Santa's Present",
+      "rawName": "Get Santa's Present 🎁",
+      "playerCount": 179,
+      "url": "https://www.roblox.com/games/90569348405791/Get-Santas-Present",
+      "foundBy": "santa"
+    },
+    {
+      "name": "Tower Are you on Santa’s Nice List",
+      "rawName": "Tower | Are you on Santa’s Nice List?",
+      "playerCount": 137,
+      "url": "https://www.roblox.com/games/119458724205344/Tower-Are-you-on-Santa-s-Nice-List",
+      "foundBy": "santa story"
+    },
+    {
+      "name": "Be Santa!",
+      "rawName": "🎄Be Santa!",
+      "playerCount": 131,
+      "url": "https://www.roblox.com/games/109361190698010/Be-Santa",
+      "foundBy": "santa"
+    },
+    {
+      "name": "Be Santa!",
+      "rawName": "Be Santa! 🎅 [BETA]",
+      "playerCount": 116,
+      "url": "https://www.roblox.com/games/78457057496541/Be-Santa",
+      "foundBy": "santa"
+    },
+    {
+      "name": "Santa Security",
+      "rawName": "Santa Security [HORROR]",
+      "playerCount": 115,
+      "url": "https://www.roblox.com/games/121990887076287/Santa-Security",
+      "foundBy": "santa security"
+    }
+  ]
+}
