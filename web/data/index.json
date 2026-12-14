@@ -11,6 +11,15 @@
       "topName": "Rangers Tower Power Tycoon"
     },
     {
+      "runId": "20261214-104948-storm",
+      "genre": "storm",
+      "budget": 1000,
+      "searchesMade": 1000,
+      "status": "complete",
+      "finishedAt": "2026-12-14T11:09:01Z",
+      "topName": "Storm Chasers"
+    },
+    {
       "runId": "20261214-104942-electrician",
       "genre": "electrician",
       "budget": 1000,
