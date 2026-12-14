@@ -1,0 +1,1090 @@
+{
+  "schemaVersion": 1,
+  "engineVersion": "1.4.0",
+  "run": {
+    "runId": "20261214-104950-power",
+    "genre": "power",
+    "budget": 1000,
+    "searchesMade": 1000,
+    "gameSearchesMade": 10,
+    "status": "complete",
+    "stopReason": "budget",
+    "startedAt": "2026-12-14T10:49:50Z",
+    "finishedAt": "2026-12-14T11:09:01Z",
+    "issue": null,
+    "genreWords": [
+      "power"
+    ]
+  },
+  "names": [
+    {
+      "position": 1,
+      "name": "Rangers Tower Power Tycoon",
+      "score": 327.684,
+      "words": [
+        "Rangers",
+        "Tower",
+        "Power",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "power rangers",
+        "power tycoon",
+        "tower wall hop"
+      ]
+    },
+    {
+      "position": 2,
+      "name": "Tower Laser Power Tycoon",
+      "score": 179.528,
+      "words": [
+        "Tower",
+        "Laser",
+        "Power",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "power tycoon",
+        "tower wall hop",
+        "tower of hell"
+      ]
+    },
+    {
+      "position": 3,
+      "name": "Power Rangers",
+      "score": 158.298,
+      "words": [
+        "Power",
+        "Rangers"
+      ],
+      "supportedBy": [
+        "power rangers",
+        "power rangers merah",
+        "power rangers tycoon"
+      ]
+    },
+    {
+      "position": 4,
+      "name": "Tower City Power Simulator",
+      "score": 136.346,
+      "words": [
+        "Tower",
+        "City",
+        "Power",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "tower wall hop",
+        "tower of hell",
+        "tower defense"
+      ]
+    },
+    {
+      "position": 5,
+      "name": "Power Tycoon",
+      "score": 116.626,
+      "words": [
+        "Power",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "power tycoon",
+        "power rangers tycoon",
+        "power tycoon 2 player"
+      ]
+    },
+    {
+      "position": 6,
+      "name": "Tower Hell Power Defense",
+      "score": 101.755,
+      "words": [
+        "Tower",
+        "Hell",
+        "Power",
+        "Defense"
+      ],
+      "supportedBy": [
+        "tower wall hop",
+        "tower of hell",
+        "tower defense"
+      ]
+    },
+    {
+      "position": 7,
+      "name": "Power Lifters",
+      "score": 96.581,
+      "words": [
+        "Power",
+        "Lifters"
+      ],
+      "supportedBy": [
+        "power lifters",
+        "power lifters 2",
+        "power lifters 1"
+      ]
+    },
+    {
+      "position": 8,
+      "name": "Power Rangers Merah",
+      "score": 83.921,
+      "words": [
+        "Power",
+        "Rangers",
+        "Merah"
+      ],
+      "supportedBy": [
+        "power rangers",
+        "power rangers merah",
+        "power rangers tycoon"
+      ]
+    },
+    {
+      "position": 9,
+      "name": "Jewelry Power Tycoon",
+      "score": 75.711,
+      "words": [
+        "Jewelry",
+        "Power",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "power tycoon",
+        "power of jewelry",
+        "power rangers tycoon"
+      ]
+    },
+    {
+      "position": 10,
+      "name": "Tower Squishy Power Obby",
+      "score": 68.476,
+      "words": [
+        "Tower",
+        "Squishy",
+        "Power",
+        "Obby"
+      ],
+      "supportedBy": [
+        "tower wall hop",
+        "tower of hell",
+        "tower defense"
+      ]
+    },
+    {
+      "position": 11,
+      "name": "Power Up Soccer",
+      "score": 66.466,
+      "words": [
+        "Power",
+        "Up",
+        "Soccer"
+      ],
+      "supportedBy": [
+        "power up soccer",
+        "power up",
+        "power up your city"
+      ]
+    },
+    {
+      "position": 12,
+      "name": "Power Simulator",
+      "score": 63.701,
+      "words": [
+        "Power",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "power simulator",
+        "power slap simulator",
+        "tower defense simulator"
+      ]
+    },
+    {
+      "position": 13,
+      "name": "Power Rangers Dino Charge",
+      "score": 62.161,
+      "words": [
+        "Power",
+        "Rangers",
+        "Dino",
+        "Charge"
+      ],
+      "supportedBy": [
+        "power rangers",
+        "power rangers merah",
+        "power rangers tycoon"
+      ]
+    },
+    {
+      "position": 14,
+      "name": "Slap Anime Power Tycoon",
+      "score": 53.288,
+      "words": [
+        "Slap",
+        "Anime",
+        "Power",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "power tycoon",
+        "tower anime",
+        "tower slap"
+      ]
+    },
+    {
+      "position": 15,
+      "name": "Power Jewelry Defense",
+      "score": 53.146,
+      "words": [
+        "Power",
+        "Jewelry",
+        "Defense"
+      ],
+      "supportedBy": [
+        "power of jewelry",
+        "tower defense",
+        "tower defense x"
+      ]
+    },
+    {
+      "position": 16,
+      "name": "Wallhop Tower Power Battlegrounds",
+      "score": 52.212,
+      "words": [
+        "Wallhop",
+        "Tower",
+        "Power",
+        "Battlegrounds"
+      ],
+      "supportedBy": [
+        "tower wall hop",
+        "tower of hell",
+        "tower defense"
+      ]
+    },
+    {
+      "position": 17,
+      "name": "Power Rangers Zombie",
+      "score": 49.622,
+      "words": [
+        "Power",
+        "Rangers",
+        "Zombie"
+      ],
+      "supportedBy": [
+        "power rangers",
+        "power rangers merah",
+        "power rangers tycoon"
+      ]
+    },
+    {
+      "position": 18,
+      "name": "Power Lifters Simulator",
+      "score": 42.867,
+      "words": [
+        "Power",
+        "Lifters",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "power lifters",
+        "power simulator",
+        "power slap simulator"
+      ]
+    },
+    {
+      "position": 19,
+      "name": "Ragdoll Gym Power Tycoon",
+      "score": 42.617,
+      "words": [
+        "Ragdoll",
+        "Gym",
+        "Power",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "power tycoon",
+        "power rangers tycoon",
+        "power tycoon 2 player"
+      ]
+    },
+    {
+      "position": 20,
+      "name": "Tower Miring Power RP",
+      "score": 41.165,
+      "words": [
+        "Tower",
+        "Miring",
+        "Power",
+        "RP"
+      ],
+      "supportedBy": [
+        "tower wall hop",
+        "tower of hell",
+        "tower defense"
+      ]
+    },
+    {
+      "position": 21,
+      "name": "Power Blast Lucky Blocks",
+      "score": 40.074,
+      "words": [
+        "Power",
+        "Blast",
+        "Lucky",
+        "Blocks"
+      ],
+      "supportedBy": [
+        "power blast lucky blocks",
+        "power blast lucky blocks admin",
+        "power blast lucky block modded"
+      ]
+    },
+    {
+      "position": 22,
+      "name": "Power Rangers Shattered Grid",
+      "score": 39.421,
+      "words": [
+        "Power",
+        "Rangers",
+        "Shattered",
+        "Grid"
+      ],
+      "supportedBy": [
+        "power rangers",
+        "power rangers merah",
+        "power rangers tycoon"
+      ]
+    },
+    {
+      "position": 23,
+      "name": "Wall Hop Power Tycoon",
+      "score": 33.731,
+      "words": [
+        "Wall",
+        "Hop",
+        "Power",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "power tycoon",
+        "tower wall hop",
+        "power rangers tycoon"
+      ]
+    },
+    {
+      "position": 24,
+      "name": "Power Squishy",
+      "score": 33.121,
+      "words": [
+        "Power",
+        "Squishy"
+      ],
+      "supportedBy": [
+        "tower squishy",
+        "power squishy",
+        "tower wall hop squishy"
+      ]
+    },
+    {
+      "position": 25,
+      "name": "Power Laser",
+      "score": 33.054,
+      "words": [
+        "Power",
+        "Laser"
+      ],
+      "supportedBy": [
+        "tower laser",
+        "power laser",
+        "tower laser ungu"
+      ]
+    }
+  ],
+  "namesNote": null,
+  "keywords": [
+    {
+      "text": "power",
+      "score": 428.259
+    },
+    {
+      "text": "tower",
+      "score": 144.745
+    },
+    {
+      "text": "power rangers",
+      "score": 82.72
+    },
+    {
+      "text": "rangers",
+      "score": 67.89
+    },
+    {
+      "text": "tycoon",
+      "score": 59.918
+    },
+    {
+      "text": "power tycoon",
+      "score": 49.995
+    },
+    {
+      "text": "jewelry",
+      "score": 32.999
+    },
+    {
+      "text": "power jewelry",
+      "score": 32.533
+    },
+    {
+      "text": "lifters",
+      "score": 29.159
+    },
+    {
+      "text": "power lifters",
+      "score": 28.581
+    },
+    {
+      "text": "simulator",
+      "score": 26.849
+    },
+    {
+      "text": "defense",
+      "score": 22.517
+    },
+    {
+      "text": "city",
+      "score": 19.86
+    },
+    {
+      "text": "laser",
+      "score": 19.695
+    },
+    {
+      "text": "power city",
+      "score": 19.599
+    },
+    {
+      "text": "power up",
+      "score": 17.415
+    },
+    {
+      "text": "hell",
+      "score": 16.716
+    },
+    {
+      "text": "power simulator",
+      "score": 16.311
+    },
+    {
+      "text": "up soccer",
+      "score": 13.89
+    },
+    {
+      "text": "squishy",
+      "score": 13.393
+    },
+    {
+      "text": "tower defense",
+      "score": 12.929
+    },
+    {
+      "text": "power squishy",
+      "score": 12.058
+    },
+    {
+      "text": "power plant",
+      "score": 9.779
+    },
+    {
+      "text": "power laser",
+      "score": 9.321
+    },
+    {
+      "text": "soccer",
+      "score": 9.26
+    },
+    {
+      "text": "plant",
+      "score": 9.137
+    },
+    {
+      "text": "gym",
+      "score": 8.814
+    },
+    {
+      "text": "slap",
+      "score": 8.509
+    },
+    {
+      "text": "blast lucky",
+      "score": 8.246
+    },
+    {
+      "text": "lucky blocks",
+      "score": 8.246
+    }
+  ],
+  "topSearches": [
+    {
+      "rank": 1,
+      "text": "power rangers",
+      "score": 88.622,
+      "appearances": 154,
+      "bestRank": 1
+    },
+    {
+      "rank": 2,
+      "text": "power tycoon",
+      "score": 67.353,
+      "appearances": 115,
+      "bestRank": 1
+    },
+    {
+      "rank": 3,
+      "text": "power of jewelry",
+      "score": 61.851,
+      "appearances": 112,
+      "bestRank": 1
+    },
+    {
+      "rank": 4,
+      "text": "power lifters",
+      "score": 53.131,
+      "appearances": 112,
+      "bestRank": 1
+    },
+    {
+      "rank": 5,
+      "text": "power simulator",
+      "score": 31.197,
+      "appearances": 84,
+      "bestRank": 1
+    },
+    {
+      "rank": 6,
+      "text": "power up soccer",
+      "score": 27.781,
+      "appearances": 69,
+      "bestRank": 1
+    },
+    {
+      "rank": 7,
+      "text": "power a city",
+      "score": 25.639,
+      "appearances": 42,
+      "bestRank": 1
+    },
+    {
+      "rank": 8,
+      "text": "powers",
+      "score": 22.456,
+      "appearances": 44,
+      "bestRank": 1
+    },
+    {
+      "rank": 9,
+      "text": "power squishy",
+      "score": 21.979,
+      "appearances": 67,
+      "bestRank": 1
+    },
+    {
+      "rank": 10,
+      "text": "power laser",
+      "score": 16.962,
+      "appearances": 45,
+      "bestRank": 1
+    },
+    {
+      "rank": 11,
+      "text": "power plant",
+      "score": 15.705,
+      "appearances": 49,
+      "bestRank": 1
+    },
+    {
+      "rank": 12,
+      "text": "power of hell",
+      "score": 15.569,
+      "appearances": 38,
+      "bestRank": 1
+    },
+    {
+      "rank": 13,
+      "text": "power blast lucky blocks",
+      "score": 15.464,
+      "appearances": 29,
+      "bestRank": 1
+    },
+    {
+      "rank": 14,
+      "text": "power slap simulator",
+      "score": 13.698,
+      "appearances": 28,
+      "bestRank": 1
+    },
+    {
+      "rank": 15,
+      "text": "power rangers merah",
+      "score": 13.524,
+      "appearances": 33,
+      "bestRank": 1
+    },
+    {
+      "rank": 16,
+      "text": "power rangers tycoon",
+      "score": 12.988,
+      "appearances": 34,
+      "bestRank": 1
+    },
+    {
+      "rank": 17,
+      "text": "power box",
+      "score": 12.811,
+      "appearances": 26,
+      "bestRank": 1
+    },
+    {
+      "rank": 18,
+      "text": "power fruit evolution",
+      "score": 11.837,
+      "appearances": 23,
+      "bestRank": 1
+    },
+    {
+      "rank": 19,
+      "text": "power rng",
+      "score": 11.462,
+      "appearances": 24,
+      "bestRank": 1
+    },
+    {
+      "rank": 20,
+      "text": "power tycoon 2 player",
+      "score": 9.066,
+      "appearances": 26,
+      "bestRank": 1
+    },
+    {
+      "rank": 21,
+      "text": "power wash",
+      "score": 8.749,
+      "appearances": 12,
+      "bestRank": 1
+    },
+    {
+      "rank": 22,
+      "text": "power tycoons",
+      "score": 8.534,
+      "appearances": 23,
+      "bestRank": 1
+    },
+    {
+      "rank": 23,
+      "text": "power your city",
+      "score": 8.029,
+      "appearances": 11,
+      "bestRank": 1
+    },
+    {
+      "rank": 24,
+      "text": "power arena",
+      "score": 7.029,
+      "appearances": 15,
+      "bestRank": 1
+    },
+    {
+      "rank": 25,
+      "text": "power gendong",
+      "score": 6.919,
+      "appearances": 15,
+      "bestRank": 1
+    },
+    {
+      "rank": 26,
+      "text": "power up",
+      "score": 6.816,
+      "appearances": 9,
+      "bestRank": 1
+    },
+    {
+      "rank": 27,
+      "text": "power tower",
+      "score": 6.719,
+      "appearances": 17,
+      "bestRank": 1
+    },
+    {
+      "rank": 28,
+      "text": "power rangers sleep tower",
+      "score": 6.516,
+      "appearances": 21,
+      "bestRank": 3
+    },
+    {
+      "rank": 29,
+      "text": "power rush",
+      "score": 6.167,
+      "appearances": 13,
+      "bestRank": 1
+    },
+    {
+      "rank": 30,
+      "text": "power rangers yang ada lagunya",
+      "score": 5.838,
+      "appearances": 23,
+      "bestRank": 3
+    },
+    {
+      "rank": 31,
+      "text": "power rangers dino charge",
+      "score": 5.809,
+      "appearances": 16,
+      "bestRank": 1
+    },
+    {
+      "rank": 32,
+      "text": "power rangers shattered grid",
+      "score": 5.352,
+      "appearances": 15,
+      "bestRank": 1
+    },
+    {
+      "rank": 33,
+      "text": "power zombie",
+      "score": 4.773,
+      "appearances": 7,
+      "bestRank": 1
+    },
+    {
+      "rank": 34,
+      "text": "power rangers zombie",
+      "score": 4.762,
+      "appearances": 22,
+      "bestRank": 3
+    },
+    {
+      "rank": 35,
+      "text": "power tycoon games",
+      "score": 4.601,
+      "appearances": 12,
+      "bestRank": 1
+    },
+    {
+      "rank": 36,
+      "text": "power fut",
+      "score": 4.493,
+      "appearances": 6,
+      "bestRank": 1
+    },
+    {
+      "rank": 37,
+      "text": "power city",
+      "score": 4.163,
+      "appearances": 6,
+      "bestRank": 1
+    },
+    {
+      "rank": 38,
+      "text": "power sandbox",
+      "score": 3.931,
+      "appearances": 7,
+      "bestRank": 1
+    },
+    {
+      "rank": 39,
+      "text": "power game",
+      "score": 3.853,
+      "appearances": 7,
+      "bestRank": 1
+    },
+    {
+      "rank": 40,
+      "text": "project power",
+      "score": 3.796,
+      "appearances": 6,
+      "bestRank": 1
+    },
+    {
+      "rank": 41,
+      "text": "power eek",
+      "score": 3.543,
+      "appearances": 7,
+      "bestRank": 1
+    },
+    {
+      "rank": 42,
+      "text": "power fight",
+      "score": 3.543,
+      "appearances": 5,
+      "bestRank": 1
+    },
+    {
+      "rank": 43,
+      "text": "power craft",
+      "score": 3.466,
+      "appearances": 5,
+      "bestRank": 1
+    },
+    {
+      "rank": 44,
+      "text": "power gampang",
+      "score": 3.379,
+      "appearances": 6,
+      "bestRank": 1
+    },
+    {
+      "rank": 45,
+      "text": "power lines",
+      "score": 3.311,
+      "appearances": 5,
+      "bestRank": 1
+    },
+    {
+      "rank": 46,
+      "text": "power ragdoll",
+      "score": 3.311,
+      "appearances": 6,
+      "bestRank": 1
+    },
+    {
+      "rank": 47,
+      "text": "power pendek",
+      "score": 3.234,
+      "appearances": 9,
+      "bestRank": 1
+    },
+    {
+      "rank": 48,
+      "text": "power scaling",
+      "score": 3.156,
+      "appearances": 5,
+      "bestRank": 1
+    },
+    {
+      "rank": 49,
+      "text": "power titut",
+      "score": 3.092,
+      "appearances": 5,
+      "bestRank": 1
+    },
+    {
+      "rank": 50,
+      "text": "power zombie arena",
+      "score": 3.069,
+      "appearances": 5,
+      "bestRank": 1
+    }
+  ],
+  "topGames": [
+    {
+      "name": "Toilet Tower Defense",
+      "rawName": "[🔥EP 82] Toilet Tower Defense",
+      "playerCount": 73890,
+      "url": "https://www.roblox.com/games/13775256536/Toilet-Tower-Defense",
+      "foundBy": "tower defense"
+    },
+    {
+      "name": "The Strongest Battlegrounds",
+      "rawName": "The Strongest Battlegrounds",
+      "playerCount": 45815,
+      "url": "https://www.roblox.com/games/10449761463/The-Strongest-Battlegrounds",
+      "foundBy": "power"
+    },
+    {
+      "name": "Ability Craft",
+      "rawName": "[🛡️CLANS] Ability Craft",
+      "playerCount": 17412,
+      "url": "https://www.roblox.com/games/100528969248837/Ability-Craft",
+      "foundBy": "power"
+    },
+    {
+      "name": "Tower of Hell",
+      "rawName": "Tower of Hell",
+      "playerCount": 14609,
+      "url": "https://www.roblox.com/games/1962086868/Tower-of-Hell",
+      "foundBy": "tower of hell"
+    },
+    {
+      "name": "Anime Pixel Defense",
+      "rawName": "[UPD3] Anime Pixel Defense",
+      "playerCount": 12387,
+      "url": "https://www.roblox.com/games/119794779241962/Anime-Pixel-Defense",
+      "foundBy": "tower defense"
+    },
+    {
+      "name": "Tower Defense Simulator",
+      "rawName": "Tower Defense Simulator",
+      "playerCount": 8679,
+      "url": "https://www.roblox.com/games/3260590327/Tower-Defense-Simulator",
+      "foundBy": "tower defense"
+    },
+    {
+      "name": "Board Of Hell",
+      "rawName": "Board Of Hell",
+      "playerCount": 8246,
+      "url": "https://www.roblox.com/games/85624479560888/Board-Of-Hell",
+      "foundBy": "tower of hell"
+    },
+    {
+      "name": "Garden Tower Defense",
+      "rawName": "[🎄] Garden Tower Defense 🌻",
+      "playerCount": 5952,
+      "url": "https://www.roblox.com/games/108533757090220/Garden-Tower-Defense",
+      "foundBy": "tower defense"
+    },
+    {
+      "name": "Extreme Gear Troll Tower",
+      "rawName": "💥 Extreme Gear Troll Tower",
+      "playerCount": 5713,
+      "url": "https://www.roblox.com/games/103285721487694/Extreme-Gear-Troll-Tower",
+      "foundBy": "tower laser"
+    },
+    {
+      "name": "Would You Rather: Boys & Girls Outfit Tower!",
+      "rawName": "Would You Rather: Boys & Girls Outfit Tower!",
+      "playerCount": 5571,
+      "url": "https://www.roblox.com/games/84525826229916/Would-You-Rather-Boys-Girls-Outfit-Tower",
+      "foundBy": "tower wall hop"
+    },
+    {
+      "name": "Gym Star Simulator",
+      "rawName": "Gym Star Simulator 💪",
+      "playerCount": 5177,
+      "url": "https://www.roblox.com/games/70906625936847/Gym-Star-Simulator",
+      "foundBy": "power lifters"
+    },
+    {
+      "name": "Ability Arena",
+      "rawName": "Ability Arena 💥",
+      "playerCount": 4375,
+      "url": "https://www.roblox.com/games/110175021189594/Ability-Arena",
+      "foundBy": "power"
+    },
+    {
+      "name": "Power Lifters",
+      "rawName": "[600KG] Power Lifters 💪",
+      "playerCount": 3706,
+      "url": "https://www.roblox.com/games/123414640536127/Power-Lifters",
+      "foundBy": "power lifters"
+    },
+    {
+      "name": "Elemental Powers Tycoon",
+      "rawName": "Elemental Powers Tycoon",
+      "playerCount": 3687,
+      "url": "https://www.roblox.com/games/10253248401/Elemental-Powers-Tycoon",
+      "foundBy": "power"
+    },
+    {
+      "name": "Toilet Masters Tower Defense",
+      "rawName": "[❄️] Toilet Masters Tower Defense",
+      "playerCount": 3370,
+      "url": "https://www.roblox.com/games/78656041389908/Toilet-Masters-Tower-Defense",
+      "foundBy": "tower defense"
+    },
+    {
+      "name": "Superpower Ragdoll Physics",
+      "rawName": "[UPD] Superpower Ragdoll Physics 🩸",
+      "playerCount": 3304,
+      "url": "https://www.roblox.com/games/93605461718772/Superpower-Ragdoll-Physics",
+      "foundBy": "power"
+    },
+    {
+      "name": "Elemental Magic Arena",
+      "rawName": "Elemental Magic Arena [🧊]",
+      "playerCount": 3051,
+      "url": "https://www.roblox.com/games/7243409883/Elemental-Magic-Arena",
+      "foundBy": "power"
+    },
+    {
+      "name": "Muscle Legends",
+      "rawName": "💪 Muscle Legends ",
+      "playerCount": 2998,
+      "url": "https://www.roblox.com/games/3623096087/Muscle-Legends",
+      "foundBy": "power lifters"
+    },
+    {
+      "name": "Reverse Tower Defense",
+      "rawName": "[RELEASE] Reverse Tower Defense",
+      "playerCount": 2598,
+      "url": "https://www.roblox.com/games/97517793711454/Reverse-Tower-Defense",
+      "foundBy": "tower defense"
+    },
+    {
+      "name": "Omini-X Definitivo 9 6",
+      "rawName": "[POTIS] Omini-X Definitivo 9.6",
+      "playerCount": 1979,
+      "url": "https://www.roblox.com/games/131073412590872/Omini-X-Definitivo-9-6",
+      "foundBy": "power rangers"
+    },
+    {
+      "name": "Backyard Power Tycoon",
+      "rawName": "Backyard Power Tycoon",
+      "playerCount": 1934,
+      "url": "https://www.roblox.com/games/80557686191437/Backyard-Power-Tycoon",
+      "foundBy": "power tycoon"
+    },
+    {
+      "name": "Gear Slap Tower",
+      "rawName": "[✋] Gear Slap Tower",
+      "playerCount": 1886,
+      "url": "https://www.roblox.com/games/72845937010155/Gear-Slap-Tower",
+      "foundBy": "power"
+    },
+    {
+      "name": "Bloodlines",
+      "rawName": "Bloodlines",
+      "playerCount": 1690,
+      "url": "https://www.roblox.com/games/5571328985/Bloodlines",
+      "foundBy": "power of jewelry"
+    },
+    {
+      "name": "Gym Monster",
+      "rawName": "[🎄XMAS] Gym Monster 💪",
+      "playerCount": 1582,
+      "url": "https://www.roblox.com/games/74192124888778/Gym-Monster",
+      "foundBy": "power lifters"
+    },
+    {
+      "name": "MiraculousTM RP: Ladybug & Cat Noir",
+      "rawName": "Miraculous™ RP: Ladybug & Cat Noir",
+      "playerCount": 1538,
+      "url": "https://www.roblox.com/games/6377740507/Miraculous-RP-Ladybug-Cat-Noir",
+      "foundBy": "power rangers"
+    },
+    {
+      "name": "Type Any Superpower!",
+      "rawName": "Type Any Superpower!",
+      "playerCount": 1474,
+      "url": "https://www.roblox.com/games/124995436231494/Type-Any-Superpower",
+      "foundBy": "power"
+    },
+    {
+      "name": "Steel Crossfire",
+      "rawName": "Steel Crossfire",
+      "playerCount": 1348,
+      "url": "https://www.roblox.com/games/133197203959042/Steel-Crossfire",
+      "foundBy": "power rangers"
+    },
+    {
+      "name": "Would You Rather: Laser Phonk Tower",
+      "rawName": "Would You Rather: Laser Phonk Tower",
+      "playerCount": 1274,
+      "url": "https://www.roblox.com/games/107001989827097/Would-You-Rather-Laser-Phonk-Tower",
+      "foundBy": "tower laser"
+    },
+    {
+      "name": "Easy Auto Wall Hop Tower",
+      "rawName": "Easy Auto Wall Hop Tower",
+      "playerCount": 1092,
+      "url": "https://www.roblox.com/games/94229259371229/Easy-Auto-Wall-Hop-Tower",
+      "foundBy": "tower wall hop"
+    },
+    {
+      "name": "Supervillain Playground",
+      "rawName": "Supervillain Playground",
+      "playerCount": 934,
+      "url": "https://www.roblox.com/games/129191846942404/Supervillain-Playground",
+      "foundBy": "power"
+    }
+  ]
+}

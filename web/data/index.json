@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "runs": [
     {
+      "runId": "20261214-104950-power",
+      "genre": "power",
+      "budget": 1000,
+      "searchesMade": 1000,
+      "status": "complete",
+      "finishedAt": "2026-12-14T11:09:01Z",
+      "topName": "Rangers Tower Power Tycoon"
+    },
+    {
       "runId": "20261206-102914-christmas-race",
       "genre": "christmas race",
       "budget": 1000,
