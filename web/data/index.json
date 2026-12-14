@@ -11,6 +11,15 @@
       "topName": "Rangers Tower Power Tycoon"
     },
     {
+      "runId": "20261214-104942-electrician",
+      "genre": "electrician",
+      "budget": 1000,
+      "searchesMade": 1000,
+      "status": "complete",
+      "finishedAt": "2026-12-14T11:09:01Z",
+      "topName": "Electrician Simulator"
+    },
+    {
       "runId": "20261206-102914-christmas-race",
       "genre": "christmas race",
       "budget": 1000,

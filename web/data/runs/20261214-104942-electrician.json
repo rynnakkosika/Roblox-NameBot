@@ -1,0 +1,759 @@
+{
+  "schemaVersion": 1,
+  "engineVersion": "1.4.0",
+  "run": {
+    "runId": "20261214-104942-electrician",
+    "genre": "electrician",
+    "budget": 1000,
+    "searchesMade": 1000,
+    "gameSearchesMade": 10,
+    "status": "complete",
+    "stopReason": "budget",
+    "startedAt": "2026-12-14T10:49:42Z",
+    "finishedAt": "2026-12-14T11:09:01Z",
+    "issue": null,
+    "genreWords": [
+      "electrician"
+    ]
+  },
+  "names": [
+    {
+      "position": 1,
+      "name": "Electrician Simulator",
+      "score": 55.254,
+      "words": [
+        "Electrician",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "electrician simulator",
+        "electrician simulator roblox",
+        "electricity simulator"
+      ]
+    },
+    {
+      "position": 2,
+      "name": "Build Brick Electrician Simulator",
+      "score": 40.212,
+      "words": [
+        "Build",
+        "Brick",
+        "Electrician",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "electrician simulator",
+        "electrician simulator roblox",
+        "electricity simulator"
+      ]
+    },
+    {
+      "position": 3,
+      "name": "Advanced Engine Electrician Simulator",
+      "score": 29.936,
+      "words": [
+        "Advanced",
+        "Engine",
+        "Electrician",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "electrician simulator",
+        "electrician simulator roblox",
+        "electricity simulator"
+      ]
+    },
+    {
+      "position": 4,
+      "name": "Firecracker Sim Electrician Simulator",
+      "score": 23.899,
+      "words": [
+        "Firecracker",
+        "Sim",
+        "Electrician",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "electrician simulator",
+        "electrician sim",
+        "electrician simulator roblox"
+      ]
+    },
+    {
+      "position": 5,
+      "name": "Power City Electrician Simulator",
+      "score": 18.844,
+      "words": [
+        "Power",
+        "City",
+        "Electrician",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "electrician simulator",
+        "electrician simulator roblox",
+        "electricity simulator"
+      ]
+    },
+    {
+      "position": 6,
+      "name": "Build AI Electrician Tycoon",
+      "score": 15.396,
+      "words": [
+        "Build",
+        "AI",
+        "Electrician",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "electricity tycoon"
+      ]
+    },
+    {
+      "position": 7,
+      "name": "Mechanic Legends Electrician Simulator",
+      "score": 14.743,
+      "words": [
+        "Mechanic",
+        "Legends",
+        "Electrician",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "electrician simulator",
+        "electrician simulator roblox",
+        "electricity simulator"
+      ]
+    },
+    {
+      "position": 8,
+      "name": "Puzzle Swipe Electrician Simulator",
+      "score": 11.683,
+      "words": [
+        "Puzzle",
+        "Swipe",
+        "Electrician",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "electrician simulator",
+        "electrician simulator roblox",
+        "electricity puzzle"
+      ]
+    },
+    {
+      "position": 9,
+      "name": "Block Building Electrician Tycoon",
+      "score": 10.799,
+      "words": [
+        "Block",
+        "Building",
+        "Electrician",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "electricity tycoon"
+      ]
+    },
+    {
+      "position": 10,
+      "name": "Electrician Sim",
+      "score": 9.372,
+      "words": [
+        "Electrician",
+        "Sim"
+      ],
+      "supportedBy": [
+        "electrician sim"
+      ]
+    },
+    {
+      "position": 11,
+      "name": "Gym Star Electrician Simulator",
+      "score": 9.135,
+      "words": [
+        "Gym",
+        "Star",
+        "Electrician",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "electrician simulator",
+        "electrician simulator roblox",
+        "electricity simulator"
+      ]
+    },
+    {
+      "position": 12,
+      "name": "Build World Electrician Sandbox",
+      "score": 8.423,
+      "words": [
+        "Build",
+        "World",
+        "Electrician",
+        "Sandbox"
+      ],
+      "supportedBy": []
+    },
+    {
+      "position": 13,
+      "name": "Seawater Purifier Electrician Tycoon",
+      "score": 7.892,
+      "words": [
+        "Seawater",
+        "Purifier",
+        "Electrician",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "electricity tycoon"
+      ]
+    },
+    {
+      "position": 14,
+      "name": "Have Job Electrician Simulator",
+      "score": 7.17,
+      "words": [
+        "Have",
+        "Job",
+        "Electrician",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "electrician simulator",
+        "electrician simulator roblox",
+        "electricity simulator"
+      ]
+    },
+    {
+      "position": 15,
+      "name": "Engine Lab Electrician Sandbox",
+      "score": 6.305,
+      "words": [
+        "Engine",
+        "Lab",
+        "Electrician",
+        "Sandbox"
+      ],
+      "supportedBy": []
+    },
+    {
+      "position": 16,
+      "name": "Backyard Power Electrician Tycoon",
+      "score": 6.109,
+      "words": [
+        "Backyard",
+        "Power",
+        "Electrician",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "electricity tycoon",
+        "electricity power"
+      ]
+    },
+    {
+      "position": 17,
+      "name": "One Stroke Electrician Simulator",
+      "score": 5.723,
+      "words": [
+        "One",
+        "Stroke",
+        "Electrician",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "electrician simulator",
+        "electrician simulator roblox",
+        "electricity simulator"
+      ]
+    },
+    {
+      "position": 18,
+      "name": "Tukang Parkir Electrician Tycoon",
+      "score": 4.813,
+      "words": [
+        "Tukang",
+        "Parkir",
+        "Electrician",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "electricity tycoon"
+      ]
+    },
+    {
+      "position": 19,
+      "name": "Builders Playground Electrician Simulator",
+      "score": 4.546,
+      "words": [
+        "Builders",
+        "Playground",
+        "Electrician",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "electrician simulator",
+        "electrician simulator roblox",
+        "electricity simulator"
+      ]
+    },
+    {
+      "position": 20,
+      "name": "Build Brick Electrician Obby",
+      "score": 4.481,
+      "words": [
+        "Build",
+        "Brick",
+        "Electrician",
+        "Obby"
+      ],
+      "supportedBy": [
+        "electricity obby",
+        "electricity brick layer"
+      ]
+    },
+    {
+      "position": 21,
+      "name": "Electrician Sim Sandbox",
+      "score": 3.996,
+      "words": [
+        "Electrician",
+        "Sim",
+        "Sandbox"
+      ],
+      "supportedBy": [
+        "electrician sim"
+      ]
+    },
+    {
+      "position": 22,
+      "name": "Advanced Engine Electrician",
+      "score": 3.785,
+      "words": [
+        "Advanced",
+        "Engine",
+        "Electrician"
+      ],
+      "supportedBy": []
+    },
+    {
+      "position": 23,
+      "name": "Electrician Grabpack Tycoon",
+      "score": 3.706,
+      "words": [
+        "Electrician",
+        "Grabpack",
+        "Tycoon"
+      ],
+      "supportedBy": [
+        "electricity tycoon"
+      ]
+    },
+    {
+      "position": 24,
+      "name": "Mechanic Legends Electrician",
+      "score": 3.59,
+      "words": [
+        "Mechanic",
+        "Legends",
+        "Electrician"
+      ],
+      "supportedBy": []
+    },
+    {
+      "position": 25,
+      "name": "Welding Electrician Simulator",
+      "score": 3.543,
+      "words": [
+        "Welding",
+        "Electrician",
+        "Simulator"
+      ],
+      "supportedBy": [
+        "electrician simulator",
+        "electrician simulator roblox",
+        "electricity simulator"
+      ]
+    }
+  ],
+  "namesNote": null,
+  "keywords": [
+    {
+      "text": "electrician",
+      "score": 29.658
+    },
+    {
+      "text": "simulator",
+      "score": 22.751
+    },
+    {
+      "text": "electrician simulator",
+      "score": 10.514
+    },
+    {
+      "text": "build",
+      "score": 7.726
+    },
+    {
+      "text": "tycoon",
+      "score": 5.763
+    },
+    {
+      "text": "sim",
+      "score": 5.221
+    },
+    {
+      "text": "engine",
+      "score": 4.818
+    },
+    {
+      "text": "power",
+      "score": 4.216
+    },
+    {
+      "text": "puzzle",
+      "score": 3.375
+    },
+    {
+      "text": "mechanic",
+      "score": 3.36
+    },
+    {
+      "text": "brick",
+      "score": 2.816
+    },
+    {
+      "text": "grabpack",
+      "score": 2.666
+    },
+    {
+      "text": "electrician sim",
+      "score": 2.598
+    },
+    {
+      "text": "block",
+      "score": 2.157
+    },
+    {
+      "text": "building",
+      "score": 2.157
+    },
+    {
+      "text": "sandbox",
+      "score": 2.157
+    },
+    {
+      "text": "advanced",
+      "score": 2.059
+    },
+    {
+      "text": "city",
+      "score": 1.925
+    },
+    {
+      "text": "welding",
+      "score": 1.865
+    },
+    {
+      "text": "gym",
+      "score": 1.856
+    },
+    {
+      "text": "star",
+      "score": 1.856
+    },
+    {
+      "text": "legends",
+      "score": 1.8
+    },
+    {
+      "text": "circuit",
+      "score": 1.787
+    },
+    {
+      "text": "world",
+      "score": 1.759
+    },
+    {
+      "text": "engine simulator",
+      "score": 1.69
+    },
+    {
+      "text": "firecracker",
+      "score": 1.659
+    },
+    {
+      "text": "backyard",
+      "score": 1.643
+    },
+    {
+      "text": "purifier",
+      "score": 1.639
+    },
+    {
+      "text": "seawater",
+      "score": 1.639
+    },
+    {
+      "text": "industrialist",
+      "score": 1.629
+    }
+  ],
+  "topSearches": [
+    {
+      "rank": 1,
+      "text": "electrician simulator",
+      "score": 15.871,
+      "appearances": 23,
+      "bestRank": 1
+    },
+    {
+      "rank": 2,
+      "text": "electrician game",
+      "score": 9.744,
+      "appearances": 16,
+      "bestRank": 1
+    },
+    {
+      "rank": 3,
+      "text": "electrician sim",
+      "score": 5.195,
+      "appearances": 10,
+      "bestRank": 2
+    },
+    {
+      "rank": 4,
+      "text": "electrician",
+      "score": 4.524,
+      "appearances": 6,
+      "bestRank": 1
+    },
+    {
+      "rank": 5,
+      "text": "electrician simulator roblox",
+      "score": 4.434,
+      "appearances": 8,
+      "bestRank": 1
+    },
+    {
+      "rank": 6,
+      "text": "electrician games",
+      "score": 1.917,
+      "appearances": 3,
+      "bestRank": 1
+    }
+  ],
+  "topGames": [
+    {
+      "name": "Build an AI",
+      "rawName": "[UPD] Build an AI",
+      "playerCount": 39708,
+      "url": "https://www.roblox.com/games/125668991074299/Build-an-AI",
+      "foundBy": "electrician"
+    },
+    {
+      "name": "Block Building Sandbox",
+      "rawName": " [🔨] Block Building Sandbox [PLOTS]",
+      "playerCount": 20649,
+      "url": "https://www.roblox.com/games/80185241599008/Block-Building-Sandbox",
+      "foundBy": "electricity briklayer"
+    },
+    {
+      "name": "Advanced Engine Simulator",
+      "rawName": "Advanced Engine Simulator",
+      "playerCount": 13137,
+      "url": "https://www.roblox.com/games/122370225980929/Advanced-Engine-Simulator",
+      "foundBy": "electrician"
+    },
+    {
+      "name": "Gym Star Simulator",
+      "rawName": "Gym Star Simulator 💪",
+      "playerCount": 5163,
+      "url": "https://www.roblox.com/games/70906625936847/Gym-Star-Simulator",
+      "foundBy": "electriciansimulator"
+    },
+    {
+      "name": "Mechanic Legends",
+      "rawName": "🔧 Mechanic Legends [RACING🏁]",
+      "playerCount": 3984,
+      "url": "https://www.roblox.com/games/82854191372599/Mechanic-Legends",
+      "foundBy": "electrician sim"
+    },
+    {
+      "name": "Build Your World",
+      "rawName": "Build Your World 🔨",
+      "playerCount": 3298,
+      "url": "https://www.roblox.com/games/113441483479719/Build-Your-World",
+      "foundBy": "electricity briklayer"
+    },
+    {
+      "name": "Puzzle Game",
+      "rawName": "Puzzle Game [350+]",
+      "playerCount": 2425,
+      "url": "https://www.roblox.com/games/128759181646981/Puzzle-Game",
+      "foundBy": "electricity puzzle"
+    },
+    {
+      "name": "Firecracker Sim",
+      "rawName": "[UPD⛄] Firecracker Sim",
+      "playerCount": 2075,
+      "url": "https://www.roblox.com/games/114176802449934/Firecracker-Sim",
+      "foundBy": "electrician sim"
+    },
+    {
+      "name": "Backyard Power Tycoon",
+      "rawName": "Backyard Power Tycoon",
+      "playerCount": 1934,
+      "url": "https://www.roblox.com/games/80557686191437/Backyard-Power-Tycoon",
+      "foundBy": "electrician"
+    },
+    {
+      "name": "Seawater Purifier Tycoon",
+      "rawName": "Seawater Purifier Tycoon [V3.5] ",
+      "playerCount": 1892,
+      "url": "https://www.roblox.com/games/135977475520194/Seawater-Purifier-Tycoon",
+      "foundBy": "electricity tycoon"
+    },
+    {
+      "name": "Industrialist",
+      "rawName": "Industrialist",
+      "playerCount": 1811,
+      "url": "https://www.roblox.com/games/9192423027/Industrialist",
+      "foundBy": "electriciansimulator"
+    },
+    {
+      "name": "Bricked",
+      "rawName": "[NUCLEAR ☢️] Bricked",
+      "playerCount": 1482,
+      "url": "https://www.roblox.com/games/79694423757200/Bricked",
+      "foundBy": "electrician"
+    },
+    {
+      "name": "Ojol Simulator",
+      "rawName": "Ojol Simulator",
+      "playerCount": 1423,
+      "url": "https://www.roblox.com/games/123404504295422/Ojol-Simulator",
+      "foundBy": "electrician simulator roblox"
+    },
+    {
+      "name": "Be A Mechanic!",
+      "rawName": "[TOWN] Be A Mechanic! 🔧",
+      "playerCount": 1313,
+      "url": "https://www.roblox.com/games/89330261761116/Be-A-Mechanic",
+      "foundBy": "electrician"
+    },
+    {
+      "name": "Raft Tycoon",
+      "rawName": "🌊 Raft Tycoon",
+      "playerCount": 1161,
+      "url": "https://www.roblox.com/games/76137189788863/Raft-Tycoon",
+      "foundBy": "electricity tycoon"
+    },
+    {
+      "name": "A Grabpack Test",
+      "rawName": "A Grabpack Test",
+      "playerCount": 1116,
+      "url": "https://www.roblox.com/games/112226578490421/A-Grabpack-Test",
+      "foundBy": "electricity puzzle"
+    },
+    {
+      "name": "Have a Job!",
+      "rawName": "Have a Job! [💼]",
+      "playerCount": 961,
+      "url": "https://www.roblox.com/games/87287926394646/Have-a-Job",
+      "foundBy": "electrician sim"
+    },
+    {
+      "name": "One Stroke Puzzle Swipe & Think!",
+      "rawName": "One Stroke Puzzle  | Swipe & Think!",
+      "playerCount": 785,
+      "url": "https://www.roblox.com/games/119950973118667/One-Stroke-Puzzle-Swipe-Think",
+      "foundBy": "electricity puzzle"
+    },
+    {
+      "name": "Engine Lab Simulator",
+      "rawName": "Engine Lab Simulator [ UPD ]",
+      "playerCount": 752,
+      "url": "https://www.roblox.com/games/128102951317033/Engine-Lab-Simulator",
+      "foundBy": "electrician simulator roblox"
+    },
+    {
+      "name": "Tukang Parkir Simulator",
+      "rawName": "Tukang Parkir Simulator",
+      "playerCount": 576,
+      "url": "https://www.roblox.com/games/106431382581460/Tukang-Parkir-Simulator",
+      "foundBy": "electrician simulator roblox"
+    },
+    {
+      "name": "Build Bricks",
+      "rawName": "Build Bricks",
+      "playerCount": 525,
+      "url": "https://www.roblox.com/games/102613427892807/Build-Bricks",
+      "foundBy": "electricity briklayer"
+    },
+    {
+      "name": "Blocksmith",
+      "rawName": "Blocksmith",
+      "playerCount": 490,
+      "url": "https://www.roblox.com/games/84580243582871/Blocksmith",
+      "foundBy": "electricity briklayer"
+    },
+    {
+      "name": "Engine Simulator",
+      "rawName": "[⛽Fuel] Engine Simulator",
+      "playerCount": 436,
+      "url": "https://www.roblox.com/games/73814454293317/Engine-Simulator",
+      "foundBy": "electrician simulator"
+    },
+    {
+      "name": "Builders Playground",
+      "rawName": "Builders Playground [🔨]",
+      "playerCount": 419,
+      "url": "https://www.roblox.com/games/135287631943526/Builders-Playground",
+      "foundBy": "electricity briklayer"
+    },
+    {
+      "name": "DirtWorks",
+      "rawName": "[Winter UPD] DirtWorks",
+      "playerCount": 381,
+      "url": "https://www.roblox.com/games/128183542867490/DirtWorks",
+      "foundBy": "electriciansimulator"
+    },
+    {
+      "name": "construction",
+      "rawName": "construction (under construction)",
+      "playerCount": 378,
+      "url": "https://www.roblox.com/games/14721282186/construction",
+      "foundBy": "electricity briklayer"
+    },
+    {
+      "name": "Itty Bitty Circuit",
+      "rawName": "Itty Bitty Circuit 🏁 [BETA]",
+      "playerCount": 233,
+      "url": "https://www.roblox.com/games/125660167015046/Itty-Bitty-Circuit",
+      "foundBy": "electricity puzzle"
+    },
+    {
+      "name": "Renovate the Floor!",
+      "rawName": "Renovate the Floor!",
+      "playerCount": 222,
+      "url": "https://www.roblox.com/games/83836799290307/Renovate-the-Floor",
+      "foundBy": "electrician simulator"
+    },
+    {
+      "name": "Appleton's Grabpack System",
+      "rawName": "Appleton's Grabpack System",
+      "playerCount": 191,
+      "url": "https://www.roblox.com/games/97042065873644/Appletons-Grabpack-System",
+      "foundBy": "electricity puzzle"
+    },
+    {
+      "name": "Repair on the Run",
+      "rawName": "Repair on the Run",
+      "playerCount": 149,
+      "url": "https://www.roblox.com/games/132637865067924/Repair-on-the-Run",
+      "foundBy": "electriciansimulator"
+    }
+  ]
+}
